@@ -17,8 +17,6 @@ const moduleFiles = [
   "exporters/html_viewer.py",
   "sniffers/market_sniffer.py",
   "sniffers/storage_sniffer.py",
-  "sniffers/sales_sniffer.py",
-  "sniffers/listings_sniffer.py",
   "calibrator/calibrator.py",
   "sniffers/bundle_sniffer.py",
   "ui/terminal_ui.py",
@@ -47,12 +45,6 @@ def main():
         elif mode_arg == "2":
             run_sniffer_storage()
             return
-        elif mode_arg == "3":
-            run_sniffer_sales()
-            return
-        elif mode_arg == "4":
-            run_sniffer_active_listings()
-            return
         elif mode_arg == "9":
             run_calibrator_storage()
             return
@@ -60,7 +52,7 @@ def main():
     while True:
         print_menu()
         try:
-            choice = input("Selecciona una opción [1-6, 7-13, 0]: ").strip().lower()
+            choice = input("Selecciona una opción [S, 1, 2, 5, 7-9, 12-13, 0]: ").strip().lower()
         except (KeyboardInterrupt, EOFError):
             print("\\n¡Hasta pronto!")
             break
@@ -71,24 +63,14 @@ def main():
             run_sniffer_market()
         elif choice == "2":
             run_sniffer_storage()
-        elif choice == "3":
-            run_sniffer_sales()
-        elif choice == "4":
-            run_sniffer_active_listings()
         elif choice == "5":
             open_storage_viewer()
-        elif choice == "6":
-            open_sales_viewer()
         elif choice == "7":
             run_calibrator_market()
         elif choice == "8":
             run_calibrator_quotations()
         elif choice == "9":
             run_calibrator_storage()
-        elif choice == "10":
-            run_calibrator_sales()
-        elif choice == "11":
-            run_calibrator_active_listings()
         elif choice == "12":
             sync_tokens_from_cloud(silent=False)
         elif choice in ("13", "12", "d", "diag"):
@@ -181,7 +163,7 @@ assembledSections.push(`#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
 ===============================================================================
-  DOFUS UNITY 3.6 -> DBHDV SUITE UNIFICADA (SNIFFER & CALIBRADOR)
+  DOFUS UNITY 3.8.2.5 -> DBHDV SUITE UNIFICADA (SNIFFER & CALIBRADOR)
 ===============================================================================
   Suite unificada autónoma generada automáticamente para distribución.
 ===============================================================================
