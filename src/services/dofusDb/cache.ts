@@ -1,4 +1,9 @@
 import { DofusTheme } from "../../types";
+import {
+  applyP3rThemeToRoot,
+  getStoredCustomThemeColor,
+  normalizeThemeValue,
+} from "../../utils/p3rTheme";
 
 export const CACHE_KEY = "dofus_database_cache_v7";
 export const CACHE_TIMESTAMP_KEY = "dofus_database_cache_timestamp_v7";
@@ -67,27 +72,22 @@ export function safeLocalStorageSet(key: string, value: string): void {
 }
 
 export function getStoredTheme(): DofusTheme {
-  if (typeof window === "undefined") return "bonta";
+  if (typeof window === "undefined") return "p3r_azul";
   try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY) as DofusTheme;
-    if (saved === "brakmar" || saved === "pandala" || saved === "bonta" || saved === "calm") {
-      return saved;
-    }
-    if ((saved as any) === "amakna") {
-      return "pandala";
-    }
-    return "bonta";
+    const saved = localStorage.getItem(THEME_STORAGE_KEY);
+    return normalizeThemeValue(saved);
   } catch {
-    return "bonta";
+    return "p3r_azul";
   }
 }
 
 export function setStoredTheme(theme: DofusTheme): void {
   if (typeof window === "undefined") return;
   try {
-    localStorage.setItem(THEME_STORAGE_KEY, theme);
-    document.documentElement.setAttribute("data-theme", theme);
-    window.dispatchEvent(new CustomEvent("dofus_theme_updated", { detail: theme }));
+    const normalized = normalizeThemeValue(theme);
+    localStorage.setItem(THEME_STORAGE_KEY, normalized);
+    applyP3rThemeToRoot(normalized, getStoredCustomThemeColor());
+    window.dispatchEvent(new CustomEvent("dofus_theme_updated", { detail: normalized }));
   } catch {
     // Ignore storage write error
   }

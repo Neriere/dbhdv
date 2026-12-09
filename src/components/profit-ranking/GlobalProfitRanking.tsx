@@ -5,6 +5,7 @@ import { useGlobalProfitRanking, ITEMS_PER_PAGE } from "./useGlobalProfitRanking
 import { ProfitRankingFilters } from "./ProfitRankingFilters";
 import { ProfitRankingRow } from "./ProfitRankingRow";
 import { ProfitRankingPagination } from "./ProfitRankingPagination";
+import { P3rSectionHeader } from "../layout/P3rSectionHeader";
 
 export const GlobalProfitRanking: React.FC<GlobalProfitRankingProps> = ({
   onSelectRecipeForCalculator,
@@ -54,6 +55,19 @@ export const GlobalProfitRanking: React.FC<GlobalProfitRankingProps> = ({
 
   return (
     <div className="space-y-4">
+      <P3rSectionHeader
+        index="02.2"
+        category="MERCADO"
+        title="RENTABILIDAD"
+        subtitle="Ranking global de recetas 100% cotizadas ordenadas por margen y liquidez"
+        rightSlot={
+          <div className="p3r-stat-pill">
+            <span className="p3r-stat-pill-label">Resultados</span>
+            <span className="p3r-stat-pill-value text-sky-400">{filteredRankings.length}</span>
+          </div>
+        }
+      />
+
       <ProfitRankingFilters
         selectedJobId={selectedJobId}
         setSelectedJobId={setSelectedJobId}
@@ -86,7 +100,7 @@ export const GlobalProfitRanking: React.FC<GlobalProfitRankingProps> = ({
       />
 
       {/* Global Profit Rankings Table */}
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg">
+      <div className="p3r-panel overflow-hidden">
         {filteredRankings.length === 0 ? (
           <div className="p-12 text-center space-y-3">
             <Trophy className="w-12 h-12 mx-auto text-slate-600 opacity-40" />

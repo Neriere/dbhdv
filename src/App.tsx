@@ -10,7 +10,6 @@ import { DofusItem } from './types';
 import { initializeDatabase } from './services/dofusDbService';
 import { Loader2 } from 'lucide-react';
 
-// Lazy loaded views for optimal code-splitting and performance
 const RecipeCraftingCalculator = lazy(() =>
   import('./components/RecipeCraftingCalculator').then((m) => ({
     default: m.RecipeCraftingCalculator,
@@ -72,39 +71,37 @@ const ConsumablesCharacteristicView = lazy(() =>
   }))
 );
 
-// ── Module loading fallback ───────────────────────────────────────────────────
 const ModuleFallback = (
   <div className="flex flex-col items-center justify-center py-24 gap-3 text-slate-400">
-    <Loader2 className="w-8 h-8 animate-spin text-amber-500" />
-    <span className="text-sm font-semibold">Cargando módulo...</span>
+    <Loader2 className="w-7 h-7 animate-spin text-amber-500" />
+    <span className="text-xs font-semibold">Cargando vista...</span>
   </div>
 );
 
-// ── Footer ────────────────────────────────────────────────────────────────────
 const AppFooter = (
-  <footer className="border-t border-slate-900 bg-slate-950/80 py-2.5 text-xs text-slate-500">
-    <div className="max-w-full px-4 sm:px-6 flex items-center justify-end gap-3">
-      <p className="hidden sm:block text-slate-700">
-        Datos via{' '}
+  <footer className="border-t border-slate-800/80 bg-slate-950 py-2.5 text-xs text-slate-500">
+    <div className="max-w-full px-4 sm:px-6 flex items-center justify-between gap-3">
+      <span className="text-slate-500 font-mono text-[11px]">DBHDV v2.2 · Dofus 3.8</span>
+      <p className="hidden sm:block text-slate-500">
+        Catálogo vía{' '}
         <a
           href="https://api.dofusdb.fr"
           target="_blank"
           rel="noreferrer"
-          className="text-slate-600 hover:text-amber-400/70 transition-colors underline"
+          className="text-slate-400 hover:text-amber-400 transition-colors underline"
         >
           DofusDB
         </a>{' '}
-        &amp; Base de Datos SQL
+        &middot; Persistencia SQL Local / Turso
       </p>
     </div>
   </footer>
 );
 
-// ── App ───────────────────────────────────────────────────────────────────────
 export default function App() {
-  const [activeTab,    setActiveTabState] = useState<ActiveTab>('recipes');
-  const [selectedItem, setSelectedItem]  = useState<DofusItem | null>(null);
-  const [tabKey,       setTabKey]        = useState(0);
+  const [activeTab, setActiveTabState] = useState<ActiveTab>('recipes');
+  const [selectedItem, setSelectedItem] = useState<DofusItem | null>(null);
+  const [tabKey, setTabKey] = useState(0);
 
   useEffect(() => {
     initializeDatabase().catch((err) => {
@@ -133,7 +130,6 @@ export default function App() {
       setActiveTab={handleSetActiveTab}
       footer={AppFooter}
     >
-      {/* Main content area — key triggers the fade animation on tab change */}
       <div
         key={tabKey}
         className="tab-content-enter flex-1 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-4"

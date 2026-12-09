@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from "react";
-import { Vault, Upload } from "lucide-react";
+import { Upload } from "lucide-react";
+import { P3rSectionHeader } from "./layout/P3rSectionHeader";
 import { DofusItem } from "../types";
 import {
   getStoredItemPrice,
@@ -19,23 +20,19 @@ import { isMountOrPet } from "../data/dofusJobs";
 
 const craftIngredientsSet = new Set<number>(craftIngredientsIds);
 
-// TypeIds a excluir siempre del banco
 const BANK_EXCLUDED_TYPE_IDS = new Set<number>([
-  78,          // Runas de forjamagia
-  174, 175,    // Mapas de búsqueda del tesoro y fragmentos
-  79,          // Llaves de mazmorra
-  18, 97, 121, 196, 207, 333,  // Mascotas y monturas
+  78,
+  174, 175,
+  79,
+  18, 97, 121, 196, 207, 333,
 ]);
 
-// SuperCategoryIds que corresponden a objetos de misión/ligados/no comerciables
 const BANK_EXCLUDED_SUPER_CATEGORY_IDS = new Set<number>([4, 5, 14, 15]);
 
-// TypeIds de equipables (no recursos). Se permiten si están en craftIngredientsSet
 const EQUIPMENT_TYPE_IDS = new Set<number>([
   1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 17, 19, 82, 112, 151, 217, 271,
 ]);
 
-// TypeIds de consumibles (se permiten solo si son ingredientes de una receta)
 const CONSUMABLE_TYPE_IDS = new Set<number>([
   65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
   85, 86, 87, 88, 89, 90,
@@ -46,23 +43,30 @@ const CONSUMABLE_TYPE_IDS = new Set<number>([
   230, 231,
 ]);
 
-function shouldExcludeFromBank(id: number, rawItem?: any): boolean {
-  const resolved = getItemById(id) || rawItem;
+function shouldExcludeFromBank(id: number, rawItem?: unknown): boolean {
+  const rawRecord = (rawItem && typeof rawItem === "object" ? rawItem : {}) as Record<string, unknown>;
+  const resolved = getItemById(id) || rawRecord;
+  const resolvedType = (resolved as Record<string, unknown>)?.type as Record<string, unknown> | undefined;
   const typeId = Number(
-    resolved?.typeId || resolved?.type?.id || rawItem?.typeId || 0
+    (resolved as Record<string, unknown>)?.typeId || resolvedType?.id || rawRecord.typeId || 0
   );
   const superCatId = Number(
-    resolved?.type?.superCategoryId || rawItem?.superCategoryId || 0
+    resolvedType?.superCategoryId || rawRecord.superCategoryId || 0
   );
 
   if (BANK_EXCLUDED_TYPE_IDS.has(typeId)) return true;
   if (BANK_EXCLUDED_SUPER_CATEGORY_IDS.has(superCatId)) return true;
-  if (isMountOrPet(resolved || rawItem)) return true;
+  if (isMountOrPet((resolved || rawRecord) as DofusItem)) return true;
 
+  const resolvedName = (resolved as Record<string, unknown>)?.name;
   const nameEs = (
-    typeof resolved?.name === "object" ? resolved.name?.es || "" :
-    typeof rawItem?.name === "string" ? rawItem.name : ""
+    typeof resolvedName === "object" && resolvedName !== null
+      ? ((resolvedName as Record<string, string>).es || "")
+      : typeof rawRecord.name === "string"
+      ? rawRecord.name
+      : ""
   ).toLowerCase();
+
   if (
     typeId === 79 ||
     (nameEs.includes("llave") && !craftIngredientsSet.has(id)) ||
@@ -177,14 +181,12 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
         const text = await file.text();
         const parsed = JSON.parse(text);
 
-        // 1. Detectar Historial de Ventas (historial_ventas_capturado.json)
         if (parsed && Array.isArray(parsed.sales)) {
           const res = importSalesHistoryJSON(parsed);
           salesImportCount += res.snapshot.totalSales;
           continue;
         }
 
-        // 2. Detectar Listings en Venta Activos (listings_en_venta_capturado.json)
         if (parsed && (Array.isArray(parsed.listings) || parsed.mercadillos)) {
           const res = importActiveListingsJSON(parsed);
           saveActiveListings(parsed);
@@ -192,26 +194,28 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
           continue;
         }
 
-        // 3. Detectar Banco / Inventario (banco_inventario_capturado.json o array)
-        let rawList: any[] = [];
+        let rawList: Array<Record<string, unknown>> = [];
         if (Array.isArray(parsed)) {
           rawList = parsed;
         } else if (parsed && typeof parsed === "object") {
           if (Array.isArray(parsed.items)) {
             rawList = parsed.items;
           } else {
-            rawList = Object.entries(parsed).map(([key, val]) => {
-              if (typeof val === "number") {
-                return { itemId: Number(key), quantity: val };
-              }
-              if (val && typeof val === "object") {
-                return {
-                  itemId: Number((val as any).itemId || (val as any).id || key),
-                  quantity: Number((val as any).quantity || (val as any).qty || 1),
-                };
-              }
-              return null;
-            }).filter(Boolean);
+            rawList = Object.entries(parsed)
+              .map(([key, val]) => {
+                if (typeof val === "number") {
+                  return { itemId: Number(key), quantity: val };
+                }
+                if (val && typeof val === "object") {
+                  const v = val as Record<string, unknown>;
+                  return {
+                    itemId: Number(v.itemId || v.id || key),
+                    quantity: Number(v.quantity || v.qty || 1),
+                  };
+                }
+                return null;
+              })
+              .filter(Boolean) as Array<Record<string, unknown>>;
           }
         }
 
@@ -245,9 +249,10 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
             bankImportCount = newBankItems.length;
           }
         }
-      } catch (err: any) {
+      } catch (err: unknown) {
+        const message = err instanceof Error ? err.message : "Formato no compatible";
         console.error(`Error procesando archivo ${file.name}:`, err);
-        errors.push(`${file.name}: ${err?.message || "Formato no compatible"}`);
+        errors.push(`${file.name}: ${message}`);
       }
     }
 
@@ -266,7 +271,7 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
     }
 
     if (summaryParts.length > 0) {
-      showToast(`Importación exitosa: ${summaryParts.join(" • ")}`);
+      showToast(`Importación completada: ${summaryParts.join(" | ")}`);
     } else if (errors.length > 0) {
       alert(`No se pudieron procesar los archivos:\n${errors.join("\n")}`);
     } else {
@@ -275,62 +280,44 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
   };
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       {toastMessage && (
-        <div className="fixed bottom-5 right-5 z-50 bg-amber-500 text-slate-950 font-bold px-4 py-2.5 rounded-xl shadow-2xl flex items-center gap-2">
+        <div className="fixed bottom-5 right-5 z-50 bg-amber-500 text-slate-950 font-bold px-4 py-2 shadow-lg flex items-center gap-2 text-xs">
           <span>{toastMessage.text}</span>
         </div>
       )}
 
-      {/* Hero Header Banner */}
-      <div className="rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900/95 to-slate-950 border border-slate-800 p-5 sm:p-6 shadow-xl relative overflow-hidden">
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 relative z-10">
-          <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 shadow-inner shrink-0">
-              <Vault className="w-6 h-6" />
+      <P3rSectionHeader
+        index="03.1"
+        category="INVENTARIO"
+        title="BANCO"
+        subtitle="Existencias de recursos de oficios y valoración a precios de mercadillo"
+        rightSlot={
+          <>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Recursos</span>
+              <span className="p3r-stat-pill-value">{bankStats.uniqueResources.toLocaleString()}</span>
             </div>
-            <div>
-              <div className="flex items-center gap-3">
-                <h1 className="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center gap-2">
-                  Mi Banco
-                </h1>
-                <label
-                  title="Selecciona a la vez banco_inventario, historial_ventas y/o listings_en_venta"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 hover:border-amber-400 text-amber-300 hover:text-white rounded-lg text-xs font-bold transition-all cursor-pointer shadow-sm"
-                >
-                  <Upload className="w-3.5 h-3.5" />
-                  <span>Importar JSONs (Multi-archivo)</span>
-                  <input type="file" accept=".json" multiple onChange={handleImportBank} className="hidden" />
-                </label>
-              </div>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Unidades</span>
+              <span className="p3r-stat-pill-value text-amber-400">{bankStats.totalUnits.toLocaleString()}</span>
             </div>
-          </div>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Valor Estimado</span>
+              <span className="p3r-stat-pill-value text-emerald-400">{bankStats.totalKamasValue.toLocaleString()} K</span>
+            </div>
+            <label
+              title="Importar archivos JSON de banco, historial de ventas o lotes en venta"
+              className="p3r-cmd-btn gap-1.5 px-3 py-2 cursor-pointer"
+            >
+              <Upload className="w-3.5 h-3.5" />
+              <span>Importar JSON</span>
+              <input type="file" accept=".json" multiple onChange={handleImportBank} className="hidden" />
+            </label>
+          </>
+        }
+      />
 
-          {/* Quick Bank Summary Badges */}
-          <div className="grid grid-cols-3 gap-3">
-            <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-3 flex flex-col justify-center">
-              <span className="text-[10px] text-slate-400 font-bold uppercase">Recursos</span>
-              <span className="text-base sm:text-lg font-bold text-slate-100">
-                {bankStats.uniqueResources.toLocaleString()}
-              </span>
-            </div>
-            <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-3 flex flex-col justify-center">
-              <span className="text-[10px] text-slate-400 font-bold uppercase">Unidades</span>
-              <span className="text-base sm:text-lg font-bold text-amber-400">
-                {bankStats.totalUnits.toLocaleString()}
-              </span>
-            </div>
-            <div className="bg-slate-950/60 border border-amber-500/20 rounded-xl p-3 flex flex-col justify-center">
-              <span className="text-[10px] text-slate-400 font-bold uppercase">Valor Banco</span>
-              <span className="text-base sm:text-lg font-bold text-emerald-400 font-mono">
-                {bankStats.totalKamasValue.toLocaleString()} K
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Bank Inventory Direct View */}
       <BankItemDrawer
         bankItems={bankItems}
         marketPrices={marketPrices}

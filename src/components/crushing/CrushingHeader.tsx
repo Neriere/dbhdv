@@ -1,6 +1,5 @@
 import React from 'react';
 import {
-  Zap,
   Sliders,
   Layers,
   Crosshair,
@@ -10,6 +9,8 @@ import { PriceProfile } from '../../types';
 import { CraftableItem } from '../../services/dofusDbService';
 import { DOFUS_BASE_RUNES } from '../../data/dofusRuneWeights';
 import { CrushingViewMode } from './types';
+import { P3rSectionHeader } from '../layout/P3rSectionHeader';
+import { playP3rSfx } from '../../utils/p3rSfx';
 
 interface CrushingHeaderProps {
   crushableItemsCount: number;
@@ -29,76 +30,76 @@ export const CrushingHeader: React.FC<CrushingHeaderProps> = ({
   selectedItem,
 }) => {
   return (
-    <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-900 border border-slate-800 rounded-2xl px-5 py-3.5 shadow-md">
-      <div className="flex items-center gap-3">
-        <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
-          <Zap className="w-5 h-5" />
-        </div>
-        <div>
-          <div className="flex items-center gap-2">
-            <h1 className="font-black text-xl text-white tracking-tight">
-              Rompedora de Runas
-            </h1>
-            <span className="px-2 py-0.5 rounded-full text-xs font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
-              {crushableItemsCount} objetos
-            </span>
-          </div>
-        </div>
-      </div>
+    <div className="space-y-3">
+      <P3rSectionHeader
+        index="01.2"
+        category="OFICIOS Y FORJAMAGIA"
+        title="RUNAS Y ROTURA"
+        subtitle="Forjamagia, coeficientes de rotura y rentabilidad de runas"
+        rightSlot={
+          <>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Objetos</span>
+              <span className="p3r-stat-pill-value">{crushableItemsCount}</span>
+            </div>
 
-      {/* Header Right Actions */}
-      <div className="flex items-center gap-2 flex-wrap">
-        <button
-          type="button"
-          onClick={onOpenDofocusModal}
-          className="flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-950 hover:bg-amber-500/15 text-slate-300 hover:text-amber-300 border border-slate-800 hover:border-amber-500/40 shadow-sm transition-all cursor-pointer"
-          title={`Gestor de Coeficientes de Rotura (${activeProfile?.name || 'Servidor Activo'})`}
-        >
-          <Sliders className="w-3.5 h-3.5 text-amber-400" />
-          <span>Gestor de Coeficientes</span>
-          <span className="px-1.5 py-0.5 rounded-md bg-amber-500/20 text-amber-300 text-[10px] font-mono font-bold">
-            {activeProfile?.name || 'Servidor'}
-          </span>
-        </button>
+            <button
+              type="button"
+              onClick={() => {
+                playP3rSfx('open');
+                onOpenDofocusModal();
+              }}
+              className="dofus-btn-subtle flex items-center gap-2 px-3 py-2"
+              title={`Gestor de Coeficientes de Rotura (${activeProfile?.name || 'Servidor Activo'})`}
+            >
+              <Sliders className="w-3.5 h-3.5 text-sky-400" />
+              <span>Coeficientes</span>
+              <span className="px-1.5 py-0.5 bg-slate-950 border border-slate-700 text-amber-300 text-[10px] font-mono font-bold">
+                {activeProfile?.name || 'Servidor'}
+              </span>
+            </button>
+          </>
+        }
+      />
 
-        {/* View Switcher Tabs */}
-        <div className="flex items-center bg-slate-950 p-1 rounded-xl border border-slate-800 shrink-0 gap-1">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="p3r-seg-group">
           <button
-            onClick={() => setViewMode('catalog')}
-            className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
-              viewMode === 'catalog'
-                ? 'bg-amber-500 text-slate-950 font-black shadow-sm'
-                : 'text-slate-400 hover:text-slate-200'
-            }`}
+            type="button"
+            onClick={() => {
+              playP3rSfx('switch');
+              setViewMode('catalog');
+            }}
+            className={`p3r-seg-btn flex items-center gap-1.5${viewMode === 'catalog' ? ' active' : ''}`}
           >
             <Layers className="w-3.5 h-3.5" />
-            Catálogo
+            <span>Catálogo</span>
           </button>
 
           {selectedItem && (
             <button
-              onClick={() => setViewMode('detail')}
-              className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
-                viewMode === 'detail'
-                  ? 'bg-amber-500 text-slate-950 font-black shadow-sm'
-                  : 'text-slate-400 hover:text-slate-200'
-              }`}
+              type="button"
+              onClick={() => {
+                playP3rSfx('switch');
+                setViewMode('detail');
+              }}
+              className={`p3r-seg-btn flex items-center gap-1.5${viewMode === 'detail' ? ' active' : ''}`}
             >
               <Crosshair className="w-3.5 h-3.5" />
-              Simulador
+              <span>Simulador</span>
             </button>
           )}
 
           <button
-            onClick={() => setViewMode('rune_prices')}
-            className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
-              viewMode === 'rune_prices'
-                ? 'bg-amber-500 text-slate-950 font-black shadow-sm'
-                : 'text-slate-400 hover:text-slate-200'
-            }`}
+            type="button"
+            onClick={() => {
+              playP3rSfx('switch');
+              setViewMode('rune_prices');
+            }}
+            className={`p3r-seg-btn flex items-center gap-1.5${viewMode === 'rune_prices' ? ' active' : ''}`}
           >
             <Tag className="w-3.5 h-3.5" />
-            Precios Runas ({DOFUS_BASE_RUNES.length})
+            <span>Precios de Runas ({DOFUS_BASE_RUNES.length})</span>
           </button>
         </div>
       </div>

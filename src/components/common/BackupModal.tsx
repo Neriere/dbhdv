@@ -225,7 +225,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                       <span className="text-base font-bold font-mono text-white block">
                         Completo
                       </span>
-                      <span className="text-[11px] text-slate-400 font-medium">Rompedora & Listas</span>
+                      <span className="text-[11px] text-slate-400 font-medium">Rotura y Listas</span>
                     </div>
                   </div>
                 </div>

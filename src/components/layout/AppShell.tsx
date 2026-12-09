@@ -1,19 +1,22 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { ActiveTab, Sidebar } from './Sidebar';
 import { TopHeader } from './TopHeader';
+import { getSectionByTab } from './p3rNavConfig';
+import {
+  getStoredBankInventory,
+  getShoppingList,
+} from '../../services/dofusDbService';
+import { playP3rSfx } from '../../utils/p3rSfx';
 
-// Storage key
 const COLLAPSED_KEY = 'dofus_sidebar_collapsed_v1';
 
-// Props
 interface AppShellProps {
-  activeTab:    ActiveTab;
+  activeTab: ActiveTab;
   setActiveTab: (tab: ActiveTab) => void;
-  children:     React.ReactNode;
-  footer?:      React.ReactNode;
+  children: React.ReactNode;
+  footer?: React.ReactNode;
 }
 
-// AppShell manages sidebar state and overall layout
 export const AppShell: React.FC<AppShellProps> = ({
   activeTab,
   setActiveTab,
@@ -21,27 +24,53 @@ export const AppShell: React.FC<AppShellProps> = ({
   footer,
 }) => {
   const [collapsed, setCollapsedState] = useState<boolean>(() => {
-    try { return localStorage.getItem(COLLAPSED_KEY) === 'true'; }
-    catch { return false; }
+    try {
+      return typeof window !== 'undefined' && localStorage.getItem(COLLAPSED_KEY) === 'true';
+    } catch {
+      return false;
+    }
   });
 
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [shoppingCount, setShoppingCount] = useState(getShoppingList().length);
+  const [bankCount, setBankCount] = useState(getStoredBankInventory().length);
 
-  // Persist collapse state
+  const activeSection = getSectionByTab(activeTab);
+
   const setCollapsed = (v: boolean) => {
     setCollapsedState(v);
-    try { localStorage.setItem(COLLAPSED_KEY, String(v)); }
-    catch { /* ignore */ }
+    try {
+      if (typeof window !== 'undefined') {
+        localStorage.setItem(COLLAPSED_KEY, String(v));
+      }
+    } catch {
+      // ignore storage errors
+    }
   };
 
-  // Close mobile sidebar on resize
   useEffect(() => {
-    const onResize = () => { if (window.innerWidth >= 768) setMobileOpen(false); };
+    const hydrate = () => {
+      setShoppingCount(getShoppingList().length);
+      setBankCount(getStoredBankInventory().length);
+    };
+    window.addEventListener('dofus_database_updated', hydrate);
+    window.addEventListener('dofus_shopping_list_updated', hydrate);
+    window.addEventListener('dofus_bank_inventory_updated', hydrate);
+    return () => {
+      window.removeEventListener('dofus_database_updated', hydrate);
+      window.removeEventListener('dofus_shopping_list_updated', hydrate);
+      window.removeEventListener('dofus_bank_inventory_updated', hydrate);
+    };
+  }, []);
+
+  useEffect(() => {
+    const onResize = () => {
+      if (window.innerWidth >= 768) setMobileOpen(false);
+    };
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
   }, []);
 
-  // Close mobile sidebar on ESC
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape' && mobileOpen) setMobileOpen(false);
@@ -50,9 +79,22 @@ export const AppShell: React.FC<AppShellProps> = ({
     return () => window.removeEventListener('keydown', onKey);
   }, [mobileOpen]);
 
+  const badgeBySubTab: Partial<Record<ActiveTab, number>> = {
+    bank: bankCount,
+    shopping: shoppingCount,
+  };
+
   return (
     <div className="app-layout">
-      {/* Fixed top header */}
+      <div className="p3r-backdrop" aria-hidden="true">
+        <div className="p3r-plane-primary" />
+        <div className="p3r-plane-secondary" />
+        <div className="p3r-watermark">{activeSection.watermark}</div>
+      </div>
+
+      <div key={`wipe-a-${activeTab}`} className="p3r-wipe-a" aria-hidden="true" />
+      <div key={`wipe-b-${activeTab}`} className="p3r-wipe-b" aria-hidden="true" />
+
       <TopHeader
         mobileOpen={mobileOpen}
         setMobileOpen={setMobileOpen}
@@ -60,7 +102,6 @@ export const AppShell: React.FC<AppShellProps> = ({
         setActiveTab={setActiveTab}
       />
 
-      {/* Mobile overlay backdrop */}
       {mobileOpen && (
         <div
           className="sidebar-overlay"
@@ -69,7 +110,6 @@ export const AppShell: React.FC<AppShellProps> = ({
         />
       )}
 
-      {/* Body: sidebar + main */}
       <div className="app-body">
         <Sidebar
           activeTab={activeTab}
@@ -84,11 +124,39 @@ export const AppShell: React.FC<AppShellProps> = ({
           className={`app-main${collapsed ? ' sidebar-collapsed' : ''}`}
           id="main-content"
         >
+          {activeSection.subTabs.length > 1 && (
+            <div className="p3r-subtab-bar" role="tablist" aria-label={`Subsecciones de ${activeSection.label}`}>
+              {activeSection.subTabs.map((sub) => {
+                const isSubActive = sub.id === activeTab;
+                const badge = badgeBySubTab[sub.id] ?? 0;
+                return (
+                  <button
+                    key={sub.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSubActive}
+                    onClick={() => {
+                      if (!isSubActive) {
+                        playP3rSfx('switch');
+                        setActiveTab(sub.id);
+                      }
+                    }}
+                    className={`p3r-subtab${isSubActive ? ' active' : ''}`}
+                  >
+                    <span>{sub.label}</span>
+                    {badge > 0 && (
+                      <span className="p3r-subtab-badge">{badge > 99 ? '99+' : badge}</span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
           {children}
         </main>
       </div>
 
-      {/* Footer */}
       {footer && (
         <div className={`app-footer${collapsed ? ' sidebar-collapsed' : ''}`}>
           {footer}

@@ -10,6 +10,7 @@ import { RecipeCalculatorProps } from './types';
 import { useRecipeCalculator } from './useRecipeCalculator';
 import { clearRecipeTreeCache } from '../../services/dofusDbService';
 import { getStoredSalesVolumeMap } from '../../services/salesVolumeService';
+import { P3rSectionHeader } from '../layout/P3rSectionHeader';
 
 export const RecipeCraftingCalculator: React.FC<RecipeCalculatorProps> = ({
   initialSelectedItem,
@@ -136,6 +137,29 @@ export const RecipeCraftingCalculator: React.FC<RecipeCalculatorProps> = ({
   // VIEW MODE B: FULL CATALOG & SEARCH PAGE
   return (
     <div className="space-y-4 w-full">
+      <P3rSectionHeader
+        index="01"
+        category="OFICIOS Y FORJAMAGIA"
+        title="RECETAS"
+        subtitle="Cálculo de fabricación, subcrafteo recursivo y margen neto HDV"
+        rightSlot={
+          <>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Catálogo</span>
+              <span className="p3r-stat-pill-value">{allCraftableItems.length}</span>
+            </div>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Cotizadas</span>
+              <span className="p3r-stat-pill-value text-emerald-400">{quotedCount}</span>
+            </div>
+            <div className="p3r-stat-pill">
+              <span className="p3r-stat-pill-label">Filtradas</span>
+              <span className="p3r-stat-pill-value text-sky-400">{filteredItems.length}</span>
+            </div>
+          </>
+        }
+      />
+
       <RecipeCatalogFilters
         selectedJobId={selectedJobId}
         onSelectJobId={setSelectedJobId}
@@ -176,9 +200,9 @@ export const RecipeCraftingCalculator: React.FC<RecipeCalculatorProps> = ({
 
       {/* User Jobs Global Filter Notice */}
       {isUserJobsEnabled && (
-        <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-xs shadow-sm animate-fade-in">
+        <div className="flex items-center justify-between gap-3 px-4 py-2.5 bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-xs">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-6 h-6 rounded-lg bg-emerald-500/20 flex items-center justify-center shrink-0">
+            <div className="w-6 h-6 bg-emerald-500/20 flex items-center justify-center shrink-0">
               <Briefcase className="w-3.5 h-3.5 text-emerald-400" />
             </div>
             <span className="truncate">
@@ -225,7 +249,7 @@ export const RecipeCraftingCalculator: React.FC<RecipeCalculatorProps> = ({
         </div>
 
         {filteredItems.length === 0 && (
-          <div className="p-12 text-center bg-slate-900 border border-slate-800 rounded-2xl text-slate-400 text-xs">
+          <div className="p-12 text-center bg-slate-900 border border-slate-800 text-slate-400 text-xs">
             No se encontraron objetos con los filtros seleccionados.
           </div>
         )}

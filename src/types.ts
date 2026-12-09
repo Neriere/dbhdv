@@ -245,7 +245,7 @@ export interface ConsolidatedIngredient {
   isChecked?: boolean;
 }
 
-export type DofusTheme = 'bonta' | 'brakmar' | 'pandala' | 'calm';
+export type DofusTheme = 'p3r_azul' | 'p3r_rojo' | 'p3r_naranjo' | 'p3r_amarillo' | 'p3r_mono' | 'p3r_custom';
 
 // Dofusbook Set Calculator Types
 export interface DofusbookIngredientBreakdown {

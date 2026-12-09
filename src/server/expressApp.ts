@@ -1,7 +1,6 @@
 import express from "express";
 import compression from "compression";
 import { initDB } from "./localDataStore";
-import { startHourlyDofocusSync } from "./dofocusBackgroundSync";
 import { requestLogger } from "./middleware/requestLogger";
 import { errorHandler } from "./middleware/errorHandler";
 
@@ -20,7 +19,6 @@ const app = express();
 initDB()
   .then(() => {
     console.log("[Database] Turso schemas initialized.");
-    startHourlyDofocusSync();
   })
   .catch((e) =>
     console.error("[Database Error] Failed to initialize Turso:", e),

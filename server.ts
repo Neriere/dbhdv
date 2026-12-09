@@ -50,7 +50,7 @@ async function startServer() {
   }
 
   const server = app.listen(PORT, HOST, () => {
-    console.log(`[DofusDB Server] Running on http://${HOST}:${PORT}`);
+    console.log(`[DofusDB Server] Running on http://localhost:${PORT} (bound to ${HOST}:${PORT})`);
   });
 
   server.on("error", (err: any) => {

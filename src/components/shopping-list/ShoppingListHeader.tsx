@@ -1,5 +1,7 @@
 import React from "react";
-import { ShoppingCart, Plus, Copy, Check, Trash2 } from "lucide-react";
+import { Plus, Copy, Check, Trash2 } from "lucide-react";
+import { P3rSectionHeader } from "../layout/P3rSectionHeader";
+import { playP3rSfx } from "../../utils/p3rSfx";
 
 interface ShoppingListHeaderProps {
   itemsCount: number;
@@ -17,50 +19,63 @@ export const ShoppingListHeader: React.FC<ShoppingListHeaderProps> = ({
   onClearList,
 }) => {
   return (
-    <div className="bg-slate-900 border border-slate-800 p-4 rounded-2xl shadow-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-      <div className="flex items-center gap-3">
-        <div className="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
-          <ShoppingCart className="w-5 h-5" />
-        </div>
-        <div>
-          <h2 className="text-lg font-black text-white tracking-tight">
-            Lista de Compras
-          </h2>
-        </div>
-      </div>
+    <P3rSectionHeader
+      index="03.2"
+      category="INVENTARIO"
+      title="LISTA DE COMPRAS"
+      subtitle="Desglose de materiales, subfabricación rentable y descuento de banco"
+      rightSlot={
+        <>
+          <div className="p3r-stat-pill">
+            <span className="p3r-stat-pill-label">Recetas</span>
+            <span className="p3r-stat-pill-value">{itemsCount}</span>
+          </div>
 
-      <div className="flex flex-wrap items-center gap-2 w-full md:w-auto justify-end">
-        <button
-          onClick={onOpenSearch}
-          className="px-3 py-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-xl text-xs font-black transition-all flex items-center gap-1.5 shadow-md cursor-pointer"
-        >
-          <Plus className="w-3.5 h-3.5" /> Añadir
-        </button>
+          <button
+            type="button"
+            onClick={() => {
+              playP3rSfx('open');
+              onOpenSearch();
+            }}
+            className="p3r-cmd-btn gap-1.5 px-3.5 py-2"
+          >
+            <Plus className="w-3.5 h-3.5" />
+            <span>Añadir Receta</span>
+          </button>
 
-        {itemsCount > 0 && (
-          <>
-            <button
-              onClick={onCopyChatFormat}
-              className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer"
-            >
-              {copied ? (
-                <Check className="w-3.5 h-3.5 text-emerald-400" />
-              ) : (
-                <Copy className="w-3.5 h-3.5" />
-              )}
-              {copied ? "¡Copiado!" : "Copiar lista"}
-            </button>
+          {itemsCount > 0 && (
+            <>
+              <button
+                type="button"
+                onClick={() => {
+                  playP3rSfx('switch');
+                  onCopyChatFormat();
+                }}
+                className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2"
+              >
+                {copied ? (
+                  <Check className="w-3.5 h-3.5 text-emerald-400" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5" />
+                )}
+                <span>{copied ? "Copiado" : "Copiar Lista"}</span>
+              </button>
 
-            <button
-              onClick={onClearList}
-              className="p-1.5 bg-rose-500/10 hover:bg-rose-500/20 text-rose-400 border border-rose-500/30 rounded-xl transition-all cursor-pointer"
-              title="Vaciar lista"
-            >
-              <Trash2 className="w-4 h-4" />
-            </button>
-          </>
-        )}
-      </div>
-    </div>
+              <button
+                type="button"
+                onClick={() => {
+                  playP3rSfx('close');
+                  onClearList();
+                }}
+                className="dofus-btn-subtle flex items-center justify-center p-2 text-rose-400"
+                title="Vaciar lista"
+              >
+                <Trash2 className="w-4 h-4" />
+              </button>
+            </>
+          )}
+        </>
+      }
+    />
   );
 };

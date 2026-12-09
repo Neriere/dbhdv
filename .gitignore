@@ -90,6 +90,7 @@ src/data/bycGeneratedDb.json
 .vercel/
 .gemini/
 .agents/
+GEMINI.md
 metadata.json
 scratch/
 offline_tokens.json
@@ -100,6 +101,7 @@ docs/
 # Local Testing, Investigative & Offline Maintenance Scripts (Local only)
 scripts/*
 !scripts/syncSuiteContent.js
+!scripts/migrate.ts
 
 # Sniffer Local Launchers, Viewers & Debuggers (Local only)
 iniciar_dbhdv_suite.bat

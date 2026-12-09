@@ -96,7 +96,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
   };
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-3xl p-5 md:p-6 space-y-5 shadow-2xl">
+    <div className="bg-slate-900 border border-slate-800 rounded-lg p-5 md:p-6 space-y-5">
       {/* Top Header Row */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-5">
         <div className="flex items-center gap-4">

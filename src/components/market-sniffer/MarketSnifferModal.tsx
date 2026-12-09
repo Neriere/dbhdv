@@ -223,7 +223,7 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
   return (
     <ModalPortal>
       <div className="fixed inset-0 z-50 flex items-start justify-center py-8 px-3 sm:px-5 overflow-y-auto bg-slate-950/80 backdrop-blur-md animate-in fade-in duration-200">
-      <div className="bg-slate-900 border border-slate-800 rounded-3xl w-full max-w-4xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
+      <div className="bg-slate-900 border border-slate-800 rounded-lg w-full max-w-4xl max-h-[90vh] flex flex-col shadow-xl overflow-hidden">
         {/* Header */}
         <div className="flex items-center justify-between p-5 border-b border-slate-800 bg-slate-950/60">
           <div className="flex items-center gap-3">

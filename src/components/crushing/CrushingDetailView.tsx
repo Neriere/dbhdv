@@ -100,13 +100,13 @@ export const CrushingDetailView: React.FC<CrushingDetailViewProps> = ({
   return (
     <div className="space-y-5">
       {/* Top Return Button & Quick Item Switcher */}
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-lg">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-slate-900 border border-slate-800 rounded-lg p-3.5">
         <button
           onClick={onBackToCatalog}
-          className="flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-black bg-slate-950 text-amber-400 hover:text-amber-300 border border-amber-500/30 hover:border-amber-500/60 transition-all w-fit shadow"
+          className="flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs font-bold bg-slate-950 text-amber-400 hover:text-amber-300 border border-slate-800 hover:border-amber-500/50 transition-colors w-fit cursor-pointer"
         >
           <ChevronLeft className="w-4 h-4" />
-          Volver al Catálogo de Rompedora
+          Volver al Catálogo de Runas y Rotura
         </button>
 
         {/* Quick Switch Dropdown */}

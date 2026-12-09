@@ -178,7 +178,7 @@ export const UserJobsModal: React.FC<UserJobsModalProps> = ({
                 <div className="text-sm font-bold text-white flex items-center gap-2">
                   Usar mis oficios
                   <span className="text-xs font-normal text-slate-400">
-                    (Filtro global activo en Recetas, Rompedora, Ranking, Banco, Mapas & ByC)
+                    (Filtro global activo en Recetas, Runas y Rotura, Rentabilidad, Banco y Se Busca)
                   </span>
                 </div>
                 <div className="text-xs text-slate-400 mt-0.5">

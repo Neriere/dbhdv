@@ -9,6 +9,7 @@ import { JobOptimizerUnifiedPlan } from './JobOptimizerUnifiedPlan';
 import { JobOptimizerMaterialsSummary } from './JobOptimizerMaterialsSummary';
 import { JobOptimizerCatalogTable } from './JobOptimizerCatalogTable';
 import { getNextMilestoneLevel } from '../../../services/jobLevelingService';
+import { P3rSectionHeader } from '../../layout/P3rSectionHeader';
 
 export const JobLevelingOptimizer: React.FC<JobLevelingOptimizerProps> = ({
   initialJobId,
@@ -81,6 +82,13 @@ export const JobLevelingOptimizer: React.FC<JobLevelingOptimizerProps> = ({
 
   return (
     <div className="space-y-5 pb-16">
+      <P3rSectionHeader
+        index="01.3"
+        category="OFICIOS Y FORJAMAGIA"
+        title="NIVEL DE OFICIOS"
+        subtitle="Rutas óptimas de experiencia por oficio, costo por XP y rentabilidad"
+      />
+
       {/* 1. BARRA SUPERIOR DE PARÁMETROS */}
       <JobOptimizerConfigBar
         jobId={jobId}

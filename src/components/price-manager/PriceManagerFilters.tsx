@@ -63,7 +63,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
   categoryCounts,
 }) => {
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 space-y-4 shadow-lg">
+    <div className="p3r-command-bar p-4 sm:p-5 space-y-4">
       <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_220px_auto] gap-3">
         {/* Search input */}
         <div className="relative">

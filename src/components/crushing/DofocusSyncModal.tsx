@@ -289,14 +289,9 @@ export const DofocusSyncModal: React.FC<DofocusSyncModalProps> = ({
     <ModalPortal>
       <div className="fixed inset-0 z-50 flex items-start justify-center py-8 px-4 overflow-y-auto bg-slate-950/80 backdrop-blur-sm animate-fadeIn">
         <div
-          className="bg-slate-900 border border-slate-700/80 rounded-3xl max-w-xl w-full p-5 sm:p-6 shadow-2xl space-y-4 text-slate-200 relative overflow-hidden max-h-[92vh] overflow-y-auto"
+          className="bg-slate-900 border border-slate-700/80 rounded-lg max-w-xl w-full p-5 sm:p-6 shadow-xl space-y-4 text-slate-200 relative overflow-hidden max-h-[92vh] overflow-y-auto"
           onClick={(e) => e.stopPropagation()}
         >
-          {/* Glow accents */}
-          <div className="absolute -top-24 -right-24 w-60 h-60 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute -bottom-24 -left-24 w-60 h-60 bg-sky-500/10 rounded-full blur-3xl pointer-events-none" />
-
-          {/* Header */}
           <div className="flex items-center justify-between gap-3 border-b border-slate-800 pb-3.5">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-2xl bg-amber-500/20 border border-amber-500/40 flex items-center justify-center text-amber-400 shadow-inner shrink-0">

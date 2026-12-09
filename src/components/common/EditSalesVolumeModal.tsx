@@ -121,7 +121,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
         onClick={onClose}
       >
       <div
-        className="bg-slate-900 border border-slate-700/80 rounded-3xl max-w-lg w-full p-5 sm:p-6 shadow-2xl space-y-5 text-slate-200 relative overflow-hidden"
+        className="bg-slate-900 border border-slate-700/80 rounded-lg max-w-lg w-full p-5 sm:p-6 shadow-xl space-y-5 text-slate-200 relative overflow-hidden"
         onClick={(e) => e.stopPropagation()}
         onKeyDown={handleKeyDown}
       >
