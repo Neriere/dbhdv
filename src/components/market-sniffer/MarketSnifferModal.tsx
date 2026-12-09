@@ -19,7 +19,6 @@ import {
 import { triggerLivePriceSync } from '../../services/dofusDbService';
 import { ModalPortal } from '../common/ModalPortal';
 import { MarketSnifferModalProps, PRESET_SERVERS } from './types';
-import { generatePythonScript } from './pythonScriptGenerator';
 import { generateBatScript } from './batScriptGenerator';
 
 export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
@@ -37,6 +36,7 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
   const [communityTokens, setCommunityTokens] = useState<Record<string, string> | null>(null);
   const [tokensLastCalibrated, setTokensLastCalibrated] = useState<string | null>(null);
   const [isLoadingTokens, setIsLoadingTokens] = useState<boolean>(false);
+  const [suiteScriptPreview, setSuiteScriptPreview] = useState<string>('');
 
   useEffect(() => {
     if (isOpen) {
@@ -59,23 +59,24 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
     }
   }, [isOpen]);
 
+  useEffect(() => {
+    if (isOpen && activeTab === 'script' && !suiteScriptPreview) {
+      fetch('/api/market/suite-script')
+        .then((resp) => (resp.ok ? resp.text() : ''))
+        .then((text) => {
+          if (text) setSuiteScriptPreview(text);
+        })
+        .catch(() => {});
+    }
+  }, [isOpen, activeTab, suiteScriptPreview]);
+
   if (!isOpen) return null;
 
   const currentOrigin = typeof window !== 'undefined' ? window.location.origin : 'http://localhost:3000';
-  const batchApiUrl = `${currentOrigin}/api/market/batch-update`;
   const updateApiUrl = `${currentOrigin}/api/market/update`;
-  const dictApiUrl = `${currentOrigin}/api/market/items-dictionary`;
   const activeServerTarget = (selectedServer || activeProfile?.name || 'Draconiros').trim();
   const suiteScriptUrl = `${currentOrigin}/api/market/suite-script`;
   const itemsDbDownloadUrl = `${currentOrigin}/api/market/download-items-db`;
-
-  const pythonScript = generatePythonScript({
-    activeServerTarget,
-    batchApiUrl,
-    updateApiUrl,
-    dictApiUrl,
-    currentOrigin,
-  });
 
   const batContent = generateBatScript({
     activeServerTarget,
@@ -92,20 +93,16 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
 
   const handleCopyScript = async () => {
     try {
-      const resp = await fetch(`/api/market/suite-script`);
-      if (resp.ok) {
-        const text = await resp.text();
-        navigator.clipboard.writeText(text);
+      const text = suiteScriptPreview || (await fetch('/api/market/suite-script').then((r) => (r.ok ? r.text() : '')));
+      if (text) {
+        if (!suiteScriptPreview) setSuiteScriptPreview(text);
+        await navigator.clipboard.writeText(text);
         setCopiedScript(true);
         setTimeout(() => setCopiedScript(false), 2000);
-        return;
       }
-    } catch {
-      // fallback
+    } catch (e) {
+      console.error('Error al copiar dofus_suite.py:', e);
     }
-    navigator.clipboard.writeText(pythonScript);
-    setCopiedScript(true);
-    setTimeout(() => setCopiedScript(false), 2000);
   };
 
   const handleCopyBat = () => {
@@ -117,32 +114,27 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
 
   const handleDownloadScript = async () => {
     try {
-      const resp = await fetch(`/api/market/suite-script`);
-      if (resp.ok) {
-        const text = await resp.text();
-        const blob = new Blob([text], { type: 'text/x-python;charset=utf-8' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = `dofus_suite.py`;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-        return;
+      const resp = await fetch('/api/market/suite-script');
+      if (!resp.ok) {
+        throw new Error(`HTTP ${resp.status}`);
       }
-    } catch {
-      // fallback
+      const text = await resp.text();
+      const blob = new Blob([text], { type: 'text/x-python;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'dofus_suite.py';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      setDownloadSuccessToast('Descarga completada: dofus_suite.py');
+      setTimeout(() => setDownloadSuccessToast(null), 4000);
+    } catch (e) {
+      console.error('Error al descargar dofus_suite.py:', e);
+      setDownloadSuccessToast('Error descargando dofus_suite.py desde /api/market/suite-script');
+      setTimeout(() => setDownloadSuccessToast(null), 4000);
     }
-    const blob = new Blob([pythonScript], { type: 'text/x-python;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `dofus_suite.py`;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
   };
 
   const handleDownloadItemsDb = async () => {
@@ -162,29 +154,6 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
       URL.revokeObjectURL(url);
     } catch (e) {
       console.warn("Items DB download error:", e);
-    }
-  };
-
-  const handleDownloadCalibrator = async () => {
-    try {
-      const resp = await fetch('/api/market/calibrator-script');
-      if (!resp.ok) {
-        throw new Error(`HTTP ${resp.status}`);
-      }
-      const text = await resp.text();
-      const blob = new Blob([text], { type: 'text/x-python;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
-      link.href = url;
-      link.download = 'calibrar_token.py';
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
-      setDownloadSuccessToast('Descarga completada: calibrar_token.py');
-      setTimeout(() => setDownloadSuccessToast(null), 4000);
-    } catch (e) {
-      console.error("Error al descargar calibrador:", e);
     }
   };
 
@@ -590,7 +559,7 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
               </div>
 
               <pre className="bg-slate-950 border border-slate-800 rounded-2xl p-4 text-[11px] font-mono text-slate-300 overflow-x-auto max-h-[380px] select-all leading-relaxed">
-                {pythonScript}
+                {suiteScriptPreview || '# Cargando dofus_suite.py desde /api/market/suite-script...'}
               </pre>
             </div>
           )}

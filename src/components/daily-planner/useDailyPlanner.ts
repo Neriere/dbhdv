@@ -152,7 +152,6 @@ export function useDailyPlanner({
 
   // Sales History & Active Listings Integration
   const { soldStats, activeSummary } = useSalesHistory();
-  const [plannerMainTab, setPlannerMainTab] = useState<'craft_planner' | 'sales_analytics'>('craft_planner');
 
   const soldStatsMap = useMemo(() => {
     const map = new Map<number, ItemSoldStats>();
@@ -745,8 +744,6 @@ export function useDailyPlanner({
     soldStats,
     activeSummary,
     soldStatsMap,
-    plannerMainTab,
-    setPlannerMainTab,
     plannedCrafts,
     summary,
     materialsSummary,

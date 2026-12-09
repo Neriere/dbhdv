@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { SalesAnalyticsView } from '../planner/SalesAnalyticsView';
 import { UserJobsModal } from '../common/UserJobsModal';
 import { addToShoppingList } from '../../services/dofusDbService';
 import { DailyCraftPlannerProps } from './types';
@@ -70,11 +69,8 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
     showPostedDrawer,
     setShowPostedDrawer,
     justPostedNotice,
-    soldStats,
     activeSummary,
     soldStatsMap,
-    plannerMainTab,
-    setPlannerMainTab,
     plannedCrafts,
     summary,
     materialsSummary,
@@ -83,7 +79,6 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
     handleUndoPosted,
     handleClearAllPosted,
     handleResetAllFilters,
-    handleSelectRecipeById,
     marketPrices,
   } = useDailyPlanner(props);
 
@@ -102,17 +97,9 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
         onOpenJobsModal={() => setIsJobsModalOpen(true)}
         onAddAllToShoppingList={handleAddAllToShoppingList}
         addedAllNotice={addedAllNotice}
-        plannerMainTab={plannerMainTab}
-        setPlannerMainTab={setPlannerMainTab}
-        soldStatsCount={soldStats.length}
-        activeTotalLots={activeSummary.totalLots}
       />
 
-      {plannerMainTab === 'sales_analytics' ? (
-        <SalesAnalyticsView onSelectRecipeForCalculator={handleSelectRecipeById} />
-      ) : (
-        <>
-          <DailyPlannerConfig
+      <DailyPlannerConfig
             marketChannel={marketChannel}
             setMarketChannel={setMarketChannel}
             budget={budget}
@@ -210,8 +197,6 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
             onSelectForCrushing={props.onSelectForCrushing}
             onAddToCart={handleAddToCart}
           />
-        </>
-      )}
 
       <UserJobsModal
         isOpen={isJobsModalOpen}
