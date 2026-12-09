@@ -29,11 +29,12 @@ from exporters.html_viewer import (
 
 def run_sniffer_storage():
     km = load_keymap()
-    inv_tok = km.get("inventory", "irl")
-    storage_tok = km.get("storage", "irl")
+    inv_tok = km.get("inventory", "iuf")
+    storage_tok = km.get("storage", "iuf")
     target_tokens = (
         f"type.ankama.com/{inv_tok}".encode("ascii"),
         f"type.ankama.com/{storage_tok}".encode("ascii"),
+        b"type.ankama.com/iuf",
         b"type.ankama.com/irl",
         b"type.ankama.com/isb",
         b"type.ankama.com/hlp",

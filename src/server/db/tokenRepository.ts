@@ -1,9 +1,10 @@
 import { database, initDB } from "../localDataStore";
 
 export const DEFAULT_COMMUNITY_TOKENS: Record<string, string> = {
-  price_list: "jzn",
-  inventory: "isb",
-  storage: "hlp",
+  price_list: "kjo",
+  quotations: "ivo",
+  inventory: "iuf",
+  storage: "iuf",
   sales_history: "kyo",
   active_listings: "ket",
 };

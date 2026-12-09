@@ -16305,8 +16305,8 @@ export const PRESET_CRAFTABLE_ITEMS: PresetCraftableItem[] = [
     "recipeData": {
       "id": 9690,
       "resultId": 9690,
-      "ingredientIds": [31522, 31517, 16498],
-      "quantities": [10, 2, 2],
+      "ingredientIds": [31517, 31522, 16498],
+      "quantities": [2, 10, 2],
       "jobId": 24
     }
   },

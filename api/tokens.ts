@@ -2,10 +2,10 @@ import fs from "fs";
 import path from "path";
 
 export const DEFAULT_COMMUNITY_TOKENS: Record<string, string> = {
-  price_list: "jzs",
-  quotations: "ire",
-  inventory: "isb",
-  storage: "hlp",
+  price_list: "kjo",
+  quotations: "ivo",
+  inventory: "iuf",
+  storage: "iuf",
   sales_history: "kyo",
   active_listings: "ket",
 };

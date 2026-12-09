@@ -1,11 +1,11 @@
 {
-  "current_token": "jzs",
-  "price_list": "jzs",
-  "quotations": "ire",
-  "inventory": "irl",
-  "storage": "irl",
+  "current_token": "kjo",
+  "price_list": "kjo",
+  "quotations": "ivo",
+  "inventory": "iuf",
+  "storage": "iuf",
   "sales_history": "kyo",
   "active_listings": "ket",
-  "last_synced_cloud": "2026-10-09 17:50:00",
-  "last_calibrated": "2026-10-09 17:50:00"
+  "last_synced_cloud": "2026-12-09 11:05:00",
+  "last_calibrated": "2026-12-09 11:05:00"
 }

@@ -69,7 +69,6 @@ def extract_type_tokens(buf):
 def parse_dofus_item_submessage(sub):
     off = 0
     sub_fields = {}
-    inner_item = None
     while off < len(sub):
         t, r = decode_varint(sub, off)
         if r == 0:
@@ -85,13 +84,7 @@ def parse_dofus_item_submessage(sub):
             l, r2 = decode_varint(sub, off)
             if r2 == 0 or off + r2 + l > len(sub):
                 break
-            off += r2
-            inner_bytes = sub[off:off + l]
-            off += l
-            if fn in (1, 4, 5) and len(inner_bytes) >= 8:
-                res = parse_dofus_item_submessage(inner_bytes)
-                if res:
-                    inner_item = res
+            off += r2 + l
         elif wt == 1:
             off += 8
         elif wt == 5:
@@ -99,11 +92,14 @@ def parse_dofus_item_submessage(sub):
         else:
             break
 
-    # Si hay un ObjectItem anidado dentro de un wrapper de slot (Field 1), ese es el objeto real
-    if inner_item:
-        return inner_item
+    # Dofus Unity 3.8.2.5: Field 6 es GID, Field 5 es Qty, Field 4 es UID
+    if 6 in sub_fields and 10 <= sub_fields[6] <= 70000 and 4 in sub_fields:
+        gid = sub_fields[6]
+        qty = sub_fields.get(5, 1)
+        uid = sub_fields.get(4, 0)
+        return (gid, qty, uid)
 
-    # Dofus Unity 3.6: Field 4 es GID, Field 3 es Qty, Field 5 es UID
+    # Dofus Unity 3.6/3.7: Field 4 es GID, Field 3 es Qty, Field 5 es UID
     if 4 in sub_fields and 10 <= sub_fields[4] <= 70000 and 5 in sub_fields:
         gid = sub_fields[4]
         qty = sub_fields.get(3, 1)

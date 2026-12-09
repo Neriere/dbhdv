@@ -1,3 +1,4 @@
+import "dotenv/config";
 import { EventEmitter } from "events";
 import { createClient, type Client } from "@libsql/client";
 

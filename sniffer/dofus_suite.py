@@ -102,26 +102,12 @@ from sniffers.storage_sniffer import (
     run_sniffer_storage,
 )
 
-from sniffers.sales_sniffer import (
-    parse_single_sale_submessage,
-    extract_sales_entries,
-    run_sniffer_sales,
-)
-
-from sniffers.listings_sniffer import (
-    parse_active_listing_entry,
-    extract_active_listings,
-    run_sniffer_active_listings,
-)
-
 from calibrator.calibrator import (
     run_calibrator_market,
     run_calibrator_quotations,
     run_calibrator_storage,
     inspect_packet_contents,
     find_target_matches,
-    run_calibrator_sales,
-    run_calibrator_active_listings,
 )
 
 from sniffers.bundle_sniffer import (
@@ -154,12 +140,6 @@ def main():
         elif mode_arg == "2":
             run_sniffer_storage()
             return
-        elif mode_arg == "3":
-            run_sniffer_sales()
-            return
-        elif mode_arg == "4":
-            run_sniffer_active_listings()
-            return
         elif mode_arg == "9":
             run_calibrator_storage()
             return
@@ -167,7 +147,7 @@ def main():
     while True:
         print_menu()
         try:
-            choice = input("Selecciona una opción [1-6, 7-13, 0]: ").strip().lower()
+            choice = input("Selecciona una opción [S, 1, 2, 5, 7-9, 12-13, 0]: ").strip().lower()
         except (KeyboardInterrupt, EOFError):
             print("\n¡Hasta pronto!")
             break
@@ -178,24 +158,14 @@ def main():
             run_sniffer_market()
         elif choice == "2":
             run_sniffer_storage()
-        elif choice == "3":
-            run_sniffer_sales()
-        elif choice == "4":
-            run_sniffer_active_listings()
         elif choice == "5":
             open_storage_viewer()
-        elif choice == "6":
-            open_sales_viewer()
         elif choice == "7":
             run_calibrator_market()
         elif choice == "8":
             run_calibrator_quotations()
         elif choice == "9":
             run_calibrator_storage()
-        elif choice == "10":
-            run_calibrator_sales()
-        elif choice == "11":
-            run_calibrator_active_listings()
         elif choice == "12":
             sync_tokens_from_cloud(silent=False)
         elif choice in ("13", "12", "d", "diag"):

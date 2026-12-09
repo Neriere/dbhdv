@@ -56,11 +56,18 @@ def extract_market_universal(buf):
             if wtype == 0:
                 v, r = decode_varint(b, off)
                 off += r
-                if depth <= 1:
-                    if fnum in (1, 2) and (10 <= v <= 65000):
-                        if is_valid_market_item(v) or item_id == 0:
-                            item_id = v
-                    elif fnum == 5 and (10 <= v <= 65000) and (item_id == 0 or not is_valid_market_item(item_id)):
+                if depth == 0:
+                    if fnum == 3 and (10 <= v <= 70000) and is_valid_market_item(v):
+                        item_id = v
+                    elif fnum in (1, 2) and (10 <= v <= 70000) and is_valid_market_item(v) and item_id == 0:
+                        item_id = v
+                elif depth == 1:
+                    if fnum == 5 and (10 <= v <= 70000) and is_valid_market_item(v):
+                        item_id = v
+                    elif fnum in (1, 2, 3) and (10 <= v <= 70000) and is_valid_market_item(v) and item_id == 0:
+                        item_id = v
+                elif depth == 2:
+                    if fnum == 5 and (10 <= v <= 70000) and is_valid_market_item(v):
                         item_id = v
                 if depth == 1 and fnum in (2, 3, 4) and 50 <= v <= 2_000_000_000 and v != item_id:
                     offer_prices.append(v)
@@ -73,7 +80,7 @@ def extract_market_universal(buf):
                 off += length
                 if depth < 3:
                     walk(data, depth + 1)
-                if depth <= 1:
+                if depth <= 2:
                     p_ints = decode_packed_varints(data)
                     cl = clean_ladder(p_ints)
                     if 1 <= len(cl) <= 4 and all(p >= 0 for p in cl) and any(p > 10 for p in cl):
@@ -88,14 +95,14 @@ def extract_market_universal(buf):
     walk(buf)
     return item_id, ladders, offer_prices
 
-def parse_market_message(buf, market_token="jzn"):
+def parse_market_message(buf, market_token="kjo"):
     """
     Decodifica ÚNICAMENTE paquetes que contienen el TypeURL de mercadillo verificado.
     Localiza la sub-estructura protobuf (tag 0x12) tras el TypeURL para aislar
     los datos reales del objeto e ignorar ruido de envoltorio u otros paquetes.
     """
     if not market_token or market_token == "No calibrado":
-        market_token = "jzn"
+        market_token = "kjo"
     t_bytes = f"type.ankama.com/{market_token}".encode("ascii")
 
     # 1. Búsqueda directa por token principal calibrado
@@ -272,13 +279,30 @@ def _decode_quotation_payload(payload_data, now_ts=None):
             else:
                 break
 
-        # Distinción de protocolo Dofus 3.6 legacy vs Dofus 3.7 oficial
-        # En Dofus 3.7 oficial (token ire):
-        #   f_num 1 (varint) = price
-        #   f_num 2 (varint) = item_id
-        #   f_num 3 (string) = date_str (ISO)
-        #   f_num 4 (varint) = volume
-        if 3 in strings:
+        # Distinción de protocolo Dofus 3.6 legacy vs 3.7 (ire) vs 3.8.2.5 (ivo)
+        # En Dofus 3.8.2.5 (token ivo):
+        #   f_num 1 (varint) = volume
+        #   f_num 2 (varint) = price
+        #   f_num 3 (varint) = item_id
+        #   f_num 4 (string) = date_str (ISO)
+        is_v38_format = False
+        if 4 in strings and varints.get(3, 0) < 1_000_000_000:
+            is_v38_format = True
+            vol = varints.get(1, 1)
+            price = varints.get(2, 0)
+            iid = varints.get(3, 0)
+            date_str = strings.get(4, "")
+            if iid > 0 and is_valid_market_item(iid):
+                item_id_found = iid
+            ts = 0
+            if date_str and any(c.isdigit() for c in date_str):
+                try:
+                    cleaned = date_str.split(".")[0].replace("Z", "+00:00")
+                    ts = datetime.datetime.fromisoformat(cleaned).timestamp()
+                except Exception:
+                    pass
+            entry = {"date": date_str, "price": price, "volume": vol, "item_id": iid, "ts": ts}
+        elif 3 in strings:
             price = varints.get(1, 0)
             iid = varints.get(2, 0)
             date_str = strings.get(3, "")
@@ -355,7 +379,12 @@ def _decode_quotation_payload(payload_data, now_ts=None):
             entry = {"date": date_str, "price": price, "volume": vol, "item_id": iid, "ts": ts}
 
         if entry and (entry["price"] > 0 or entry["volume"] > 0):
-            if fnum_e == 1:
+            if is_v38_format:
+                if fnum_e == 1:
+                    entries_24h.append(entry)
+                elif fnum_e == 2:
+                    entries_30d.append(entry)
+            elif fnum_e == 1:
                 entries_24h.append(entry)
             elif fnum_e == 2:
                 entries_30d.append(entry)

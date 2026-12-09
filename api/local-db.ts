@@ -168,12 +168,20 @@ export default async function handler(req: any, res: any) {
             args: [],
           },
         },
+        {
+          type: "execute",
+          stmt: {
+            sql: `SELECT item_id, coefficient, updated_at, is_manual, manual_updated_at FROM profile_coefficients WHERE profile_id = ?`,
+            args: [{ type: "integer", value: String(profileId) }],
+          },
+        },
       ]);
 
       const priceRows = data?.results?.[0]?.response?.result?.rows || [];
       const volumeRows = data?.results?.[1]?.response?.result?.rows || [];
       const profileRows = data?.results?.[2]?.response?.result?.rows || [];
       const metaRows = data?.results?.[3]?.response?.result?.rows || [];
+      const coeffRows = data?.results?.[4]?.response?.result?.rows || [];
 
       let syncStatus: any = null;
       if (metaRows.length > 0) {
@@ -222,11 +230,30 @@ export default async function handler(req: any, res: any) {
         categoryLabel: String((r[5]?.value ?? r[5]) || "Monocuenta Clásico"),
       }));
 
+      const coefficients: Record<number, number> = {};
+      const coefficientUpdatedAt: Record<number, number> = {};
+      const manualEdits: Record<number, number> = {};
+      for (const r of coeffRows) {
+        const id = Number(r[0]?.value ?? r[0]);
+        const coeff = Number(r[1]?.value ?? r[1]);
+        const upd = Number(r[2]?.value ?? r[2]) || 0;
+        const isManual = Number(r[3]?.value ?? r[3]) === 1;
+        const manualUpd = Number(r[4]?.value ?? r[4]) || 0;
+        if (id > 0 && coeff > 0) {
+          coefficients[id] = coeff;
+          if (upd > 0) coefficientUpdatedAt[id] = upd;
+          if (isManual) manualEdits[id] = manualUpd || upd || Date.now();
+        }
+      }
+
       return res.status(200).json({
         items: [],
         recipes: [],
         prices,
         priceUpdatedAt,
+        coefficients,
+        coefficientUpdatedAt,
+        manualEdits,
         salesVolume,
         activePriceProfileId: profileId,
         priceProfiles: priceProfiles.length > 0 ? priceProfiles : [
@@ -234,14 +261,14 @@ export default async function handler(req: any, res: any) {
         ],
         syncStatus: syncStatus || {
           lastSyncTimestamp: Date.now(),
-          totalImported: 12348,
-          recipesCount: 4876,
-          equipablesCount: 3918,
-          consumablesCount: 2096,
-          resourcesCount: 4713,
-          cosmeticsOmittedCount: 9206,
+          totalImported: 12475,
+          recipesCount: 4768,
+          equipablesCount: 4976,
+          consumablesCount: 1774,
+          resourcesCount: 3883,
+          cosmeticsOmittedCount: 0,
           isLoading: false,
-          progressMessage: "Base de datos sincronizada (Dofus 3.7)",
+          progressMessage: "Base de datos sincronizada (Dofus 3.8.2.5)",
           progressPercent: 100,
           currentStep: "Completado",
           totalSteps: 3,

@@ -90,7 +90,7 @@ export async function executeBootstrapFetch(): Promise<BootstrapResponse> {
   let finalItems = bootstrap.items;
   let finalRecipes = bootstrap.recipes;
 
-  if (!finalItems || finalItems.length < 100) {
+  if (!finalItems || finalItems.length < 1000) {
     try {
       const seed = await getDofusDbSeedDataAsync();
       if (seed.items && seed.items.length > 0) {
