@@ -419,26 +419,18 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
                     </span>
                   )}
                 </div>
-                <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 text-xs">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
                   <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5">
                     <span className="text-[10px] text-slate-400 block font-semibold uppercase">Mercadillo</span>
-                    <span className="font-mono font-bold text-amber-400 text-sm">{communityTokens?.price_list ? `'${communityTokens.price_list}'` : "'jzn'"}</span>
+                    <span className="font-mono font-bold text-amber-400 text-sm">{communityTokens?.price_list ? `'${communityTokens.price_list}'` : "'kjo'"}</span>
                   </div>
                   <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5">
-                    <span className="text-[10px] text-slate-400 block font-semibold uppercase">En Venta (Listings)</span>
-                    <span className="font-mono font-bold text-emerald-400 text-sm">{communityTokens?.active_listings ? `'${communityTokens.active_listings}'` : "'ket'"}</span>
+                    <span className="text-[10px] text-slate-400 block font-semibold uppercase">Cotizaciones</span>
+                    <span className="font-mono font-bold text-emerald-400 text-sm">{communityTokens?.quotations ? `'${communityTokens.quotations}'` : "'ivo'"}</span>
                   </div>
                   <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5">
-                    <span className="text-[10px] text-slate-400 block font-semibold uppercase">Inventario</span>
-                    <span className="font-mono font-bold text-cyan-400 text-sm">{communityTokens?.inventory ? `'${communityTokens.inventory}'` : "'isb'"}</span>
-                  </div>
-                  <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5">
-                    <span className="text-[10px] text-slate-400 block font-semibold uppercase">Almacén (Banco)</span>
-                    <span className="font-mono font-bold text-indigo-400 text-sm">{communityTokens?.storage ? `'${communityTokens.storage}'` : "'hlp'"}</span>
-                  </div>
-                  <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5">
-                    <span className="text-[10px] text-slate-400 block font-semibold uppercase">Historial Ventas</span>
-                    <span className="font-mono font-bold text-purple-400 text-sm">{communityTokens?.sales_history ? `'${communityTokens.sales_history}'` : "'kyo'"}</span>
+                    <span className="text-[10px] text-slate-400 block font-semibold uppercase">Almacén (Inventario / Banco)</span>
+                    <span className="font-mono font-bold text-cyan-400 text-sm">{(communityTokens?.storage || communityTokens?.inventory) ? `'${communityTokens.storage || communityTokens.inventory}'` : "'iuf'"}</span>
                   </div>
                 </div>
                 <p className="text-[11px] text-slate-400">
@@ -463,7 +455,7 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
                       onClick={handleDownloadBat}
                       className="px-4 py-2 bg-amber-500 hover:bg-amber-400 text-slate-950 rounded-xl text-xs font-black flex items-center gap-1.5 cursor-pointer transition-colors shadow-lg shadow-amber-500/20"
                     >
-                      <Download className="w-4 h-4" /> Descargar .BAT (Suite Unificada 3.6)
+                      <Download className="w-4 h-4" /> Descargar .BAT (Suite Unificada 3.8.2.5)
                     </button>
                   </div>
                 </div>
@@ -471,13 +463,13 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
                   <div className="bg-slate-900/90 border border-amber-500/20 rounded-xl p-3 space-y-2">
                     <span className="text-[11px] font-bold text-amber-400 uppercase tracking-wider block">
-                      Suite Unificada Todo en Uno (12 Opciones)
+                      Suite Unificada Dofus 3.8.2.5
                     </span>
                     <ul className="space-y-1 text-xs text-slate-300">
-                      <li>• <strong>[1-4] Sniffers en Vivo:</strong> Mercadillo HDV, Almacén Unificado, Historial de Ventas y Listings Activos.</li>
-                      <li>• <strong>[5-6] Visores Web Locales:</strong> Visualización offline de tu inventario y tus ventas.</li>
-                      <li>• <strong>[7-10] Calibradores Automáticos:</strong> Auto-detección interactiva de tokens con 1 solo clic en el juego.</li>
-                      <li>• <strong>[11] Sincronización Cloud:</strong> Descarga y subida de tokens verificados con la comunidad de DBHDV.</li>
+                      <li>• <strong>[1-2, S] Sniffers en Vivo:</strong> Mercadillo HDV, Cotizaciones y Almacén Unificado (Inventario + Banco + Merkasako).</li>
+                      <li>• <strong>[5] Visor Web Local:</strong> Visualización offline de tu almacén capturado.</li>
+                      <li>• <strong>[7-9] Calibradores Automáticos:</strong> Auto-detección interactiva de tokens para Mercadillo, Cotizaciones y Almacén.</li>
+                      <li>• <strong>[12] Sincronización Cloud:</strong> Descarga de tokens verificados con la comunidad de DBHDV.</li>
                     </ul>
                   </div>
 
@@ -486,7 +478,7 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
                       ¿Cómo funciona tras cada mantenimiento semanal?
                     </span>
                     <p className="text-xs text-slate-400">
-                      La suite intenta primero descargar los tokens actualizados desde DBHDV Cloud. Si eres el primer usuario en conectarte tras un parche de Ankama, puedes calibrar el token con la opción <strong>[10]</strong> (o <strong>[7-9]</strong>) en el menú del .bat y compartirlo con la comunidad para que los demás lo reciban al instante.
+                      La suite intenta primero descargar los tokens actualizados desde DBHDV Cloud. Si eres el primer usuario en conectarte tras un parche de Ankama, puedes calibrar el token con las opciones <strong>[7-9]</strong> en el menú del .bat y compartirlo con la comunidad para que los demás lo reciban al instante.
                     </p>
                   </div>
                 </div>
@@ -537,7 +529,7 @@ export const MarketSnifferModal: React.FC<MarketSnifferModalProps> = ({
                     <Terminal className="w-4 h-4 text-emerald-400" /> Código Fuente Python (dofus_suite.py) &mdash; {activeServerTarget}
                   </h4>
                   <p className="text-xs text-slate-400 mt-0.5">
-                    Suite Unificada de captura en vivo, visor visual offline de almacén e historial, y calibrador interactivo.
+                    Suite Unificada de captura en vivo (Mercadillo, Cotizaciones y Almacén), visor visual offline y calibrador interactivo.
                   </p>
                 </div>
                 <div className="flex items-center gap-2">
