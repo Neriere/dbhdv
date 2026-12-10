@@ -7,11 +7,13 @@ import os
 import sys
 import time
 import json
+import datetime
 import threading
-from scapy.all import sniff, TCP, Raw, IP
+from scapy.all import sniff, AsyncSniffer, TCP, Raw, IP
 
 from core.config import (
     INVENTORY_OUTPUT,
+    init_session_log,
     log_sniffer_event,
     load_keymap,
 )
@@ -124,7 +126,7 @@ def run_sniffer_storage():
                         burst_stream.clear()
                         burst_started = False
 
-                    print(f"\n\n  ⚙️ Decodificando {len(raw_data):,} bytes de almacenamiento...")
+                    print(f"\n\n  Decodificando {len(raw_data):,} bytes de almacenamiento...")
                     raw_items = extract_items_recursive(raw_data)
 
                     accumulated_items = {}
@@ -136,7 +138,7 @@ def run_sniffer_storage():
 
                     items_snapshot = list(accumulated_items.values())
                     if not items_snapshot:
-                        print("  ⚠️ La ráfaga no contenía slots válidos. Continuando escucha...")
+                        print("  [Aviso] La ráfaga no contenía slots válidos. Continuando escucha...")
                         continue
 
                     total_slots = len(items_snapshot)
@@ -164,7 +166,7 @@ def run_sniffer_storage():
                             json.dump(saved_data, f, indent=2, ensure_ascii=False)
                         now_str = datetime.datetime.now().strftime("%H:%M:%S")
                         print("\n" + "=" * 70)
-                        print(f"  [{now_str}] 🎉 ¡ALMACÉN CAPTURADO Y GUARDADO CON ÉXITO!")
+                        print(f"  [{now_str}] ALMACÉN CAPTURADO Y GUARDADO CON ÉXITO")
                         print("=" * 70)
                         print(f"  • Slots detectados   : {total_slots:,}")
                         print(f"  • Unidades totales   : {total_units:,}")
