@@ -50,6 +50,8 @@ check_and_elevate_admin()
 from core.items_db import (
     ITEMS_NAME_MAP,
     load_items_dictionary,
+    download_items_catalog,
+    refresh_unresolved_names,
     get_item_name,
     is_valid_market_item,
     is_valid_market_ladder,

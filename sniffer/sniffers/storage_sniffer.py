@@ -19,6 +19,7 @@ from core.config import (
 )
 from core.items_db import (
     load_items_dictionary,
+    refresh_unresolved_names,
     get_item_name,
 )
 from core.protobuf_decoder import (
@@ -145,6 +146,7 @@ def run_sniffer_storage():
                     total_units = sum(q for _, q, _ in items_snapshot)
                     unique_types = len(set(gid for gid, _, _ in items_snapshot))
 
+                    refresh_unresolved_names([gid for gid, _, _ in items_snapshot])
                     items_list = [
                         {"uid": str(uid), "itemId": gid, "name": get_item_name(gid), "quantity": qty}
                         for gid, qty, uid in items_snapshot

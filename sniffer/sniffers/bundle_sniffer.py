@@ -23,6 +23,7 @@ from core.config import (
 )
 from core.items_db import (
     load_items_dictionary,
+    refresh_unresolved_names,
     get_item_name,
     load_item_categories,
     classify_batch_market,
@@ -134,6 +135,7 @@ def run_sniffer_session_bundle():
         try:
             total_slots = len(items_snapshot)
             total_units = sum(q for _, q, _ in items_snapshot)
+            refresh_unresolved_names([gid for gid, _, _ in items_snapshot])
             items_list = [
                 {"uid": str(uid), "itemId": gid, "name": get_item_name(gid), "quantity": qty}
                 for gid, qty, uid in items_snapshot
