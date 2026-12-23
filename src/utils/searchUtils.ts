@@ -45,7 +45,7 @@ export function matchesSearchQuery(
 /**
  * Creates a debounced function that delays invoking callback until after wait milliseconds.
  */
-export function debounce<T extends (...args: any[]) => void>(
+export function debounce<T extends (...args: never[]) => void>(
   callback: T,
   wait = 150
 ): (...args: Parameters<T>) => void {

@@ -132,13 +132,13 @@ export const BackupModal: React.FC<BackupModalProps> = ({
     <ModalPortal>
       <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/80 backdrop-blur-md animate-in fade-in duration-200">
       <div
-        className="relative w-full max-w-2xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]"
+ className="relative w-full max-w-2xl bg-slate-900 border border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-800 bg-slate-950/50">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+            <div className="w-9 h-9 bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
               <Database className="w-5 h-5" />
             </div>
             <div>
@@ -194,12 +194,12 @@ export const BackupModal: React.FC<BackupModalProps> = ({
         <div className="p-6 overflow-y-auto space-y-6 flex-1">
           {activeTab === 'export' ? (
             <div className="space-y-5">
-              <div className="rounded-xl bg-slate-950/60 border border-slate-800/80 p-4 space-y-3">
+              <div className="bg-slate-950/60 border border-slate-800/80 p-4 space-y-3">
                 <span className="text-xs font-bold text-slate-300 uppercase tracking-wider block">
                   Resumen de datos a respaldar:
                 </span>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                  <div className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-3">
+                  <div className="p-3 bg-slate-900/80 border border-slate-800 flex items-center gap-3">
                     <Coins className="w-5 h-5 text-amber-400 shrink-0" />
                     <div>
                       <span className="text-base font-bold font-mono text-white block">
@@ -209,7 +209,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                     </div>
                   </div>
 
-                  <div className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-3">
+                  <div className="p-3 bg-slate-900/80 border border-slate-800 flex items-center gap-3">
                     <Vault className="w-5 h-5 text-emerald-400 shrink-0" />
                     <div>
                       <span className="text-base font-bold font-mono text-white block">
@@ -219,7 +219,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                     </div>
                   </div>
 
-                  <div className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 flex items-center gap-3 col-span-2 sm:col-span-1">
+                  <div className="p-3 bg-slate-900/80 border border-slate-800 flex items-center gap-3 col-span-2 sm:col-span-1">
                     <Activity className="w-5 h-5 text-purple-400 shrink-0" />
                     <div>
                       <span className="text-base font-bold font-mono text-white block">
@@ -231,7 +231,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                 </div>
               </div>
 
-              <div className="flex items-start gap-3 p-3.5 rounded-xl bg-blue-500/10 border border-blue-500/20 text-xs text-blue-200">
+              <div className="flex items-start gap-3 p-3.5 bg-blue-500/10 border border-blue-500/20 text-xs text-blue-200">
                 <ShieldCheck className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
                 <p>
                   El archivo generado contiene una instantánea JSON completa compatible con cualquier navegador. Podrás restaurarlo en cualquier momento o trasladarlo a otro dispositivo.
@@ -241,7 +241,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
               <button
                 type="button"
                 onClick={handleExport}
-                className="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2.5 transition-all cursor-pointer"
+                className="w-full py-3.5 px-5 bg-amber-500 hover:bg-amber-400 border border-amber-300/60 text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2.5 transition-all cursor-pointer"
               >
                 <Download className="w-5 h-5" />
                 <span>Descargar Copia de Seguridad (.json)</span>
@@ -260,7 +260,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
 
               <div
                 onClick={() => fileInputRef.current?.click()}
-                className="border-2 border-dashed border-slate-700 hover:border-amber-500/60 rounded-2xl p-6 text-center cursor-pointer transition-colors bg-slate-950/40 hover:bg-slate-950/80 group"
+ className="border-2 border-dashed border-slate-700 hover:border-amber-500/60 p-6 text-center cursor-pointer transition-colors bg-slate-950/40 hover:bg-slate-950/80 group"
               >
                 <Upload className="w-8 h-8 text-slate-400 group-hover:text-amber-400 mx-auto mb-2 transition-colors" />
                 <span className="text-sm font-semibold text-slate-200 block">
@@ -272,14 +272,14 @@ export const BackupModal: React.FC<BackupModalProps> = ({
               </div>
 
               {errorMsg && (
-                <div className="flex items-center gap-2 p-3 rounded-xl bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs">
+                <div className="flex items-center gap-2 p-3 bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs">
                   <AlertTriangle className="w-4 h-4 text-rose-400 shrink-0" />
                   <span>{errorMsg}</span>
                 </div>
               )}
 
               {fileStats && (
-                <div className="rounded-xl bg-slate-950/80 border border-slate-800 p-4 space-y-3">
+                <div className="bg-slate-950/80 border border-slate-800 p-4 space-y-3">
                   <div className="flex items-center justify-between text-xs border-b border-slate-800 pb-2">
                     <span className="text-slate-400 font-medium">Fecha del respaldo:</span>
                     <span className="text-slate-200 font-mono font-semibold">
@@ -316,7 +316,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                 </span>
                 <div className="grid grid-cols-2 gap-3">
                   <label
-                    className={`flex items-start gap-2.5 p-3 rounded-xl border cursor-pointer transition-colors ${
+ className={`flex items-start gap-2.5 p-3 border cursor-pointer transition-colors ${
                       importMode === 'merge'
                         ? 'bg-amber-500/10 border-amber-500/50 text-white'
                         : 'bg-slate-950/40 border-slate-800 text-slate-400 hover:text-slate-200'
@@ -339,7 +339,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                   </label>
 
                   <label
-                    className={`flex items-start gap-2.5 p-3 rounded-xl border cursor-pointer transition-colors ${
+ className={`flex items-start gap-2.5 p-3 border cursor-pointer transition-colors ${
                       importMode === 'replace'
                         ? 'bg-rose-500/10 border-rose-500/50 text-white'
                         : 'bg-slate-950/40 border-slate-800 text-slate-400 hover:text-slate-200'
@@ -364,7 +364,7 @@ export const BackupModal: React.FC<BackupModalProps> = ({
               </div>
 
               {importResult && (
-                <div className="flex items-center gap-2.5 p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs">
+                <div className="flex items-center gap-2.5 p-3.5 bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs">
                   <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />
                   <span>{importResult.message}</span>
                 </div>
@@ -374,10 +374,10 @@ export const BackupModal: React.FC<BackupModalProps> = ({
                 type="button"
                 onClick={handleExecuteImport}
                 disabled={!selectedFileContent || isImporting}
-                className={`w-full py-3.5 px-5 rounded-xl font-bold text-sm shadow-lg flex items-center justify-center gap-2.5 transition-all cursor-pointer ${
+ className={`w-full py-3.5 px-5 font-bold text-sm shadow-lg flex items-center justify-center gap-2.5 transition-all cursor-pointer ${
                   !selectedFileContent || isImporting
                     ? 'bg-slate-800 text-slate-500 cursor-not-allowed'
-                    : 'bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 shadow-amber-500/20'
+                    : 'bg-amber-500 hover:bg-amber-400 border border-amber-300/60 text-slate-950 shadow-amber-500/20'
                 }`}
               >
                 <Upload className="w-5 h-5" />

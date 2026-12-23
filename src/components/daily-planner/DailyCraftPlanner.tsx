@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { DofusItem } from '../../types';
 import { UserJobsModal } from '../common/UserJobsModal';
 import { addToShoppingList } from '../../services/dofusDbService';
 import { DailyCraftPlannerProps } from './types';
@@ -61,16 +62,12 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
     handleCopyMaterialsList,
     useBankResources,
     setUseBankResources,
-    avoidAlreadyListed,
-    setAvoidAlreadyListed,
     bankQtyMap,
     postedCrafts,
     postedSummary,
     showPostedDrawer,
     setShowPostedDrawer,
     justPostedNotice,
-    activeSummary,
-    soldStatsMap,
     plannedCrafts,
     summary,
     materialsSummary,
@@ -84,7 +81,7 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
 
   const [, setAddedItemNotice] = useState(false);
 
-  const handleAddToCart = (item: any, units: number) => {
+  const handleAddToCart = (item: DofusItem, units: number) => {
     addToShoppingList(item, units);
     setAddedItemNotice(true);
     setTimeout(() => setAddedItemNotice(false), 1500);
@@ -130,8 +127,6 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
             setFilterOutliers={setFilterOutliers}
             useBankResources={useBankResources}
             setUseBankResources={setUseBankResources}
-            avoidAlreadyListed={avoidAlreadyListed}
-            setAvoidAlreadyListed={setAvoidAlreadyListed}
             selectedJobFilter={selectedJobFilter}
             setSelectedJobFilter={setSelectedJobFilter}
             minRoiFilter={minRoiFilter}
@@ -191,8 +186,6 @@ export const DailyCraftPlanner: React.FC<DailyCraftPlannerProps> = (props) => {
             useBankResources={useBankResources}
             bankQtyMap={bankQtyMap}
             marketPrices={marketPrices}
-            activeSummary={activeSummary}
-            soldStatsMap={soldStatsMap}
             onSelectRecipeForCalculator={props.onSelectRecipeForCalculator}
             onSelectForCrushing={props.onSelectForCrushing}
             onAddToCart={handleAddToCart}

@@ -8,7 +8,7 @@ from core.config import load_keymap
 def print_menu():
     km = load_keymap()
     print("\n" + "=" * 70)
-    print("  DOFUS UNITY 3.8.2.5 -> DBHDV SUITE UNIFICADA (SNIFFER & CALIBRADOR)")
+    print("  DOFUS UNITY 3.8.4.9 -> DBHDV SUITE UNIFICADA (SNIFFER & CALIBRADOR)")
     print("=" * 70)
     print("  Tokens Activos en config/keymap.json:")
     print(f"    • Mercadillo (price_list)    : '{km.get('price_list', 'No calibrado')}'")

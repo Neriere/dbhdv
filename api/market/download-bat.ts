@@ -1,4 +1,6 @@
-export default function handler(req: any, res: any) {
+import type { Request, Response } from "express";
+
+export default function handler(req: Request, res: Response) {
   const proto =
     (req.headers["x-forwarded-proto"] as string) ||
     (req.headers["x-forwarded-ssl"] === "on" ? "https" : "https");
@@ -14,7 +16,7 @@ export default function handler(req: any, res: any) {
 
   const batContent = `@echo off
 chcp 65001 >nul
-title Dofus Unity 3.6 - DBHDV Suite Unificada (${server})
+title Dofus Unity 3.8 - DBHDV Suite Unificada (${server})
 cd /d "%~dp0"
 
 :: Forzar salida inmediata en tiempo real sin almacenamiento en búfer
@@ -48,7 +50,7 @@ if %errorlevel% neq 0 (
 )
 
 echo ===================================================================
-echo       DOFUS UNITY 3.6 - DBHDV SUITE UNIFICADA
+echo       DOFUS UNITY 3.8 - DBHDV SUITE UNIFICADA
 echo       Servidor: ${server}
 echo       Backend : ${baseUrl}
 echo ===================================================================
@@ -89,7 +91,6 @@ if not exist "viewer\\generar_visor_almacen.py" (
     where curl >nul 2>&1
     if %errorlevel% equ 0 (
         curl -fsSL "https://raw.githubusercontent.com/Neriere/dbhdv/main/sniffer/viewer/generar_visor_almacen.py" -o "viewer\\generar_visor_almacen.py" 2>nul
-        curl -fsSL "https://raw.githubusercontent.com/Neriere/dbhdv/main/sniffer/viewer/generar_visor_historial.py" -o "viewer\\generar_visor_historial.py" 2>nul
     )
 )
 

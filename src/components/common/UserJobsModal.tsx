@@ -117,13 +117,13 @@ export const UserJobsModal: React.FC<UserJobsModalProps> = ({
         onClick={onClose}
       >
       <div
-        className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-slate-900 border border-slate-800/90 rounded-2xl shadow-2xl text-slate-200 overflow-hidden my-auto"
+ className="relative w-full max-w-4xl max-h-[92vh] flex flex-col bg-slate-900 border border-slate-800/90 shadow-2xl text-slate-200 overflow-hidden my-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* ── Modal Header ── */}
         <div className="flex items-center justify-between px-5 py-4 border-b border-slate-800 bg-slate-950/60 shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500/20 to-amber-600/30 border border-amber-500/30 flex items-center justify-center text-amber-400 shadow-inner">
+            <div className="w-10 h-10 bg-amber-500/20 border border-amber-500/30 flex items-center justify-center text-amber-400 shadow-inner">
               <Briefcase className="w-5 h-5" />
             </div>
             <div>
@@ -158,7 +158,7 @@ export const UserJobsModal: React.FC<UserJobsModalProps> = ({
         <div className="p-4 sm:p-5 bg-slate-950/40 border-b border-slate-800/80 shrink-0 space-y-3">
           <div
             onClick={() => toggleEnabled()}
-            className={`flex items-center justify-between p-3.5 sm:p-4 rounded-xl border transition-all cursor-pointer select-none ${
+ className={`flex items-center justify-between p-3.5 sm:p-4 border transition-all cursor-pointer select-none ${
               isEnabled
                 ? "bg-emerald-950/30 border-emerald-500/50 shadow-lg shadow-emerald-950/20"
                 : "bg-slate-900/90 border-slate-800 hover:border-slate-700"
@@ -286,7 +286,7 @@ export const UserJobsModal: React.FC<UserJobsModalProps> = ({
               return (
                 <div
                   key={job.id}
-                  className="p-3.5 bg-slate-950/70 border border-slate-800/80 rounded-xl hover:border-slate-700/90 transition flex flex-col gap-2.5 shadow-sm"
+ className="p-3.5 bg-slate-950/70 border border-slate-800/80 hover:border-slate-700/90 transition flex flex-col gap-2.5 shadow-sm"
                 >
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2.5 min-w-0">
@@ -390,9 +390,9 @@ export const UserJobsModal: React.FC<UserJobsModalProps> = ({
                     </div>
 
                     {/* Progress indicator */}
-                    <div className="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                    <div className="w-full h-1.5 bg-slate-800 overflow-hidden">
                       <div
-                        className="h-full bg-gradient-to-r from-amber-500 to-emerald-400 rounded-full transition-all"
+                        className="h-full bg-emerald-400 transition-all"
                         style={{ width: `${percent}%` }}
                       />
                     </div>

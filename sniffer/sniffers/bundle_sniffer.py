@@ -8,17 +8,18 @@ import sys
 import time
 import json
 import datetime
+import queue
 import threading
+import urllib.request
 from collections import defaultdict
-from scapy.all import sniff, TCP, Raw, IP
+from scapy.all import AsyncSniffer, sniff, TCP, Raw, IP
 
 from core.config import (
+    DEFAULT_API_URL,
     init_session_log,
     log_sniffer_event,
     load_keymap,
     INVENTORY_OUTPUT,
-    SALES_OUTPUT,
-    ACTIVE_LISTINGS_OUTPUT,
     QUOTATIONS_OUTPUT,
 )
 from core.items_db import (
@@ -33,10 +34,17 @@ from core.items_db import (
 from core.protobuf_decoder import (
     decode_varint,
     clean_ladder,
+    extract_type_tokens,
     extract_items_recursive,
 )
 from sniffers.market_sniffer import (
+    ITEM_SALES_VOLUME,
+    QUOTATION_BUFFERS,
+    QUOTATION_LOCK,
     extract_market_universal,
+    parse_market_message,
+    parse_quotation_request,
+    parse_quotation_message,
     calculate_quick_price,
     save_captured_quotation,
     _decode_quotation_payload,
@@ -152,7 +160,7 @@ def run_sniffer_session_bundle():
             with open(INVENTORY_OUTPUT, "w", encoding="utf-8") as f:
                 json.dump(saved_bank_data, f, indent=2, ensure_ascii=False)
             now_str = datetime.datetime.now().strftime("%H:%M:%S")
-            print(f"\n  [{now_str}] 📦 [Guardado Almacén/Inventario] {total_slots:,} slots ({total_units:,} unidades) -> data/banco_inventario_capturado.json")
+            print(f"\n  [{now_str}] [Guardado Almacén/Inventario] {total_slots:,} slots ({total_units:,} unidades) -> data/banco_inventario_capturado.json")
             log_sniffer_event("ALMACEN_GUARDADO", f"{total_slots} slots ({total_units:,} unidades) guardados en {INVENTORY_OUTPUT}")
             nonlocal session_bank_saved_slots
             session_bank_saved_slots = total_slots
@@ -420,22 +428,17 @@ def run_sniffer_session_bundle():
                     sug_p = s_data.get("suggestedPrice", 0)
                     avg_d = s_data.get("avgDailySales", 0.0)
 
-                    print(f"\n  [{now_str}] 📈 [Cotización de Mercado] {target_name} (#{target_id})")
+                    print(f"\n  [{now_str}] [Cotización de Mercado] {target_name} (#{target_id})")
                     print(f"       • 24 Horas : {s24:,} ventas | Medio: {p24:,} K | Mediana: {m24:,} K")
                     print(f"       • 7 Días   : {s7:,} ventas | Medio: {p7:,} K | Mediana: {m7:,} K")
                     print(f"       • 30 Días  : {s30:,} ventas | Medio: {p30:,} K | Mediana: {m30:,} K")
+                    if s_data.get("sales360d", 0) > 0 or s_data.get("price360d", 0) > 0:
+                        note_360 = " [madurez baja]" if s_data.get("is360dLowConfidence", True) else ""
+                        print(f"       • 360 Días : {s_data.get('sales360d', 0):,} ventas | Medio: {s_data.get('price360d', 0):,} K{note_360}")
                     print(f"       • Sugerido : {sug_p:,} K | Ritmo: {avg_d:.1f} u/día\n")
-
                     summary_log = f"{target_name} (#{target_id}) -> 24h:{s24}v/{p24}K | 7d:{s7}v/{p7}K | 30d:{s30}v/{p30}K | Sug:{sug_p}K"
                     log_sniffer_event("COTIZACION", summary_log, payload=quote_complete_payload)
-
-                    market_queue.put({
-                        "server": server_slug,
-                        "salesVolume": {
-                            str(target_id): s_data
-                        }
-                    })
-
+                    market_queue.put({"server": server_slug, "salesVolume": {str(target_id): s_data}})
                     save_captured_quotation(target_id, target_name, s_data)
                     session_quotations_count += 1
 
@@ -472,7 +475,7 @@ def run_sniffer_session_bundle():
             print(f"  * Almacén/Banco: No se abrió el banco en esta sesión ({bank_count:,} slots previos en disco)")
 
         print("-" * 70)
-        print("  Puedes importar estos archivos JSON en DBHDV > Mi Banco.")
+        print("  Puedes visualizar el inventario con la opcion [5] del menu (Visor de Almacen).")
         print("=" * 70)
         log_sniffer_event("SESION_FINALIZADA", f"Mercadillo={session_market_updates}, Cotizaciones={session_quotations_count}, Banco={session_bank_saved_slots}")
     finally:

@@ -9,7 +9,7 @@ interface PriceHistoryMetricsGridProps {
 export const PriceHistoryMetricsGrid: React.FC<PriceHistoryMetricsGridProps> = ({ data }) => {
   return (
     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-      <div className="bg-slate-950/80 border border-amber-500/30 rounded-2xl p-3 text-center">
+      <div className="bg-slate-950/80 border border-amber-500/30 p-3 text-center">
         <span className="text-[10px] uppercase font-bold text-amber-400/80 block">
           Precio Actual
         </span>
@@ -21,7 +21,7 @@ export const PriceHistoryMetricsGrid: React.FC<PriceHistoryMetricsGridProps> = (
         </span>
       </div>
 
-      <div className="bg-slate-950/80 border border-emerald-500/20 rounded-2xl p-3 text-center">
+      <div className="bg-slate-950/80 border border-emerald-500/20 p-3 text-center">
         <span className="text-[10px] uppercase font-bold text-emerald-400/80 block">
           Mínimo Histórico
         </span>
@@ -33,7 +33,7 @@ export const PriceHistoryMetricsGrid: React.FC<PriceHistoryMetricsGridProps> = (
         </span>
       </div>
 
-      <div className="bg-slate-950/80 border border-rose-500/20 rounded-2xl p-3 text-center">
+      <div className="bg-slate-950/80 border border-rose-500/20 p-3 text-center">
         <span className="text-[10px] uppercase font-bold text-rose-400/80 block">
           Máximo Histórico
         </span>
@@ -45,7 +45,7 @@ export const PriceHistoryMetricsGrid: React.FC<PriceHistoryMetricsGridProps> = (
         </span>
       </div>
 
-      <div className="bg-slate-950/80 border border-cyan-500/20 rounded-2xl p-3 text-center">
+      <div className="bg-slate-950/80 border border-cyan-500/20 p-3 text-center">
         <span className="text-[10px] uppercase font-bold text-cyan-400/80 block">
           Precio Promedio
         </span>

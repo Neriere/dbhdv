@@ -176,7 +176,10 @@ export async function getItemPriceHistory(
   }
 
   if (history.length === 0 && currentPrice > 0) {
-    const itemRec = (STATIC_ITEMS_DICT as any)[itemId] || (bycGeneratedDb as any)?.[itemId];
+    type FallbackItemRec = { name?: { es?: string }; iconId?: number; level?: number; type?: { id?: number } };
+    const staticDict = STATIC_ITEMS_DICT as unknown as Record<number, FallbackItemRec | undefined>;
+    const bycDict = bycGeneratedDb as unknown as Record<number, FallbackItemRec | undefined>;
+    const itemRec = staticDict[itemId] || bycDict[itemId];
     history.push({
       id: 0,
       profileId: pid,

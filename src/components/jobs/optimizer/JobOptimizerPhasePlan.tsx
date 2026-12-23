@@ -46,7 +46,7 @@ export const JobOptimizerPhasePlan: React.FC<JobOptimizerPhasePlanProps> = ({
 }) => {
   if (phases.length === 0) {
     return (
-      <div className="p-8 text-center bg-slate-900 border border-slate-800 rounded-2xl">
+      <div className="p-8 text-center bg-slate-900 border border-slate-800">
         <Layers className="w-10 h-10 text-slate-600 mx-auto mb-2" />
         <p className="text-slate-300 font-semibold text-sm">No hay fases generadas aún.</p>
         <p className="text-slate-500 text-xs mt-1">
@@ -65,7 +65,7 @@ export const JobOptimizerPhasePlan: React.FC<JobOptimizerPhasePlanProps> = ({
         return (
           <div
             key={phase.phaseIndex}
-            className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-sm"
+ className="bg-slate-900 border border-slate-800 overflow-hidden shadow-sm"
           >
             {/* Cabecera de la Fase */}
             <div
@@ -181,14 +181,14 @@ export const JobOptimizerPhasePlan: React.FC<JobOptimizerPhasePlanProps> = ({
                                       className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-purple-500/20 border border-purple-500/40 text-[9px] text-purple-300 font-mono font-bold"
                                       title="Romper en la Rompedora para obtener runas (límite máx. 3x para proteger el coeficiente del servidor)"
                                     >
-                                      ♻️ Romper (Runas, máx 3x)
+                                      Romper (Runas, máx 3x)
                                     </span>
                                   ) : (
                                     <span
                                       className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-sky-500/20 border border-sky-500/40 text-[9px] text-sky-300 font-mono font-medium"
                                       title="Vender en el Mercadillo (HDV)"
                                     >
-                                      🛒 Venta HDV
+                                      Venta HDV
                                     </span>
                                   )}
                                 </div>
@@ -201,7 +201,7 @@ export const JobOptimizerPhasePlan: React.FC<JobOptimizerPhasePlanProps> = ({
                                       className="inline-flex items-center gap-1 px-1.5 py-0.2 rounded bg-amber-500/15 border border-amber-500/30 text-[10px] text-amber-300 font-mono font-medium"
                                       title={`Cofre de cacería: +${c.sebuscalinesPerCraft} Sebuscalines por craft (+${c.totalSebuscalinesValue.toLocaleString()} k de retorno total)`}
                                     >
-                                      🪙 +{c.totalSebuscalines.toLocaleString()} Sebus (+{c.totalSebuscalinesValue.toLocaleString()} k)
+                                      +{c.totalSebuscalines.toLocaleString()} Sebus (+{c.totalSebuscalinesValue.toLocaleString()} k)
                                     </span>
                                   )}
                                 </div>
@@ -237,7 +237,7 @@ export const JobOptimizerPhasePlan: React.FC<JobOptimizerPhasePlanProps> = ({
                                 className="text-amber-400 font-bold text-[11px] bg-amber-500/10 border border-amber-500/30 px-1.5 py-0.5 rounded inline-flex items-center gap-1"
                                 title={`No puedes craftear este objeto: tu nivel en este paso (${c.levelAtCraft ?? actualLevel}) es menor que el nivel requerido (${c.item.level})`}
                               >
-                                ⚠️ 0 XP (Req. Nv. {c.item.level})
+                                0 XP (Req. Nv. {c.item.level})
                               </span>
                             ) : c.xpGained <= 0 ? (
                               <span className="text-rose-400 font-bold text-[11px] bg-rose-500/10 border border-rose-500/30 px-1.5 py-0.5 rounded">

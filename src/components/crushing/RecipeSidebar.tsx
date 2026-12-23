@@ -64,7 +64,7 @@ export const RecipeSidebar: React.FC<RecipeSidebarProps> = ({
   const unpricedCount = recipeIngredients.filter((i) => i.unitPrice <= 0).length;
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-lg space-y-3.5">
+    <div className="bg-slate-900 border border-slate-800 p-4 sm:p-5 shadow-lg space-y-3.5">
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
         <div className="flex items-center gap-2 flex-wrap">
@@ -100,7 +100,7 @@ export const RecipeSidebar: React.FC<RecipeSidebarProps> = ({
             return (
               <div
                 key={ing.id}
-                className={`bg-slate-950/80 border rounded-xl p-2.5 sm:p-3 flex flex-col gap-2 transition-all ${
+ className={`bg-slate-950/80 border p-2.5 sm:p-3 flex flex-col gap-2 transition-all ${
                   isBottleneck
                     ? 'border-amber-500/40 bg-amber-950/15 hover:border-amber-500/60'
                     : 'border-slate-800/80 hover:border-slate-700'
@@ -108,7 +108,7 @@ export const RecipeSidebar: React.FC<RecipeSidebarProps> = ({
               >
                 <div className="flex items-center justify-between gap-2.5 sm:gap-3">
                   <div className="flex items-center gap-2.5 min-w-0 flex-1">
-                    <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative shadow-inner">
+                    <div className="w-10 h-10 bg-slate-900 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative shadow-inner">
                       <SafeImage
                         src={getItemIconUrl(ing)}
                         fallbackSrc={getItemFallbackIconUrl(ing)}

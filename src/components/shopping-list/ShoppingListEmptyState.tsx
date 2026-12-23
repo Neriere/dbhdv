@@ -3,8 +3,8 @@ import { ShoppingCart } from "lucide-react";
 
 export const ShoppingListEmptyState: React.FC = () => {
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-10 text-center max-w-md mx-auto space-y-3">
-      <div className="w-12 h-12 bg-slate-950 border border-slate-800 rounded-xl flex items-center justify-center text-slate-500 mx-auto">
+    <div className="bg-slate-900 border border-slate-800 p-10 text-center max-w-md mx-auto space-y-3">
+      <div className="w-12 h-12 bg-slate-950 border border-slate-800 flex items-center justify-center text-slate-500 mx-auto">
         <ShoppingCart className="w-6 h-6" />
       </div>
       <div>

@@ -21,7 +21,7 @@ export const RecipeCatalogPagination: React.FC<
   onItemsPerPageChange,
 }) => {
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs shadow-md">
+    <div className="bg-slate-900 border border-slate-800 px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs shadow-md">
       <div className="flex items-center gap-3">
         <span className="text-slate-400 font-mono">
           Mostrando{' '}
@@ -58,7 +58,7 @@ export const RecipeCatalogPagination: React.FC<
           type="button"
           disabled={safeCurrentPage <= 1}
           onClick={() => onPageChange(Math.max(1, safeCurrentPage - 1))}
-          className="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 disabled:hover:border-slate-800 text-slate-300 font-bold flex items-center gap-1 transition-all cursor-pointer"
+ className="px-3 py-1.5 bg-slate-950 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 disabled:hover:border-slate-800 text-slate-300 font-bold flex items-center gap-1 transition-all cursor-pointer"
         >
           <ChevronLeft className="w-4 h-4" />
           <span>Atrás</span>
@@ -75,7 +75,7 @@ export const RecipeCatalogPagination: React.FC<
           onClick={() =>
             onPageChange(Math.min(totalPages, safeCurrentPage + 1))
           }
-          className="px-3 py-1.5 rounded-xl bg-slate-950 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 disabled:hover:border-slate-800 text-slate-300 font-bold flex items-center gap-1 transition-all cursor-pointer"
+ className="px-3 py-1.5 bg-slate-950 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 disabled:hover:border-slate-800 text-slate-300 font-bold flex items-center gap-1 transition-all cursor-pointer"
         >
           <span>Siguiente</span>
           <ChevronRight className="w-4 h-4" />

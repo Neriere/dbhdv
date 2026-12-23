@@ -10,8 +10,11 @@
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",
-    "test": "tsx --test tests/*.test.ts",
-    "db:migrate": "tsx scripts/migrate.ts"
+    "test": "tsx --import ./tests/_setup_test_env.ts --test tests/*.test.ts",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "sync:patch": "tsx scripts/sync_patch.ts",
+    "sync:icons": "python scripts/extract_icons_local.py",
+    "sync:coefficients": "tsx scripts/import_coefficients.ts"
   },
   "dependencies": {
     "@libsql/client": "^0.17.4",

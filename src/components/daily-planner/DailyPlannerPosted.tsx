@@ -43,13 +43,13 @@ export const DailyPlannerPosted: React.FC<DailyPlannerPostedProps> = ({
   if (postedCrafts.length === 0) return null;
 
   return (
-    <div className="bg-slate-900 border border-emerald-500/30 rounded-2xl overflow-hidden shadow-lg transition-all">
+    <div className="bg-slate-900 border border-emerald-500/30 overflow-hidden shadow-lg transition-all">
       <div
         onClick={() => setShowPostedDrawer(!showPostedDrawer)}
         className="p-3.5 bg-slate-950/80 hover:bg-slate-950 flex items-center justify-between cursor-pointer border-b border-slate-800/80 transition-colors"
       >
         <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+          <div className="w-8 h-8 bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
             <Store className="w-4 h-4" />
           </div>
           <div>
@@ -97,7 +97,7 @@ export const DailyPlannerPosted: React.FC<DailyPlannerPostedProps> = ({
               return (
                 <div
                   key={posted.itemId}
-                  className="bg-slate-950 border border-emerald-500/20 rounded-xl p-2.5 flex items-center justify-between gap-2 shadow-sm text-xs font-mono"
+ className="bg-slate-950 border border-emerald-500/20 p-2.5 flex items-center justify-between gap-2 shadow-sm text-xs font-mono"
                 >
                   <div className="flex items-center gap-2 min-w-0">
                     <div className="w-9 h-9 bg-slate-900 border border-slate-800 rounded-lg p-1 shrink-0 flex items-center justify-center">

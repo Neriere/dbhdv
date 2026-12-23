@@ -81,10 +81,10 @@ export const EQUIPMENT_SLOTS = [
   { id: 'anillo', label: 'Anillo', typeIds: [9], icon: Disc },
   { id: 'cinturon', label: 'Cinturón', typeIds: [10], icon: Sliders },
   { id: 'botas', label: 'Botas', typeIds: [11], icon: Footprints },
-  { id: 'arma_herrero', label: 'Arma (Herrero)', jobId: 11, typeIds: [5, 6, 7, 8, 19, 20, 21, 22, 212], icon: Sword },
+  { id: 'arma_herrero', label: 'Arma (Herrero)', jobId: 11, typeIds: [5, 6, 7, 8, 19, 20, 21, 22, 212, 271], icon: Sword },
   { id: 'arma_escultor', label: 'Arma (Escultor)', jobId: 13, typeIds: [2, 3, 4], icon: Wand2 },
   { id: 'escudo', label: 'Escudo', typeIds: [82], icon: Shield },
-  { id: 'trofeo', label: 'Trofeo', typeIds: [151, 271], icon: Trophy },
+  { id: 'trofeo', label: 'Trofeo', typeIds: [151], icon: Trophy },
 ];
 
 export const STAT_FILTERS_DAMAGES: StatFilterDef[] = [

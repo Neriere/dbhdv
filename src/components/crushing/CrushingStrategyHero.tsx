@@ -108,12 +108,12 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
   };
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-lg space-y-4">
+    <div className="bg-slate-900 border border-slate-800 p-4 shadow-lg space-y-4">
       {/* Top Section: Item Info + Preset Buttons + Coeff Control */}
       <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
         {/* Left: Item Info */}
         <div className="flex items-center gap-3.5 flex-1 min-w-0">
-          <div className="w-14 h-14 rounded-2xl bg-slate-950 border border-slate-800 flex items-center justify-center p-2 shadow-inner shrink-0">
+          <div className="w-14 h-14 bg-slate-950 border border-slate-800 flex items-center justify-center p-2 shadow-inner shrink-0">
             <SafeImage
               key={selectedItem.id}
               src={getItemIconUrl(selectedItem)}
@@ -151,7 +151,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
         {/* Right: Quick Controls (Presets & Coeff) */}
         <div className="flex items-center gap-2.5 flex-wrap sm:flex-nowrap shrink-0 border-t lg:border-t-0 lg:border-l border-slate-800 pt-3 lg:pt-0 lg:pl-4 text-xs">
           {/* Global Jet Presets */}
-          <div className="flex items-center gap-1 bg-slate-950 border border-slate-800 rounded-xl px-2.5 py-1">
+          <div className="flex items-center gap-1 bg-slate-950 border border-slate-800 px-2.5 py-1">
             <span className="font-bold text-slate-400 flex items-center gap-1 pr-1">
               <Sliders className="w-3.5 h-3.5 text-amber-400" /> Jets:
             </span>
@@ -176,7 +176,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
           </div>
 
           {/* Coeff Manual Input & Presets */}
-          <div className="flex items-center gap-1.5 bg-slate-950 border border-slate-800 rounded-xl p-1">
+          <div className="flex items-center gap-1.5 bg-slate-950 border border-slate-800 p-1">
             <div className="flex items-center gap-1">
               <button
                 onClick={() => onCoefficientChange(Math.max(1, coefficientPercent - 10))}
@@ -258,7 +258,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
       {/* 4 Strategic Comparison Cards */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5">
         {/* 1. Coste Fabricación */}
-        <div className="bg-slate-950 border border-slate-800 rounded-xl p-3 flex flex-col justify-between">
+        <div className="bg-slate-950 border border-slate-800 p-3 flex flex-col justify-between">
           <span className="text-[10px] font-bold uppercase text-slate-400 tracking-wider">
             Costo Crafteo
           </span>
@@ -270,7 +270,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
         </div>
 
         {/* 2. Venta HDV */}
-        <div className="bg-slate-950 border border-slate-800 rounded-xl p-3 flex flex-col justify-between">
+        <div className="bg-slate-950 border border-slate-800 p-3 flex flex-col justify-between">
           <span className="text-[10px] font-bold uppercase text-slate-400 tracking-wider flex items-center gap-1">
             <Store className="w-3.5 h-3.5 text-sky-400" /> Venta HDV
           </span>
@@ -289,7 +289,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
         </div>
 
         {/* 3. Romper Normal (Sin Foco) */}
-        <div className="bg-slate-950 border border-slate-800 rounded-xl p-3 flex flex-col justify-between">
+        <div className="bg-slate-950 border border-slate-800 p-3 flex flex-col justify-between">
           <span className="text-[10px] font-bold uppercase text-amber-400 tracking-wider flex items-center gap-1">
             <Zap className="w-3.5 h-3.5" /> Sin Foco
           </span>
@@ -308,7 +308,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
         </div>
 
         {/* 4. Romper con Foco Óptimo */}
-        <div className="bg-slate-950 border border-purple-500/30 rounded-xl p-3 flex flex-col justify-between">
+        <div className="bg-slate-950 border border-purple-500/30 p-3 flex flex-col justify-between">
           <div className="flex items-center justify-between">
             <span className="text-[10px] font-bold uppercase text-purple-300 tracking-wider flex items-center gap-1">
               <Target className="w-3.5 h-3.5" /> Foco Óptimo
@@ -336,7 +336,7 @@ export const CrushingStrategyHero: React.FC<CrushingStrategyHeroProps> = ({
 
       {/* Break-even Status Bar */}
       <div
-        className={`p-2.5 rounded-xl border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs transition-colors ${
+ className={`p-2.5 border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs transition-colors ${
           isAboveBreakEven
             ? 'bg-emerald-950/20 border-emerald-500/30 text-emerald-300'
             : 'bg-amber-950/20 border-amber-500/30 text-amber-300'

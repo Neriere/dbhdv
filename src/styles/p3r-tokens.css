@@ -473,9 +473,6 @@ html[data-theme], [data-theme] body,
 }
 
 [data-theme] .rounded-md,
-[data-theme] .rounded-lg,
-[data-theme] .rounded-xl,
-[data-theme] .rounded-2xl,
-[data-theme] .rounded-3xl {
+[data-theme] .rounded-lg {
   border-radius: 0 !important;
 }

@@ -11,7 +11,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Lonyon",
       "name_fr": "Carte de Gein",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -20,7 +20,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 1/8",
         "name_fr": "Fragment de carte de Gein 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -28,7 +28,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 2/8",
         "name_fr": "Fragment de carte de Gein 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -36,7 +36,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 3/8",
         "name_fr": "Fragment de carte de Gein 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -44,7 +44,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 4/8",
         "name_fr": "Fragment de carte de Gein 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -52,7 +52,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 5/8",
         "name_fr": "Fragment de carte de Gein 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -60,7 +60,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 6/8",
         "name_fr": "Fragment de carte de Gein 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -68,7 +68,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 7/8",
         "name_fr": "Fragment de carte de Gein 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -76,7 +76,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Lonyon 8/8",
         "name_fr": "Fragment de carte de Gein 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -85,7 +85,7 @@ export const BYC_GENERATED_DB = [
       "name": "Botella de Lonyon",
       "name_fr": "Bouteille de Gein",
       "iconId": 24970,
-      "img": "https://api.dofusdb.fr/img/items/24970.png",
+      "img": "/assets/icons/items/24970.webp",
       "type": "Recurso variado",
       "defaultPrice": 1000000
     },
@@ -97,7 +97,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Sombrero",
         "iconId": 16440,
-        "img": "https://api.dofusdb.fr/img/items/16440.png",
+        "img": "/assets/icons/items/16440.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -107,7 +107,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 66,
             "defaultPrice": 10000,
             "iconId": 15887,
-            "img": "https://api.dofusdb.fr/img/items/15887.png"
+            "img": "/assets/icons/items/15887.webp"
           },
           {
             "id": 15450,
@@ -115,7 +115,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 18,
             "defaultPrice": 10000,
             "iconId": 47838,
-            "img": "https://api.dofusdb.fr/img/items/47838.png"
+            "img": "/assets/icons/items/47838.webp"
           },
           {
             "id": 15445,
@@ -123,7 +123,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 59643,
-            "img": "https://api.dofusdb.fr/img/items/59643.png"
+            "img": "/assets/icons/items/59643.webp"
           },
           {
             "id": 15444,
@@ -131,7 +131,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 13924,
@@ -139,7 +139,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15823,
-            "img": "https://api.dofusdb.fr/img/items/15823.png"
+            "img": "/assets/icons/items/15823.webp"
           },
           {
             "id": 19975,
@@ -147,7 +147,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           },
           {
             "id": 15219,
@@ -155,7 +155,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 15551,
@@ -163,7 +163,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24970,
-            "img": "https://api.dofusdb.fr/img/items/24970.png"
+            "img": "/assets/icons/items/24970.webp"
           }
         ]
       },
@@ -174,7 +174,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Cinturón",
         "iconId": 10277,
-        "img": "https://api.dofusdb.fr/img/items/10277.png",
+        "img": "/assets/icons/items/10277.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -184,7 +184,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 63,
             "defaultPrice": 10000,
             "iconId": 164043,
-            "img": "https://api.dofusdb.fr/img/items/164043.png"
+            "img": "/assets/icons/items/164043.webp"
           },
           {
             "id": 15449,
@@ -192,7 +192,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 83,
             "defaultPrice": 10000,
             "iconId": 15888,
-            "img": "https://api.dofusdb.fr/img/items/15888.png"
+            "img": "/assets/icons/items/15888.webp"
           },
           {
             "id": 15445,
@@ -200,7 +200,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 59643,
-            "img": "https://api.dofusdb.fr/img/items/59643.png"
+            "img": "/assets/icons/items/59643.webp"
           },
           {
             "id": 13935,
@@ -208,7 +208,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 54691,
-            "img": "https://api.dofusdb.fr/img/items/54691.png"
+            "img": "/assets/icons/items/54691.webp"
           },
           {
             "id": 12728,
@@ -216,7 +216,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 15219,
@@ -224,7 +224,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 15444,
@@ -232,7 +232,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 15551,
@@ -240,7 +240,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24970,
-            "img": "https://api.dofusdb.fr/img/items/24970.png"
+            "img": "/assets/icons/items/24970.webp"
           }
         ]
       },
@@ -251,7 +251,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Amuleto",
         "iconId": 1259,
-        "img": "https://api.dofusdb.fr/img/items/1259.png",
+        "img": "/assets/icons/items/1259.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -261,7 +261,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 15219,
@@ -269,7 +269,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 15445,
@@ -277,7 +277,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 59643,
-            "img": "https://api.dofusdb.fr/img/items/59643.png"
+            "img": "/assets/icons/items/59643.webp"
           },
           {
             "id": 15450,
@@ -285,7 +285,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 18,
             "defaultPrice": 10000,
             "iconId": 47838,
-            "img": "https://api.dofusdb.fr/img/items/47838.png"
+            "img": "/assets/icons/items/47838.webp"
           },
           {
             "id": 15446,
@@ -293,7 +293,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 69,
             "defaultPrice": 10000,
             "iconId": 15886,
-            "img": "https://api.dofusdb.fr/img/items/15886.png"
+            "img": "/assets/icons/items/15886.webp"
           },
           {
             "id": 13947,
@@ -301,7 +301,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164012,
-            "img": "https://api.dofusdb.fr/img/items/164012.png"
+            "img": "/assets/icons/items/164012.webp"
           },
           {
             "id": 12740,
@@ -309,7 +309,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 15551,
@@ -317,7 +317,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24970,
-            "img": "https://api.dofusdb.fr/img/items/24970.png"
+            "img": "/assets/icons/items/24970.webp"
           }
         ]
       }
@@ -339,7 +339,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Tortacia",
       "name_fr": "Carte de Frakacia",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 80000
     },
     "fragments": [
@@ -348,7 +348,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tortacia 1/4",
         "name_fr": "Fragment de carte de Frakacia 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       },
       {
@@ -356,7 +356,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tortacia 2/4",
         "name_fr": "Fragment de carte de Frakacia 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14250
       },
       {
@@ -364,7 +364,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tortacia 3/4",
         "name_fr": "Fragment de carte de Frakacia 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 15750
       },
       {
@@ -372,7 +372,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tortacia 4/4",
         "name_fr": "Fragment de carte de Frakacia 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       }
     ],
@@ -381,7 +381,7 @@ export const BYC_GENERATED_DB = [
       "name": "Braga de Tortacia",
       "name_fr": "Culotte de Frakacia",
       "iconId": 24971,
-      "img": "https://api.dofusdb.fr/img/items/24971.png",
+      "img": "/assets/icons/items/24971.webp",
       "type": "Ropaje",
       "defaultPrice": 90000
     },
@@ -393,7 +393,7 @@ export const BYC_GENERATED_DB = [
         "level": 28,
         "type": "Sombrero",
         "iconId": 16442,
-        "img": "https://api.dofusdb.fr/img/items/16442.png",
+        "img": "/assets/icons/items/16442.webp",
         "defaultSalePrice": 336000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -403,7 +403,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24971,
-            "img": "https://api.dofusdb.fr/img/items/24971.png"
+            "img": "/assets/icons/items/24971.webp"
           },
           {
             "id": 407,
@@ -411,7 +411,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 47134,
-            "img": "https://api.dofusdb.fr/img/items/47134.png"
+            "img": "/assets/icons/items/47134.webp"
           },
           {
             "id": 886,
@@ -419,7 +419,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 56535,
-            "img": "https://api.dofusdb.fr/img/items/56535.png"
+            "img": "/assets/icons/items/56535.webp"
           }
         ]
       },
@@ -430,7 +430,7 @@ export const BYC_GENERATED_DB = [
         "level": 30,
         "type": "Bota",
         "iconId": 11271,
-        "img": "https://api.dofusdb.fr/img/items/11271.png",
+        "img": "/assets/icons/items/11271.webp",
         "defaultSalePrice": 360000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -440,7 +440,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24971,
-            "img": "https://api.dofusdb.fr/img/items/24971.png"
+            "img": "/assets/icons/items/24971.webp"
           },
           {
             "id": 653,
@@ -448,7 +448,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55661,
-            "img": "https://api.dofusdb.fr/img/items/55661.png"
+            "img": "/assets/icons/items/55661.webp"
           },
           {
             "id": 886,
@@ -456,7 +456,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 56535,
-            "img": "https://api.dofusdb.fr/img/items/56535.png"
+            "img": "/assets/icons/items/56535.webp"
           }
         ]
       },
@@ -467,7 +467,7 @@ export const BYC_GENERATED_DB = [
         "level": 32,
         "type": "Anillo",
         "iconId": 9295,
-        "img": "https://api.dofusdb.fr/img/items/9295.png",
+        "img": "/assets/icons/items/9295.webp",
         "defaultSalePrice": 384000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -477,7 +477,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24971,
-            "img": "https://api.dofusdb.fr/img/items/24971.png"
+            "img": "/assets/icons/items/24971.webp"
           },
           {
             "id": 886,
@@ -485,7 +485,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 56535,
-            "img": "https://api.dofusdb.fr/img/items/56535.png"
+            "img": "/assets/icons/items/56535.webp"
           },
           {
             "id": 1690,
@@ -493,7 +493,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 54554,
-            "img": "https://api.dofusdb.fr/img/items/54554.png"
+            "img": "/assets/icons/items/54554.webp"
           }
         ]
       }
@@ -515,7 +515,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Dremoan",
       "name_fr": "Carte de Dremoan",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 750000
     },
     "fragments": [
@@ -524,7 +524,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dremoan 1/5",
         "name_fr": "Fragment de carte de Dremoan 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -532,7 +532,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dremoan 2/5",
         "name_fr": "Fragment de carte de Dremoan 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       },
       {
@@ -540,7 +540,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dremoan 3/5",
         "name_fr": "Fragment de carte de Dremoan 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 94500
       },
       {
@@ -548,7 +548,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dremoan 4/5",
         "name_fr": "Fragment de carte de Dremoan 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -556,7 +556,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dremoan 5/5",
         "name_fr": "Fragment de carte de Dremoan 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       }
     ],
@@ -565,7 +565,7 @@ export const BYC_GENERATED_DB = [
       "name": "Esporma de Dremoan",
       "name_fr": "Sporme de Dremoan",
       "iconId": 24972,
-      "img": "https://api.dofusdb.fr/img/items/24972.png",
+      "img": "/assets/icons/items/24972.webp",
       "type": "Hongo",
       "defaultPrice": 540000
     },
@@ -577,7 +577,7 @@ export const BYC_GENERATED_DB = [
         "level": 180,
         "type": "Bota",
         "iconId": 11269,
-        "img": "https://api.dofusdb.fr/img/items/11269.png",
+        "img": "/assets/icons/items/11269.webp",
         "defaultSalePrice": 2160000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -587,7 +587,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 29444,
@@ -595,7 +595,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           },
           {
             "id": 15451,
@@ -603,7 +603,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15889,
-            "img": "https://api.dofusdb.fr/img/items/15889.png"
+            "img": "/assets/icons/items/15889.webp"
           },
           {
             "id": 11896,
@@ -611,7 +611,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11894,
@@ -619,7 +619,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 119006,
-            "img": "https://api.dofusdb.fr/img/items/119006.png"
+            "img": "/assets/icons/items/119006.webp"
           },
           {
             "id": 11888,
@@ -627,7 +627,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 119002,
-            "img": "https://api.dofusdb.fr/img/items/119002.png"
+            "img": "/assets/icons/items/119002.webp"
           },
           {
             "id": 11886,
@@ -635,7 +635,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 109595,
-            "img": "https://api.dofusdb.fr/img/items/109595.png"
+            "img": "/assets/icons/items/109595.webp"
           },
           {
             "id": 15485,
@@ -643,7 +643,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24972,
-            "img": "https://api.dofusdb.fr/img/items/24972.png"
+            "img": "/assets/icons/items/24972.webp"
           }
         ]
       },
@@ -654,7 +654,7 @@ export const BYC_GENERATED_DB = [
         "level": 176,
         "type": "Sombrero",
         "iconId": 16441,
-        "img": "https://api.dofusdb.fr/img/items/16441.png",
+        "img": "/assets/icons/items/16441.webp",
         "defaultSalePrice": 2112000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -664,7 +664,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 14635,
@@ -672,7 +672,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1000,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 9280,
@@ -680,7 +680,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15040,
-            "img": "https://api.dofusdb.fr/img/items/15040.png"
+            "img": "/assets/icons/items/15040.webp"
           },
           {
             "id": 11896,
@@ -688,7 +688,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11889,
@@ -696,7 +696,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 119005,
-            "img": "https://api.dofusdb.fr/img/items/119005.png"
+            "img": "/assets/icons/items/119005.webp"
           },
           {
             "id": 11887,
@@ -704,7 +704,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 106630,
-            "img": "https://api.dofusdb.fr/img/items/106630.png"
+            "img": "/assets/icons/items/106630.webp"
           },
           {
             "id": 11891,
@@ -712,7 +712,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 96668,
-            "img": "https://api.dofusdb.fr/img/items/96668.png"
+            "img": "/assets/icons/items/96668.webp"
           },
           {
             "id": 15485,
@@ -720,7 +720,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24972,
-            "img": "https://api.dofusdb.fr/img/items/24972.png"
+            "img": "/assets/icons/items/24972.webp"
           }
         ]
       },
@@ -731,7 +731,7 @@ export const BYC_GENERATED_DB = [
         "level": 182,
         "type": "Capa",
         "iconId": 17327,
-        "img": "https://api.dofusdb.fr/img/items/17327.png",
+        "img": "/assets/icons/items/17327.webp",
         "defaultSalePrice": 2184000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -741,7 +741,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 16459,
@@ -749,7 +749,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177002,
-            "img": "https://api.dofusdb.fr/img/items/177002.png"
+            "img": "/assets/icons/items/177002.webp"
           },
           {
             "id": 11341,
@@ -757,7 +757,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 57659,
-            "img": "https://api.dofusdb.fr/img/items/57659.png"
+            "img": "/assets/icons/items/57659.webp"
           },
           {
             "id": 11896,
@@ -765,7 +765,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11892,
@@ -773,7 +773,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 98669,
-            "img": "https://api.dofusdb.fr/img/items/98669.png"
+            "img": "/assets/icons/items/98669.webp"
           },
           {
             "id": 11893,
@@ -781,7 +781,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 11,
             "defaultPrice": 10000,
             "iconId": 119003,
-            "img": "https://api.dofusdb.fr/img/items/119003.png"
+            "img": "/assets/icons/items/119003.webp"
           },
           {
             "id": 11885,
@@ -789,7 +789,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 119001,
-            "img": "https://api.dofusdb.fr/img/items/119001.png"
+            "img": "/assets/icons/items/119001.webp"
           },
           {
             "id": 15485,
@@ -797,7 +797,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24972,
-            "img": "https://api.dofusdb.fr/img/items/24972.png"
+            "img": "/assets/icons/items/24972.webp"
           }
         ]
       }
@@ -819,7 +819,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Ali Grothor",
       "name_fr": "Carte d'Ali Grothor",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -828,7 +828,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ali Grothor 1/5",
         "name_fr": "Fragment de carte d'Ali Grothor 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -836,7 +836,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ali Grothor 2/5",
         "name_fr": "Fragment de carte d'Ali Grothor 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -844,7 +844,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ali Grothor 3/5",
         "name_fr": "Fragment de carte d'Ali Grothor 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -852,7 +852,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ali Grothor 4/5",
         "name_fr": "Fragment de carte d'Ali Grothor 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -860,7 +860,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ali Grothor 5/5",
         "name_fr": "Fragment de carte d'Ali Grothor 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -869,7 +869,7 @@ export const BYC_GENERATED_DB = [
       "name": "Huevo de Ali Grothor",
       "name_fr": "Œuf d'Ali Grothor",
       "iconId": 24973,
-      "img": "https://api.dofusdb.fr/img/items/24973.png",
+      "img": "/assets/icons/items/24973.webp",
       "type": "Huevo",
       "defaultPrice": 390000
     },
@@ -881,7 +881,7 @@ export const BYC_GENERATED_DB = [
         "level": 132,
         "type": "Sombrero",
         "iconId": 16445,
-        "img": "https://api.dofusdb.fr/img/items/16445.png",
+        "img": "/assets/icons/items/16445.webp",
         "defaultSalePrice": 1584000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -891,7 +891,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 26,
             "defaultPrice": 10000,
             "iconId": 15817,
-            "img": "https://api.dofusdb.fr/img/items/15817.png"
+            "img": "/assets/icons/items/15817.webp"
           },
           {
             "id": 8811,
@@ -899,7 +899,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15761,
-            "img": "https://api.dofusdb.fr/img/items/15761.png"
+            "img": "/assets/icons/items/15761.webp"
           },
           {
             "id": 8808,
@@ -907,7 +907,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 55019,
-            "img": "https://api.dofusdb.fr/img/items/55019.png"
+            "img": "/assets/icons/items/55019.webp"
           },
           {
             "id": 15457,
@@ -915,7 +915,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15891,
-            "img": "https://api.dofusdb.fr/img/items/15891.png"
+            "img": "/assets/icons/items/15891.webp"
           },
           {
             "id": 2247,
@@ -923,7 +923,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 53413,
-            "img": "https://api.dofusdb.fr/img/items/53413.png"
+            "img": "/assets/icons/items/53413.webp"
           },
           {
             "id": 14635,
@@ -931,7 +931,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 300,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 14921,
@@ -939,7 +939,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 15541,
@@ -947,7 +947,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24973,
-            "img": "https://api.dofusdb.fr/img/items/24973.png"
+            "img": "/assets/icons/items/24973.webp"
           }
         ]
       },
@@ -958,7 +958,7 @@ export const BYC_GENERATED_DB = [
         "level": 133,
         "type": "Amuleto",
         "iconId": 1258,
-        "img": "https://api.dofusdb.fr/img/items/1258.png",
+        "img": "/assets/icons/items/1258.webp",
         "defaultSalePrice": 1596000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -968,7 +968,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 55018,
-            "img": "https://api.dofusdb.fr/img/items/55018.png"
+            "img": "/assets/icons/items/55018.webp"
           },
           {
             "id": 13498,
@@ -976,7 +976,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 19,
             "defaultPrice": 10000,
             "iconId": 47698,
-            "img": "https://api.dofusdb.fr/img/items/47698.png"
+            "img": "/assets/icons/items/47698.webp"
           },
           {
             "id": 8808,
@@ -984,7 +984,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 55019,
-            "img": "https://api.dofusdb.fr/img/items/55019.png"
+            "img": "/assets/icons/items/55019.webp"
           },
           {
             "id": 15457,
@@ -992,7 +992,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15891,
-            "img": "https://api.dofusdb.fr/img/items/15891.png"
+            "img": "/assets/icons/items/15891.webp"
           },
           {
             "id": 15727,
@@ -1000,7 +1000,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15907,
-            "img": "https://api.dofusdb.fr/img/items/15907.png"
+            "img": "/assets/icons/items/15907.webp"
           },
           {
             "id": 12738,
@@ -1008,7 +1008,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 14921,
@@ -1016,7 +1016,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 15541,
@@ -1024,7 +1024,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24973,
-            "img": "https://api.dofusdb.fr/img/items/24973.png"
+            "img": "/assets/icons/items/24973.webp"
           }
         ]
       },
@@ -1035,7 +1035,7 @@ export const BYC_GENERATED_DB = [
         "level": 126,
         "type": "Capa",
         "iconId": 17325,
-        "img": "https://api.dofusdb.fr/img/items/17325.png",
+        "img": "/assets/icons/items/17325.webp",
         "defaultSalePrice": 1512000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1045,7 +1045,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 26,
             "defaultPrice": 10000,
             "iconId": 15093,
-            "img": "https://api.dofusdb.fr/img/items/15093.png"
+            "img": "/assets/icons/items/15093.webp"
           },
           {
             "id": 8810,
@@ -1053,7 +1053,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15760,
-            "img": "https://api.dofusdb.fr/img/items/15760.png"
+            "img": "/assets/icons/items/15760.webp"
           },
           {
             "id": 8808,
@@ -1061,7 +1061,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 55019,
-            "img": "https://api.dofusdb.fr/img/items/55019.png"
+            "img": "/assets/icons/items/55019.webp"
           },
           {
             "id": 15457,
@@ -1069,7 +1069,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15891,
-            "img": "https://api.dofusdb.fr/img/items/15891.png"
+            "img": "/assets/icons/items/15891.webp"
           },
           {
             "id": 11221,
@@ -1077,7 +1077,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 57213,
-            "img": "https://api.dofusdb.fr/img/items/57213.png"
+            "img": "/assets/icons/items/57213.webp"
           },
           {
             "id": 6457,
@@ -1085,7 +1085,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40706,
-            "img": "https://api.dofusdb.fr/img/items/40706.png"
+            "img": "/assets/icons/items/40706.webp"
           },
           {
             "id": 14921,
@@ -1093,7 +1093,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 15541,
@@ -1101,7 +1101,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24973,
-            "img": "https://api.dofusdb.fr/img/items/24973.png"
+            "img": "/assets/icons/items/24973.webp"
           }
         ]
       }
@@ -1123,7 +1123,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Peazo Beyota",
       "name_fr": "Carte de Fouduglen",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 80000
     },
     "fragments": [
@@ -1132,7 +1132,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Peazo Beyota 1/2",
         "name_fr": "Fragment de carte de Fouduglen 1/2",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       },
       {
@@ -1140,7 +1140,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Peazo Beyota 2/2",
         "name_fr": "Fragment de carte de Fouduglen 2/2",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14250
       }
     ],
@@ -1149,7 +1149,7 @@ export const BYC_GENERATED_DB = [
       "name": "Bellota de Peazo Beyota",
       "name_fr": "Gland de Fouduglen",
       "iconId": 15921,
-      "img": "https://api.dofusdb.fr/img/items/15921.png",
+      "img": "/assets/icons/items/15921.webp",
       "type": "Semilla",
       "defaultPrice": 30000
     },
@@ -1161,7 +1161,7 @@ export const BYC_GENERATED_DB = [
         "level": 10,
         "type": "Sombrero",
         "iconId": 16454,
-        "img": "https://api.dofusdb.fr/img/items/16454.png",
+        "img": "/assets/icons/items/16454.webp",
         "defaultSalePrice": 120000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1171,7 +1171,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15921,
-            "img": "https://api.dofusdb.fr/img/items/15921.png"
+            "img": "/assets/icons/items/15921.webp"
           },
           {
             "id": 388,
@@ -1179,7 +1179,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 54060,
-            "img": "https://api.dofusdb.fr/img/items/54060.png"
+            "img": "/assets/icons/items/54060.webp"
           }
         ]
       },
@@ -1190,7 +1190,7 @@ export const BYC_GENERATED_DB = [
         "level": 10,
         "type": "Bota",
         "iconId": 11281,
-        "img": "https://api.dofusdb.fr/img/items/11281.png",
+        "img": "/assets/icons/items/11281.webp",
         "defaultSalePrice": 120000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1200,7 +1200,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15921,
-            "img": "https://api.dofusdb.fr/img/items/15921.png"
+            "img": "/assets/icons/items/15921.webp"
           },
           {
             "id": 371,
@@ -1208,7 +1208,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15044,
-            "img": "https://api.dofusdb.fr/img/items/15044.png"
+            "img": "/assets/icons/items/15044.webp"
           }
         ]
       },
@@ -1219,7 +1219,7 @@ export const BYC_GENERATED_DB = [
         "level": 10,
         "type": "Amuleto",
         "iconId": 1265,
-        "img": "https://api.dofusdb.fr/img/items/1265.png",
+        "img": "/assets/icons/items/1265.webp",
         "defaultSalePrice": 120000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1229,7 +1229,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15921,
-            "img": "https://api.dofusdb.fr/img/items/15921.png"
+            "img": "/assets/icons/items/15921.webp"
           },
           {
             "id": 2662,
@@ -1237,7 +1237,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15634,
-            "img": "https://api.dofusdb.fr/img/items/15634.png"
+            "img": "/assets/icons/items/15634.webp"
           }
         ]
       }
@@ -1256,10 +1256,10 @@ export const BYC_GENERATED_DB = [
     "category": "Astrub",
     "mapItem": {
       "id": 16040,
-      "name": "Mapa de Brumen Tinctorias",
-      "name_fr": "Carte de Brumen Tinctorias",
+      "name": "Mapa de Brumen",
+      "name_fr": "Carte de Brumen",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 80000
     },
     "fragments": [
@@ -1268,7 +1268,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Brumen 1/4",
         "name_fr": "Fragment de carte de Brumen 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       },
       {
@@ -1276,7 +1276,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Brumen 2/4",
         "name_fr": "Fragment de carte de Brumen 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14250
       },
       {
@@ -1284,7 +1284,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Brumen 3/4",
         "name_fr": "Fragment de carte de Brumen 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 15750
       },
       {
@@ -1292,7 +1292,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Brumen 4/4",
         "name_fr": "Fragment de carte de Brumen 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       }
     ],
@@ -1301,7 +1301,7 @@ export const BYC_GENERATED_DB = [
       "name": "Elixir de Brumen",
       "name_fr": "Élixir de Brumen",
       "iconId": 164050,
-      "img": "https://api.dofusdb.fr/img/items/164050.png",
+      "img": "/assets/icons/items/164050.webp",
       "type": "Recurso variado",
       "defaultPrice": 45000
     },
@@ -1313,7 +1313,7 @@ export const BYC_GENERATED_DB = [
         "level": 60,
         "type": "Amuleto",
         "iconId": 1267,
-        "img": "https://api.dofusdb.fr/img/items/1267.png",
+        "img": "/assets/icons/items/1267.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1323,7 +1323,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 1000,
             "iconId": 103526,
-            "img": "https://api.dofusdb.fr/img/items/103526.png"
+            "img": "/assets/icons/items/103526.webp"
           },
           {
             "id": 2321,
@@ -1331,7 +1331,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 1000,
             "iconId": 15463,
-            "img": "https://api.dofusdb.fr/img/items/15463.png"
+            "img": "/assets/icons/items/15463.webp"
           },
           {
             "id": 14921,
@@ -1339,7 +1339,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 16009,
@@ -1347,7 +1347,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164050,
-            "img": "https://api.dofusdb.fr/img/items/164050.png"
+            "img": "/assets/icons/items/164050.webp"
           }
         ]
       },
@@ -1358,7 +1358,7 @@ export const BYC_GENERATED_DB = [
         "level": 62,
         "type": "Cinturón",
         "iconId": 10288,
-        "img": "https://api.dofusdb.fr/img/items/10288.png",
+        "img": "/assets/icons/items/10288.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1368,7 +1368,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 176011,
-            "img": "https://api.dofusdb.fr/img/items/176011.png"
+            "img": "/assets/icons/items/176011.webp"
           },
           {
             "id": 2488,
@@ -1376,7 +1376,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 15445,
-            "img": "https://api.dofusdb.fr/img/items/15445.png"
+            "img": "/assets/icons/items/15445.webp"
           },
           {
             "id": 2500,
@@ -1384,7 +1384,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15524,
-            "img": "https://api.dofusdb.fr/img/items/15524.png"
+            "img": "/assets/icons/items/15524.webp"
           },
           {
             "id": 16009,
@@ -1392,7 +1392,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164050,
-            "img": "https://api.dofusdb.fr/img/items/164050.png"
+            "img": "/assets/icons/items/164050.webp"
           },
           {
             "id": 14921,
@@ -1400,7 +1400,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -1411,7 +1411,7 @@ export const BYC_GENERATED_DB = [
         "level": 59,
         "type": "Anillo",
         "iconId": 9302,
-        "img": "https://api.dofusdb.fr/img/items/9302.png",
+        "img": "/assets/icons/items/9302.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1421,7 +1421,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 12737,
@@ -1429,7 +1429,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           },
           {
             "id": 16009,
@@ -1437,7 +1437,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164050,
-            "img": "https://api.dofusdb.fr/img/items/164050.png"
+            "img": "/assets/icons/items/164050.webp"
           },
           {
             "id": 2056,
@@ -1445,7 +1445,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 109326,
-            "img": "https://api.dofusdb.fr/img/items/109326.png"
+            "img": "/assets/icons/items/109326.webp"
           }
         ]
       }
@@ -1467,7 +1467,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Panterrosa",
       "name_fr": "Carte de Pantèroz",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -1476,7 +1476,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Panterrosa 1/5",
         "name_fr": "Fragment de carte de Pantèroz 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -1484,7 +1484,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Panterrosa 2/5",
         "name_fr": "Fragment de carte de Pantèroz 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -1492,7 +1492,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Panterrosa 3/5",
         "name_fr": "Fragment de carte de Pantèroz 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -1500,7 +1500,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Panterrosa 4/5",
         "name_fr": "Fragment de carte de Pantèroz 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -1508,7 +1508,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Panterrosa 5/5",
         "name_fr": "Fragment de carte de Pantèroz 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -1517,7 +1517,7 @@ export const BYC_GENERATED_DB = [
       "name": "Perfume de Panterrosa",
       "name_fr": "Parfum de Pantèroz",
       "iconId": 164051,
-      "img": "https://api.dofusdb.fr/img/items/164051.png",
+      "img": "/assets/icons/items/164051.webp",
       "type": "Líquido",
       "defaultPrice": 390000
     },
@@ -1529,7 +1529,7 @@ export const BYC_GENERATED_DB = [
         "level": 133,
         "type": "Sombrero",
         "iconId": 16459,
-        "img": "https://api.dofusdb.fr/img/items/16459.png",
+        "img": "/assets/icons/items/16459.webp",
         "defaultSalePrice": 1596000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1539,7 +1539,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 25,
             "defaultPrice": 10000,
             "iconId": 47841,
-            "img": "https://api.dofusdb.fr/img/items/47841.png"
+            "img": "/assets/icons/items/47841.webp"
           },
           {
             "id": 15458,
@@ -1547,7 +1547,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 20,
             "defaultPrice": 10000,
             "iconId": 59644,
-            "img": "https://api.dofusdb.fr/img/items/59644.png"
+            "img": "/assets/icons/items/59644.webp"
           },
           {
             "id": 15444,
@@ -1555,7 +1555,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 15457,
@@ -1563,7 +1563,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15891,
-            "img": "https://api.dofusdb.fr/img/items/15891.png"
+            "img": "/assets/icons/items/15891.webp"
           },
           {
             "id": 2247,
@@ -1571,7 +1571,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 53413,
-            "img": "https://api.dofusdb.fr/img/items/53413.png"
+            "img": "/assets/icons/items/53413.webp"
           },
           {
             "id": 6458,
@@ -1579,7 +1579,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 15219,
@@ -1587,7 +1587,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 16010,
@@ -1595,7 +1595,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164051,
-            "img": "https://api.dofusdb.fr/img/items/164051.png"
+            "img": "/assets/icons/items/164051.webp"
           }
         ]
       },
@@ -1606,7 +1606,7 @@ export const BYC_GENERATED_DB = [
         "level": 128,
         "type": "Cinturón",
         "iconId": 10289,
-        "img": "https://api.dofusdb.fr/img/items/10289.png",
+        "img": "/assets/icons/items/10289.webp",
         "defaultSalePrice": 1536000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1616,7 +1616,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 25,
             "defaultPrice": 10000,
             "iconId": 15892,
-            "img": "https://api.dofusdb.fr/img/items/15892.png"
+            "img": "/assets/icons/items/15892.webp"
           },
           {
             "id": 15462,
@@ -1624,7 +1624,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 164044,
-            "img": "https://api.dofusdb.fr/img/items/164044.png"
+            "img": "/assets/icons/items/164044.webp"
           },
           {
             "id": 15444,
@@ -1632,7 +1632,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 15457,
@@ -1640,7 +1640,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15891,
-            "img": "https://api.dofusdb.fr/img/items/15891.png"
+            "img": "/assets/icons/items/15891.webp"
           },
           {
             "id": 15065,
@@ -1648,7 +1648,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164038,
-            "img": "https://api.dofusdb.fr/img/items/164038.png"
+            "img": "/assets/icons/items/164038.webp"
           },
           {
             "id": 26870,
@@ -1656,7 +1656,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 15219,
@@ -1664,7 +1664,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 16010,
@@ -1672,7 +1672,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164051,
-            "img": "https://api.dofusdb.fr/img/items/164051.png"
+            "img": "/assets/icons/items/164051.webp"
           }
         ]
       },
@@ -1683,7 +1683,7 @@ export const BYC_GENERATED_DB = [
         "level": 129,
         "type": "Anillo",
         "iconId": 9304,
-        "img": "https://api.dofusdb.fr/img/items/9304.png",
+        "img": "/assets/icons/items/9304.webp",
         "defaultSalePrice": 1548000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1693,7 +1693,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 26,
             "defaultPrice": 10000,
             "iconId": 59644,
-            "img": "https://api.dofusdb.fr/img/items/59644.png"
+            "img": "/assets/icons/items/59644.webp"
           },
           {
             "id": 15461,
@@ -1701,7 +1701,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 26,
             "defaultPrice": 10000,
             "iconId": 15893,
-            "img": "https://api.dofusdb.fr/img/items/15893.png"
+            "img": "/assets/icons/items/15893.webp"
           },
           {
             "id": 15444,
@@ -1709,7 +1709,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 15457,
@@ -1717,7 +1717,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15891,
-            "img": "https://api.dofusdb.fr/img/items/15891.png"
+            "img": "/assets/icons/items/15891.webp"
           },
           {
             "id": 8399,
@@ -1725,7 +1725,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164657,
-            "img": "https://api.dofusdb.fr/img/items/164657.png"
+            "img": "/assets/icons/items/164657.webp"
           },
           {
             "id": 12738,
@@ -1733,7 +1733,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 15219,
@@ -1741,7 +1741,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 16010,
@@ -1749,7 +1749,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164051,
-            "img": "https://api.dofusdb.fr/img/items/164051.png"
+            "img": "/assets/icons/items/164051.webp"
           }
         ]
       }
@@ -1771,7 +1771,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Hiperescampo",
       "name_fr": "Carte de l'Hyperscampe",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -1780,7 +1780,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 1/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -1788,7 +1788,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 2/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -1796,7 +1796,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 3/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -1804,7 +1804,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 4/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -1812,7 +1812,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 5/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -1820,7 +1820,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 6/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -1828,7 +1828,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 7/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -1836,7 +1836,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Hiperescampo 8/8",
         "name_fr": "Fragment de carte de l'Hyperscampe 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -1845,7 +1845,7 @@ export const BYC_GENERATED_DB = [
       "name": "Batería recargable de hiperescampo",
       "name_fr": "Batterie rechargeable de l'Hyperscampe",
       "iconId": 164052,
-      "img": "https://api.dofusdb.fr/img/items/164052.png",
+      "img": "/assets/icons/items/164052.webp",
       "type": "Recurso variado",
       "defaultPrice": 1000000
     },
@@ -1857,7 +1857,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Anillo",
         "iconId": 9303,
-        "img": "https://api.dofusdb.fr/img/items/9303.png",
+        "img": "/assets/icons/items/9303.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1867,7 +1867,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 75,
             "defaultPrice": 10000,
             "iconId": 56670,
-            "img": "https://api.dofusdb.fr/img/items/56670.png"
+            "img": "/assets/icons/items/56670.webp"
           },
           {
             "id": 14819,
@@ -1875,7 +1875,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 69,
             "defaultPrice": 10000,
             "iconId": 107737,
-            "img": "https://api.dofusdb.fr/img/items/107737.png"
+            "img": "/assets/icons/items/107737.webp"
           },
           {
             "id": 14795,
@@ -1883,7 +1883,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15839,
-            "img": "https://api.dofusdb.fr/img/items/15839.png"
+            "img": "/assets/icons/items/15839.webp"
           },
           {
             "id": 14865,
@@ -1891,7 +1891,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15841,
-            "img": "https://api.dofusdb.fr/img/items/15841.png"
+            "img": "/assets/icons/items/15841.webp"
           },
           {
             "id": 17626,
@@ -1899,7 +1899,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164090,
-            "img": "https://api.dofusdb.fr/img/items/164090.png"
+            "img": "/assets/icons/items/164090.webp"
           },
           {
             "id": 16008,
@@ -1907,7 +1907,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164052,
-            "img": "https://api.dofusdb.fr/img/items/164052.png"
+            "img": "/assets/icons/items/164052.webp"
           },
           {
             "id": 12740,
@@ -1915,7 +1915,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 14921,
@@ -1923,7 +1923,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -1934,7 +1934,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Bota",
         "iconId": 11285,
-        "img": "https://api.dofusdb.fr/img/items/11285.png",
+        "img": "/assets/icons/items/11285.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -1944,7 +1944,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 66,
             "defaultPrice": 10000,
             "iconId": 54697,
-            "img": "https://api.dofusdb.fr/img/items/54697.png"
+            "img": "/assets/icons/items/54697.webp"
           },
           {
             "id": 14819,
@@ -1952,7 +1952,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 84,
             "defaultPrice": 10000,
             "iconId": 107737,
-            "img": "https://api.dofusdb.fr/img/items/107737.png"
+            "img": "/assets/icons/items/107737.webp"
           },
           {
             "id": 14795,
@@ -1960,7 +1960,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15839,
-            "img": "https://api.dofusdb.fr/img/items/15839.png"
+            "img": "/assets/icons/items/15839.webp"
           },
           {
             "id": 14865,
@@ -1968,7 +1968,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15841,
-            "img": "https://api.dofusdb.fr/img/items/15841.png"
+            "img": "/assets/icons/items/15841.webp"
           },
           {
             "id": 15176,
@@ -1976,7 +1976,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15875,
-            "img": "https://api.dofusdb.fr/img/items/15875.png"
+            "img": "/assets/icons/items/15875.webp"
           },
           {
             "id": 16008,
@@ -1984,7 +1984,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164052,
-            "img": "https://api.dofusdb.fr/img/items/164052.png"
+            "img": "/assets/icons/items/164052.webp"
           },
           {
             "id": 26870,
@@ -1992,7 +1992,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 14921,
@@ -2000,7 +2000,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -2011,7 +2011,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Sombrero",
         "iconId": 16458,
-        "img": "https://api.dofusdb.fr/img/items/16458.png",
+        "img": "/assets/icons/items/16458.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2021,7 +2021,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 18,
             "defaultPrice": 10000,
             "iconId": 15840,
-            "img": "https://api.dofusdb.fr/img/items/15840.png"
+            "img": "/assets/icons/items/15840.webp"
           },
           {
             "id": 14822,
@@ -2029,7 +2029,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 75,
             "defaultPrice": 10000,
             "iconId": 47832,
-            "img": "https://api.dofusdb.fr/img/items/47832.png"
+            "img": "/assets/icons/items/47832.webp"
           },
           {
             "id": 14795,
@@ -2037,7 +2037,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15839,
-            "img": "https://api.dofusdb.fr/img/items/15839.png"
+            "img": "/assets/icons/items/15839.webp"
           },
           {
             "id": 14865,
@@ -2045,7 +2045,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15841,
-            "img": "https://api.dofusdb.fr/img/items/15841.png"
+            "img": "/assets/icons/items/15841.webp"
           },
           {
             "id": 15715,
@@ -2053,7 +2053,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15895,
-            "img": "https://api.dofusdb.fr/img/items/15895.png"
+            "img": "/assets/icons/items/15895.webp"
           },
           {
             "id": 16008,
@@ -2061,7 +2061,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164052,
-            "img": "https://api.dofusdb.fr/img/items/164052.png"
+            "img": "/assets/icons/items/164052.webp"
           },
           {
             "id": 26870,
@@ -2069,7 +2069,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 14921,
@@ -2077,7 +2077,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       }
@@ -2099,7 +2099,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Kongoku",
       "name_fr": "Carte de Kongoku",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -2108,7 +2108,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 1/8",
         "name_fr": "Fragment de carte de Kongoku 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -2116,7 +2116,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 2/8",
         "name_fr": "Fragment de carte de Kongoku 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -2124,7 +2124,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 3/8",
         "name_fr": "Fragment de carte de Kongoku 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -2132,7 +2132,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 4/8",
         "name_fr": "Fragment de carte de Kongoku 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -2140,7 +2140,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 5/8",
         "name_fr": "Fragment de carte de Kongoku 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -2148,7 +2148,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 6/8",
         "name_fr": "Fragment de carte de Kongoku 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -2156,7 +2156,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 7/8",
         "name_fr": "Fragment de carte de Kongoku 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -2164,7 +2164,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kongoku 8/8",
         "name_fr": "Fragment de carte de Kongoku 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -2173,7 +2173,7 @@ export const BYC_GENERATED_DB = [
       "name": "Piel del Gran Kongoku",
       "name_fr": "Peau du Grand Kongoku",
       "iconId": 59648,
-      "img": "https://api.dofusdb.fr/img/items/59648.png",
+      "img": "/assets/icons/items/59648.webp",
       "type": "Piel",
       "defaultPrice": 1000000
     },
@@ -2185,7 +2185,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Capa",
         "iconId": 17352,
-        "img": "https://api.dofusdb.fr/img/items/17352.png",
+        "img": "/assets/icons/items/17352.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2195,7 +2195,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 164028,
-            "img": "https://api.dofusdb.fr/img/items/164028.png"
+            "img": "/assets/icons/items/164028.webp"
           },
           {
             "id": 14817,
@@ -2203,7 +2203,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47831,
-            "img": "https://api.dofusdb.fr/img/items/47831.png"
+            "img": "/assets/icons/items/47831.webp"
           },
           {
             "id": 14795,
@@ -2211,7 +2211,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15839,
-            "img": "https://api.dofusdb.fr/img/items/15839.png"
+            "img": "/assets/icons/items/15839.webp"
           },
           {
             "id": 14865,
@@ -2219,7 +2219,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15841,
-            "img": "https://api.dofusdb.fr/img/items/15841.png"
+            "img": "/assets/icons/items/15841.webp"
           },
           {
             "id": 15445,
@@ -2227,7 +2227,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 59643,
-            "img": "https://api.dofusdb.fr/img/items/59643.png"
+            "img": "/assets/icons/items/59643.webp"
           },
           {
             "id": 17118,
@@ -2235,7 +2235,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59648,
-            "img": "https://api.dofusdb.fr/img/items/59648.png"
+            "img": "/assets/icons/items/59648.webp"
           },
           {
             "id": 26870,
@@ -2243,7 +2243,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 14921,
@@ -2251,7 +2251,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -2262,7 +2262,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Sombrero",
         "iconId": 16478,
-        "img": "https://api.dofusdb.fr/img/items/16478.png",
+        "img": "/assets/icons/items/16478.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2272,7 +2272,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 109606,
-            "img": "https://api.dofusdb.fr/img/items/109606.png"
+            "img": "/assets/icons/items/109606.webp"
           },
           {
             "id": 14823,
@@ -2280,7 +2280,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 60376,
-            "img": "https://api.dofusdb.fr/img/items/60376.png"
+            "img": "/assets/icons/items/60376.webp"
           },
           {
             "id": 14795,
@@ -2288,7 +2288,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15839,
-            "img": "https://api.dofusdb.fr/img/items/15839.png"
+            "img": "/assets/icons/items/15839.webp"
           },
           {
             "id": 14865,
@@ -2296,7 +2296,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15841,
-            "img": "https://api.dofusdb.fr/img/items/15841.png"
+            "img": "/assets/icons/items/15841.webp"
           },
           {
             "id": 17626,
@@ -2304,7 +2304,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164090,
-            "img": "https://api.dofusdb.fr/img/items/164090.png"
+            "img": "/assets/icons/items/164090.webp"
           },
           {
             "id": 17118,
@@ -2312,7 +2312,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59648,
-            "img": "https://api.dofusdb.fr/img/items/59648.png"
+            "img": "/assets/icons/items/59648.webp"
           },
           {
             "id": 12740,
@@ -2320,7 +2320,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 14921,
@@ -2328,7 +2328,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -2339,7 +2339,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Cinturón",
         "iconId": 10296,
-        "img": "https://api.dofusdb.fr/img/items/10296.png",
+        "img": "/assets/icons/items/10296.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2349,7 +2349,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 164027,
-            "img": "https://api.dofusdb.fr/img/items/164027.png"
+            "img": "/assets/icons/items/164027.webp"
           },
           {
             "id": 14817,
@@ -2357,7 +2357,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47831,
-            "img": "https://api.dofusdb.fr/img/items/47831.png"
+            "img": "/assets/icons/items/47831.webp"
           },
           {
             "id": 14795,
@@ -2365,7 +2365,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15839,
-            "img": "https://api.dofusdb.fr/img/items/15839.png"
+            "img": "/assets/icons/items/15839.webp"
           },
           {
             "id": 14865,
@@ -2373,7 +2373,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15841,
-            "img": "https://api.dofusdb.fr/img/items/15841.png"
+            "img": "/assets/icons/items/15841.webp"
           },
           {
             "id": 15176,
@@ -2381,7 +2381,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15875,
-            "img": "https://api.dofusdb.fr/img/items/15875.png"
+            "img": "/assets/icons/items/15875.webp"
           },
           {
             "id": 17118,
@@ -2389,15 +2389,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59648,
-            "img": "https://api.dofusdb.fr/img/items/59648.png"
+            "img": "/assets/icons/items/59648.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 10,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           },
           {
             "id": 14921,
@@ -2405,7 +2405,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       }
@@ -2427,7 +2427,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Dambeldoro",
       "name_fr": "Carte de Voldelor",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -2436,7 +2436,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 1/8",
         "name_fr": "Fragment de carte de Voldelor 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -2444,7 +2444,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 2/8",
         "name_fr": "Fragment de carte de Voldelor 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -2452,7 +2452,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 3/8",
         "name_fr": "Fragment de carte de Voldelor 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -2460,7 +2460,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 4/8",
         "name_fr": "Fragment de carte de Voldelor 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -2468,7 +2468,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 5/8",
         "name_fr": "Fragment de carte de Voldelor 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -2476,7 +2476,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 6/8",
         "name_fr": "Fragment de carte de Voldelor 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -2484,7 +2484,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 7/8",
         "name_fr": "Fragment de carte de Voldelor 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -2492,7 +2492,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Dambeldoro 8/8",
         "name_fr": "Fragment de carte de Voldelor 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -2501,7 +2501,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pie de Dambeldoro",
       "name_fr": "Pied de Voldelor",
       "iconId": 164082,
-      "img": "https://api.dofusdb.fr/img/items/164082.png",
+      "img": "/assets/icons/items/164082.webp",
       "type": "Recurso variado",
       "defaultPrice": 1000000
     },
@@ -2513,7 +2513,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Amuleto",
         "iconId": 1271,
-        "img": "https://api.dofusdb.fr/img/items/1271.png",
+        "img": "/assets/icons/items/1271.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2523,7 +2523,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 67,
             "defaultPrice": 10000,
             "iconId": 15879,
-            "img": "https://api.dofusdb.fr/img/items/15879.png"
+            "img": "/assets/icons/items/15879.webp"
           },
           {
             "id": 15178,
@@ -2531,7 +2531,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 73,
             "defaultPrice": 10000,
             "iconId": 15877,
-            "img": "https://api.dofusdb.fr/img/items/15877.png"
+            "img": "/assets/icons/items/15877.webp"
           },
           {
             "id": 15182,
@@ -2539,7 +2539,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15881,
-            "img": "https://api.dofusdb.fr/img/items/15881.png"
+            "img": "/assets/icons/items/15881.webp"
           },
           {
             "id": 15176,
@@ -2547,7 +2547,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15875,
-            "img": "https://api.dofusdb.fr/img/items/15875.png"
+            "img": "/assets/icons/items/15875.webp"
           },
           {
             "id": 15445,
@@ -2555,7 +2555,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 59643,
-            "img": "https://api.dofusdb.fr/img/items/59643.png"
+            "img": "/assets/icons/items/59643.webp"
           },
           {
             "id": 17117,
@@ -2563,7 +2563,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164082,
-            "img": "https://api.dofusdb.fr/img/items/164082.png"
+            "img": "/assets/icons/items/164082.webp"
           },
           {
             "id": 26870,
@@ -2571,7 +2571,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 15219,
@@ -2579,7 +2579,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           }
         ]
       },
@@ -2590,7 +2590,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Cinturón",
         "iconId": 10297,
-        "img": "https://api.dofusdb.fr/img/items/10297.png",
+        "img": "/assets/icons/items/10297.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2600,7 +2600,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 67,
             "defaultPrice": 10000,
             "iconId": 15878,
-            "img": "https://api.dofusdb.fr/img/items/15878.png"
+            "img": "/assets/icons/items/15878.webp"
           },
           {
             "id": 15181,
@@ -2608,7 +2608,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 16,
             "defaultPrice": 10000,
             "iconId": 15880,
-            "img": "https://api.dofusdb.fr/img/items/15880.png"
+            "img": "/assets/icons/items/15880.webp"
           },
           {
             "id": 15182,
@@ -2616,7 +2616,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15881,
-            "img": "https://api.dofusdb.fr/img/items/15881.png"
+            "img": "/assets/icons/items/15881.webp"
           },
           {
             "id": 15176,
@@ -2624,7 +2624,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15875,
-            "img": "https://api.dofusdb.fr/img/items/15875.png"
+            "img": "/assets/icons/items/15875.webp"
           },
           {
             "id": 15715,
@@ -2632,7 +2632,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15895,
-            "img": "https://api.dofusdb.fr/img/items/15895.png"
+            "img": "/assets/icons/items/15895.webp"
           },
           {
             "id": 17117,
@@ -2640,7 +2640,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164082,
-            "img": "https://api.dofusdb.fr/img/items/164082.png"
+            "img": "/assets/icons/items/164082.webp"
           },
           {
             "id": 26870,
@@ -2648,7 +2648,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 15219,
@@ -2656,7 +2656,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           }
         ]
       },
@@ -2667,7 +2667,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Bota",
         "iconId": 11291,
-        "img": "https://api.dofusdb.fr/img/items/11291.png",
+        "img": "/assets/icons/items/11291.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2677,7 +2677,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 16,
             "defaultPrice": 10000,
             "iconId": 15880,
-            "img": "https://api.dofusdb.fr/img/items/15880.png"
+            "img": "/assets/icons/items/15880.webp"
           },
           {
             "id": 15177,
@@ -2685,7 +2685,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 68,
             "defaultPrice": 10000,
             "iconId": 15876,
-            "img": "https://api.dofusdb.fr/img/items/15876.png"
+            "img": "/assets/icons/items/15876.webp"
           },
           {
             "id": 15182,
@@ -2693,7 +2693,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15881,
-            "img": "https://api.dofusdb.fr/img/items/15881.png"
+            "img": "/assets/icons/items/15881.webp"
           },
           {
             "id": 15176,
@@ -2701,7 +2701,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15875,
-            "img": "https://api.dofusdb.fr/img/items/15875.png"
+            "img": "/assets/icons/items/15875.webp"
           },
           {
             "id": 17626,
@@ -2709,7 +2709,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164090,
-            "img": "https://api.dofusdb.fr/img/items/164090.png"
+            "img": "/assets/icons/items/164090.webp"
           },
           {
             "id": 17117,
@@ -2717,7 +2717,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164082,
-            "img": "https://api.dofusdb.fr/img/items/164082.png"
+            "img": "/assets/icons/items/164082.webp"
           },
           {
             "id": 12740,
@@ -2725,7 +2725,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 15219,
@@ -2733,7 +2733,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           }
         ]
       }
@@ -2755,7 +2755,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa del Guerrero del Kaos",
       "name_fr": "Carte du Guerrier du K.O.",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 750000
     },
     "fragments": [
@@ -2764,7 +2764,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Guerrero del Kaos 1/5",
         "name_fr": "Fragment de carte du Guerrier du K.O. 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -2772,7 +2772,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Guerrero del Kaos 2/5",
         "name_fr": "Fragment de carte du Guerrier du K.O. 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       },
       {
@@ -2780,7 +2780,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Guerrero del Kaos 3/5",
         "name_fr": "Fragment de carte du Guerrier du K.O. 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 94500
       },
       {
@@ -2788,7 +2788,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Guerrero del Kaos 4/5",
         "name_fr": "Fragment de carte du Guerrier du K.O. 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -2796,7 +2796,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Guerrero del Kaos 5/5",
         "name_fr": "Fragment de carte du Guerrier du K.O. 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       }
     ],
@@ -2805,7 +2805,7 @@ export const BYC_GENERATED_DB = [
       "name": "Hombrera maciza de Kaos",
       "name_fr": "Épaulière Massive du K.O.",
       "iconId": 164081,
-      "img": "https://api.dofusdb.fr/img/items/164081.png",
+      "img": "/assets/icons/items/164081.webp",
       "type": "Recurso variado",
       "defaultPrice": 80000
     },
@@ -2817,7 +2817,7 @@ export const BYC_GENERATED_DB = [
         "level": 183,
         "type": "Cinturón",
         "iconId": 10298,
-        "img": "https://api.dofusdb.fr/img/items/10298.png",
+        "img": "/assets/icons/items/10298.webp",
         "defaultSalePrice": 1200000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2827,7 +2827,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 55,
             "defaultPrice": 1000,
             "iconId": 54682,
-            "img": "https://api.dofusdb.fr/img/items/54682.png"
+            "img": "/assets/icons/items/54682.webp"
           },
           {
             "id": 11939,
@@ -2835,7 +2835,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 47686,
-            "img": "https://api.dofusdb.fr/img/items/47686.png"
+            "img": "/assets/icons/items/47686.webp"
           },
           {
             "id": 11937,
@@ -2843,7 +2843,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 1000,
             "iconId": 57214,
-            "img": "https://api.dofusdb.fr/img/items/57214.png"
+            "img": "/assets/icons/items/57214.webp"
           },
           {
             "id": 11944,
@@ -2851,7 +2851,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 9281,
@@ -2859,7 +2859,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15041,
-            "img": "https://api.dofusdb.fr/img/items/15041.png"
+            "img": "/assets/icons/items/15041.webp"
           },
           {
             "id": 7035,
@@ -2867,7 +2867,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 40708,
-            "img": "https://api.dofusdb.fr/img/items/40708.png"
+            "img": "/assets/icons/items/40708.webp"
           },
           {
             "id": 14921,
@@ -2875,7 +2875,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 1000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17116,
@@ -2883,7 +2883,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164081,
-            "img": "https://api.dofusdb.fr/img/items/164081.png"
+            "img": "/assets/icons/items/164081.webp"
           }
         ]
       },
@@ -2894,7 +2894,7 @@ export const BYC_GENERATED_DB = [
         "level": 181,
         "type": "Amuleto",
         "iconId": 1272,
-        "img": "https://api.dofusdb.fr/img/items/1272.png",
+        "img": "/assets/icons/items/1272.webp",
         "defaultSalePrice": 1200000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2904,7 +2904,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 62,
             "defaultPrice": 1000,
             "iconId": 65762,
-            "img": "https://api.dofusdb.fr/img/items/65762.png"
+            "img": "/assets/icons/items/65762.webp"
           },
           {
             "id": 11934,
@@ -2912,7 +2912,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 59,
             "defaultPrice": 1000,
             "iconId": 106634,
-            "img": "https://api.dofusdb.fr/img/items/106634.png"
+            "img": "/assets/icons/items/106634.webp"
           },
           {
             "id": 11940,
@@ -2920,7 +2920,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 55736,
-            "img": "https://api.dofusdb.fr/img/items/55736.png"
+            "img": "/assets/icons/items/55736.webp"
           },
           {
             "id": 11944,
@@ -2928,7 +2928,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 15721,
@@ -2936,7 +2936,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 15901,
-            "img": "https://api.dofusdb.fr/img/items/15901.png"
+            "img": "/assets/icons/items/15901.webp"
           },
           {
             "id": 29444,
@@ -2944,7 +2944,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           },
           {
             "id": 14921,
@@ -2952,7 +2952,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 1000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17116,
@@ -2960,7 +2960,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164081,
-            "img": "https://api.dofusdb.fr/img/items/164081.png"
+            "img": "/assets/icons/items/164081.webp"
           }
         ]
       },
@@ -2971,7 +2971,7 @@ export const BYC_GENERATED_DB = [
         "level": 180,
         "type": "Bota",
         "iconId": 11292,
-        "img": "https://api.dofusdb.fr/img/items/11292.png",
+        "img": "/assets/icons/items/11292.webp",
         "defaultSalePrice": 1200000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -2981,7 +2981,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 47,
             "defaultPrice": 1000,
             "iconId": 56663,
-            "img": "https://api.dofusdb.fr/img/items/56663.png"
+            "img": "/assets/icons/items/56663.webp"
           },
           {
             "id": 11942,
@@ -2989,7 +2989,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 47,
             "defaultPrice": 1000,
             "iconId": 15787,
-            "img": "https://api.dofusdb.fr/img/items/15787.png"
+            "img": "/assets/icons/items/15787.webp"
           },
           {
             "id": 11933,
@@ -2997,7 +2997,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 1000,
             "iconId": 47684,
-            "img": "https://api.dofusdb.fr/img/items/47684.png"
+            "img": "/assets/icons/items/47684.webp"
           },
           {
             "id": 11944,
@@ -3005,7 +3005,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 7385,
@@ -3013,7 +3013,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 164740,
-            "img": "https://api.dofusdb.fr/img/items/164740.png"
+            "img": "/assets/icons/items/164740.webp"
           },
           {
             "id": 16459,
@@ -3021,7 +3021,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 177002,
-            "img": "https://api.dofusdb.fr/img/items/177002.png"
+            "img": "/assets/icons/items/177002.webp"
           },
           {
             "id": 14921,
@@ -3029,7 +3029,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 1000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17116,
@@ -3037,7 +3037,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164081,
-            "img": "https://api.dofusdb.fr/img/items/164081.png"
+            "img": "/assets/icons/items/164081.webp"
           }
         ]
       }
@@ -3059,7 +3059,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Nataka",
       "name_fr": "Carte d'Anatak",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -3068,7 +3068,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nataka 1/5",
         "name_fr": "Fragment de carte d'Anatak 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -3076,7 +3076,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nataka 2/5",
         "name_fr": "Fragment de carte d'Anatak 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -3084,7 +3084,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nataka 3/5",
         "name_fr": "Fragment de carte d'Anatak 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -3092,7 +3092,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nataka 4/5",
         "name_fr": "Fragment de carte d'Anatak 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -3100,7 +3100,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nataka 5/5",
         "name_fr": "Fragment de carte d'Anatak 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -3109,7 +3109,7 @@ export const BYC_GENERATED_DB = [
       "name": "Cuero cabelludo de Nataka",
       "name_fr": "Scalp d'Anatak",
       "iconId": 164080,
-      "img": "https://api.dofusdb.fr/img/items/164080.png",
+      "img": "/assets/icons/items/164080.webp",
       "type": "Piel",
       "defaultPrice": 480000
     },
@@ -3121,7 +3121,7 @@ export const BYC_GENERATED_DB = [
         "level": 160,
         "type": "Espada",
         "iconId": 6731,
-        "img": "https://api.dofusdb.fr/img/items/6731.png",
+        "img": "/assets/icons/items/6731.webp",
         "defaultSalePrice": 1920000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3131,7 +3131,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 164035,
-            "img": "https://api.dofusdb.fr/img/items/164035.png"
+            "img": "/assets/icons/items/164035.webp"
           },
           {
             "id": 15043,
@@ -3139,7 +3139,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 54700,
-            "img": "https://api.dofusdb.fr/img/items/54700.png"
+            "img": "/assets/icons/items/54700.webp"
           },
           {
             "id": 15052,
@@ -3147,7 +3147,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 164037,
-            "img": "https://api.dofusdb.fr/img/items/164037.png"
+            "img": "/assets/icons/items/164037.webp"
           },
           {
             "id": 15040,
@@ -3155,7 +3155,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65766,
-            "img": "https://api.dofusdb.fr/img/items/65766.png"
+            "img": "/assets/icons/items/65766.webp"
           },
           {
             "id": 8490,
@@ -3163,7 +3163,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 47657,
-            "img": "https://api.dofusdb.fr/img/items/47657.png"
+            "img": "/assets/icons/items/47657.webp"
           },
           {
             "id": 29444,
@@ -3171,7 +3171,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           },
           {
             "id": 14921,
@@ -3179,7 +3179,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17115,
@@ -3187,7 +3187,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164080,
-            "img": "https://api.dofusdb.fr/img/items/164080.png"
+            "img": "/assets/icons/items/164080.webp"
           }
         ]
       },
@@ -3198,7 +3198,7 @@ export const BYC_GENERATED_DB = [
         "level": 162,
         "type": "Cinturón",
         "iconId": 10293,
-        "img": "https://api.dofusdb.fr/img/items/10293.png",
+        "img": "/assets/icons/items/10293.webp",
         "defaultSalePrice": 1944000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3208,7 +3208,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 45,
             "defaultPrice": 10000,
             "iconId": 47834,
-            "img": "https://api.dofusdb.fr/img/items/47834.png"
+            "img": "/assets/icons/items/47834.webp"
           },
           {
             "id": 15049,
@@ -3216,7 +3216,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 41,
             "defaultPrice": 10000,
             "iconId": 106640,
-            "img": "https://api.dofusdb.fr/img/items/106640.png"
+            "img": "/assets/icons/items/106640.webp"
           },
           {
             "id": 15043,
@@ -3224,7 +3224,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 39,
             "defaultPrice": 10000,
             "iconId": 54700,
-            "img": "https://api.dofusdb.fr/img/items/54700.png"
+            "img": "/assets/icons/items/54700.webp"
           },
           {
             "id": 15040,
@@ -3232,7 +3232,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65766,
-            "img": "https://api.dofusdb.fr/img/items/65766.png"
+            "img": "/assets/icons/items/65766.webp"
           },
           {
             "id": 11334,
@@ -3240,7 +3240,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47676,
-            "img": "https://api.dofusdb.fr/img/items/47676.png"
+            "img": "/assets/icons/items/47676.webp"
           },
           {
             "id": 13367,
@@ -3248,7 +3248,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152004,
-            "img": "https://api.dofusdb.fr/img/items/152004.png"
+            "img": "/assets/icons/items/152004.webp"
           },
           {
             "id": 14921,
@@ -3256,7 +3256,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17115,
@@ -3264,7 +3264,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164080,
-            "img": "https://api.dofusdb.fr/img/items/164080.png"
+            "img": "/assets/icons/items/164080.webp"
           }
         ]
       },
@@ -3275,7 +3275,7 @@ export const BYC_GENERATED_DB = [
         "level": 162,
         "type": "Capa",
         "iconId": 17349,
-        "img": "https://api.dofusdb.fr/img/items/17349.png",
+        "img": "/assets/icons/items/17349.webp",
         "defaultSalePrice": 1944000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3285,7 +3285,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 54699,
-            "img": "https://api.dofusdb.fr/img/items/54699.png"
+            "img": "/assets/icons/items/54699.webp"
           },
           {
             "id": 15051,
@@ -3293,7 +3293,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 54701,
-            "img": "https://api.dofusdb.fr/img/items/54701.png"
+            "img": "/assets/icons/items/54701.webp"
           },
           {
             "id": 15044,
@@ -3301,7 +3301,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 164034,
-            "img": "https://api.dofusdb.fr/img/items/164034.png"
+            "img": "/assets/icons/items/164034.webp"
           },
           {
             "id": 15040,
@@ -3309,7 +3309,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65766,
-            "img": "https://api.dofusdb.fr/img/items/65766.png"
+            "img": "/assets/icons/items/65766.webp"
           },
           {
             "id": 13164,
@@ -3317,7 +3317,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47692,
-            "img": "https://api.dofusdb.fr/img/items/47692.png"
+            "img": "/assets/icons/items/47692.webp"
           },
           {
             "id": 7036,
@@ -3325,7 +3325,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40707,
-            "img": "https://api.dofusdb.fr/img/items/40707.png"
+            "img": "/assets/icons/items/40707.webp"
           },
           {
             "id": 14921,
@@ -3333,7 +3333,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17115,
@@ -3341,7 +3341,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164080,
-            "img": "https://api.dofusdb.fr/img/items/164080.png"
+            "img": "/assets/icons/items/164080.webp"
           }
         ]
       }
@@ -3363,7 +3363,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Zatoïshwan",
       "name_fr": "Carte de Zatoïshwan",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -3372,7 +3372,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Zatoïshwan 1/5",
         "name_fr": "Fragment de carte de Zatoïshwan 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -3380,7 +3380,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Zatoïshwan 2/5",
         "name_fr": "Fragment de carte de Zatoïshwan 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -3388,7 +3388,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Zatoïshwan 3/5",
         "name_fr": "Fragment de carte de Zatoïshwan 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -3396,7 +3396,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Zatoïshwan 4/5",
         "name_fr": "Fragment de carte de Zatoïshwan 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -3404,7 +3404,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Zatoïshwan 5/5",
         "name_fr": "Fragment de carte de Zatoïshwan 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -3413,7 +3413,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pelos de Zatoïshwan",
       "name_fr": "Poils de Zatoïshwan",
       "iconId": 54704,
-      "img": "https://api.dofusdb.fr/img/items/54704.png",
+      "img": "/assets/icons/items/54704.webp",
       "type": "Pelo",
       "defaultPrice": 450000
     },
@@ -3425,7 +3425,7 @@ export const BYC_GENERATED_DB = [
         "level": 154,
         "type": "Sombrero",
         "iconId": 16473,
-        "img": "https://api.dofusdb.fr/img/items/16473.png",
+        "img": "/assets/icons/items/16473.webp",
         "defaultSalePrice": 1848000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3435,7 +3435,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 54203,
-            "img": "https://api.dofusdb.fr/img/items/54203.png"
+            "img": "/assets/icons/items/54203.webp"
           },
           {
             "id": 7298,
@@ -3443,7 +3443,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 34,
             "defaultPrice": 10000,
             "iconId": 59042,
-            "img": "https://api.dofusdb.fr/img/items/59042.png"
+            "img": "/assets/icons/items/59042.webp"
           },
           {
             "id": 31517,
@@ -3451,7 +3451,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 50105,
-            "img": "https://api.dofusdb.fr/img/items/50105.png"
+            "img": "/assets/icons/items/50105.webp"
           },
           {
             "id": 8381,
@@ -3459,7 +3459,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 65751,
-            "img": "https://api.dofusdb.fr/img/items/65751.png"
+            "img": "/assets/icons/items/65751.webp"
           },
           {
             "id": 8401,
@@ -3467,7 +3467,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164672,
-            "img": "https://api.dofusdb.fr/img/items/164672.png"
+            "img": "/assets/icons/items/164672.webp"
           },
           {
             "id": 26870,
@@ -3475,7 +3475,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 14921,
@@ -3483,7 +3483,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17114,
@@ -3491,7 +3491,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54704,
-            "img": "https://api.dofusdb.fr/img/items/54704.png"
+            "img": "/assets/icons/items/54704.webp"
           }
         ]
       },
@@ -3502,7 +3502,7 @@ export const BYC_GENERATED_DB = [
         "level": 153,
         "type": "Cinturón",
         "iconId": 10294,
-        "img": "https://api.dofusdb.fr/img/items/10294.png",
+        "img": "/assets/icons/items/10294.webp",
         "defaultSalePrice": 1836000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3512,7 +3512,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 28,
             "defaultPrice": 10000,
             "iconId": 59038,
-            "img": "https://api.dofusdb.fr/img/items/59038.png"
+            "img": "/assets/icons/items/59038.webp"
           },
           {
             "id": 7304,
@@ -3520,7 +3520,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 55011,
-            "img": "https://api.dofusdb.fr/img/items/55011.png"
+            "img": "/assets/icons/items/55011.webp"
           },
           {
             "id": 31517,
@@ -3528,7 +3528,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 50105,
-            "img": "https://api.dofusdb.fr/img/items/50105.png"
+            "img": "/assets/icons/items/50105.webp"
           },
           {
             "id": 8381,
@@ -3536,7 +3536,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 65751,
-            "img": "https://api.dofusdb.fr/img/items/65751.png"
+            "img": "/assets/icons/items/65751.webp"
           },
           {
             "id": 8399,
@@ -3544,7 +3544,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164657,
-            "img": "https://api.dofusdb.fr/img/items/164657.png"
+            "img": "/assets/icons/items/164657.webp"
           },
           {
             "id": 14635,
@@ -3552,7 +3552,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 500,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 14921,
@@ -3560,7 +3560,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17114,
@@ -3568,7 +3568,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54704,
-            "img": "https://api.dofusdb.fr/img/items/54704.png"
+            "img": "/assets/icons/items/54704.webp"
           }
         ]
       },
@@ -3579,7 +3579,7 @@ export const BYC_GENERATED_DB = [
         "level": 150,
         "type": "Bastón",
         "iconId": 4126,
-        "img": "https://api.dofusdb.fr/img/items/4126.png",
+        "img": "/assets/icons/items/4126.webp",
         "defaultSalePrice": 1800000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3589,7 +3589,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 29,
             "defaultPrice": 10000,
             "iconId": 54202,
-            "img": "https://api.dofusdb.fr/img/items/54202.png"
+            "img": "/assets/icons/items/54202.webp"
           },
           {
             "id": 7294,
@@ -3597,7 +3597,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 35,
             "defaultPrice": 10000,
             "iconId": 54204,
-            "img": "https://api.dofusdb.fr/img/items/54204.png"
+            "img": "/assets/icons/items/54204.webp"
           },
           {
             "id": 31517,
@@ -3605,7 +3605,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 50105,
-            "img": "https://api.dofusdb.fr/img/items/50105.png"
+            "img": "/assets/icons/items/50105.webp"
           },
           {
             "id": 8381,
@@ -3613,7 +3613,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 65751,
-            "img": "https://api.dofusdb.fr/img/items/65751.png"
+            "img": "/assets/icons/items/65751.webp"
           },
           {
             "id": 8400,
@@ -3621,7 +3621,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164671,
-            "img": "https://api.dofusdb.fr/img/items/164671.png"
+            "img": "/assets/icons/items/164671.webp"
           },
           {
             "id": 29444,
@@ -3629,7 +3629,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           },
           {
             "id": 14921,
@@ -3637,7 +3637,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 17114,
@@ -3645,7 +3645,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54704,
-            "img": "https://api.dofusdb.fr/img/items/54704.png"
+            "img": "/assets/icons/items/54704.webp"
           }
         ]
       }
@@ -3667,7 +3667,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Atcham",
       "name_fr": "Carte d'Atcham",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -3676,7 +3676,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 1/8",
         "name_fr": "Fragment de carte d'Atcham 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -3684,7 +3684,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 2/8",
         "name_fr": "Fragment de carte d'Atcham 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -3692,7 +3692,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 3/8",
         "name_fr": "Fragment de carte d'Atcham 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -3700,7 +3700,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 4/8",
         "name_fr": "Fragment de carte d'Atcham 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -3708,7 +3708,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 5/8",
         "name_fr": "Fragment de carte d'Atcham 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -3716,7 +3716,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 6/8",
         "name_fr": "Fragment de carte d'Atcham 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -3724,7 +3724,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 7/8",
         "name_fr": "Fragment de carte d'Atcham 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -3732,7 +3732,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento de carta de Atcham 8/8",
         "name_fr": "Fragment de carte d'Atcham 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -3741,7 +3741,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pelo de Atcham",
       "name_fr": "Cheveu d'Atcham",
       "iconId": 54706,
-      "img": "https://api.dofusdb.fr/img/items/54706.png",
+      "img": "/assets/icons/items/54706.webp",
       "type": "Pelo",
       "defaultPrice": 1000000
     },
@@ -3753,7 +3753,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Capa",
         "iconId": 17360,
-        "img": "https://api.dofusdb.fr/img/items/17360.png",
+        "img": "/assets/icons/items/17360.webp",
         "defaultSalePrice": 1236000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3763,7 +3763,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 66,
             "defaultPrice": 10000,
             "iconId": 53664,
-            "img": "https://api.dofusdb.fr/img/items/53664.png"
+            "img": "/assets/icons/items/53664.webp"
           },
           {
             "id": 17625,
@@ -3771,7 +3771,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 64,
             "defaultPrice": 10000,
             "iconId": 164089,
-            "img": "https://api.dofusdb.fr/img/items/164089.png"
+            "img": "/assets/icons/items/164089.webp"
           },
           {
             "id": 17567,
@@ -3779,7 +3779,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 164085,
-            "img": "https://api.dofusdb.fr/img/items/164085.png"
+            "img": "/assets/icons/items/164085.webp"
           },
           {
             "id": 17626,
@@ -3787,7 +3787,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164090,
-            "img": "https://api.dofusdb.fr/img/items/164090.png"
+            "img": "/assets/icons/items/164090.webp"
           },
           {
             "id": 13947,
@@ -3795,7 +3795,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164012,
-            "img": "https://api.dofusdb.fr/img/items/164012.png"
+            "img": "/assets/icons/items/164012.webp"
           },
           {
             "id": 12728,
@@ -3803,7 +3803,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 15219,
@@ -3811,7 +3811,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 17641,
@@ -3819,7 +3819,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54706,
-            "img": "https://api.dofusdb.fr/img/items/54706.png"
+            "img": "/assets/icons/items/54706.webp"
           }
         ]
       },
@@ -3830,7 +3830,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Bota",
         "iconId": 11300,
-        "img": "https://api.dofusdb.fr/img/items/11300.png",
+        "img": "/assets/icons/items/11300.webp",
         "defaultSalePrice": 1236000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3840,7 +3840,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 64,
             "defaultPrice": 10000,
             "iconId": 164088,
-            "img": "https://api.dofusdb.fr/img/items/164088.png"
+            "img": "/assets/icons/items/164088.webp"
           },
           {
             "id": 17624,
@@ -3848,7 +3848,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 10000,
             "iconId": 15032,
-            "img": "https://api.dofusdb.fr/img/items/15032.png"
+            "img": "/assets/icons/items/15032.webp"
           },
           {
             "id": 17567,
@@ -3856,7 +3856,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 164085,
-            "img": "https://api.dofusdb.fr/img/items/164085.png"
+            "img": "/assets/icons/items/164085.webp"
           },
           {
             "id": 17626,
@@ -3864,7 +3864,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164090,
-            "img": "https://api.dofusdb.fr/img/items/164090.png"
+            "img": "/assets/icons/items/164090.webp"
           },
           {
             "id": 13982,
@@ -3872,15 +3872,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 57660,
-            "img": "https://api.dofusdb.fr/img/items/57660.png"
+            "img": "/assets/icons/items/57660.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 10,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           },
           {
             "id": 15219,
@@ -3888,7 +3888,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 17641,
@@ -3896,7 +3896,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54706,
-            "img": "https://api.dofusdb.fr/img/items/54706.png"
+            "img": "/assets/icons/items/54706.webp"
           }
         ]
       },
@@ -3907,7 +3907,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Espada",
         "iconId": 6732,
-        "img": "https://api.dofusdb.fr/img/items/6732.png",
+        "img": "/assets/icons/items/6732.webp",
         "defaultSalePrice": 1236000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -3917,7 +3917,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 74,
             "defaultPrice": 10000,
             "iconId": 164089,
-            "img": "https://api.dofusdb.fr/img/items/164089.png"
+            "img": "/assets/icons/items/164089.webp"
           },
           {
             "id": 17623,
@@ -3925,7 +3925,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 80,
             "defaultPrice": 10000,
             "iconId": 15031,
-            "img": "https://api.dofusdb.fr/img/items/15031.png"
+            "img": "/assets/icons/items/15031.webp"
           },
           {
             "id": 17567,
@@ -3933,7 +3933,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 164085,
-            "img": "https://api.dofusdb.fr/img/items/164085.png"
+            "img": "/assets/icons/items/164085.webp"
           },
           {
             "id": 17626,
@@ -3941,7 +3941,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164090,
-            "img": "https://api.dofusdb.fr/img/items/164090.png"
+            "img": "/assets/icons/items/164090.webp"
           },
           {
             "id": 14864,
@@ -3949,7 +3949,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 54696,
-            "img": "https://api.dofusdb.fr/img/items/54696.png"
+            "img": "/assets/icons/items/54696.webp"
           },
           {
             "id": 12740,
@@ -3957,7 +3957,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 15219,
@@ -3965,7 +3965,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 17641,
@@ -3973,7 +3973,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54706,
-            "img": "https://api.dofusdb.fr/img/items/54706.png"
+            "img": "/assets/icons/items/54706.webp"
           }
         ]
       }
@@ -3995,7 +3995,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa del Caballero de Hielo",
       "name_fr": "Carte du Chevalier de Glace",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -4004,7 +4004,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 1/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -4012,7 +4012,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 2/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -4020,7 +4020,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 3/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -4028,7 +4028,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 4/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -4036,7 +4036,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 5/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -4044,7 +4044,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 6/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -4052,7 +4052,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 7/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -4060,7 +4060,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del Caballero de Hielo 8/8",
         "name_fr": "Fragment de carte du Chevalier de Glace 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -4069,19 +4069,19 @@ export const BYC_GENERATED_DB = [
       "name": "Alma helada del Caballero de Hielo",
       "name_fr": "Âme glacée du Chevalier de Glace",
       "iconId": 80049,
-      "img": "https://api.dofusdb.fr/img/items/80049.png",
+      "img": "/assets/icons/items/80049.webp",
       "type": "Recurso variado",
       "defaultPrice": 200000
     },
     "equipments": [
       {
-        "id": 32233,
-        "name": "Pavés congelado del Caballero de Hielo",
-        "name_fr": "Pavois frigorifié du Chevalier de Glace",
+        "id": 32231,
+        "name": "Cesto helado del Caballero de Hielo",
+        "name_fr": "Ceste gelé du Chevalier de Glace",
         "level": 200,
-        "type": "Escudo",
-        "iconId": 82562,
-        "img": "https://api.dofusdb.fr/img/items/82562.png",
+        "type": "Anillo",
+        "iconId": 9401,
+        "img": "/assets/icons/items/9401.webp",
         "defaultSalePrice": 2500000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4091,7 +4091,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 80049,
-            "img": "https://api.dofusdb.fr/img/items/80049.png"
+            "img": "/assets/icons/items/80049.webp"
           },
           {
             "id": 13936,
@@ -4099,23 +4099,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164011,
-            "img": "https://api.dofusdb.fr/img/items/164011.png"
+            "img": "/assets/icons/items/164011.webp"
           },
           {
-            "id": 22204,
-            "name": "Cuerno de Corrupción",
-            "quantity": 4,
+            "id": 31628,
+            "name": "Melena de la Despedazadora",
+            "quantity": 1,
             "defaultPrice": 1000,
-            "iconId": 24275,
-            "img": "https://api.dofusdb.fr/img/items/24275.png"
-          },
-          {
-            "id": 13934,
-            "name": "Bigote de portoskarcha",
-            "quantity": 3,
-            "defaultPrice": 1000,
-            "iconId": 54690,
-            "img": "https://api.dofusdb.fr/img/items/54690.png"
+            "iconId": 54720,
+            "img": "/assets/icons/items/54720.webp"
           },
           {
             "id": 13932,
@@ -4123,7 +4115,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 15827,
-            "img": "https://api.dofusdb.fr/img/items/15827.png"
+            "img": "/assets/icons/items/15827.webp"
+          },
+          {
+            "id": 13928,
+            "name": "Etmoides de estalarkmis",
+            "quantity": 10,
+            "defaultPrice": 1000,
+            "iconId": 47808,
+            "img": "/assets/icons/items/47808.webp"
           },
           {
             "id": 13930,
@@ -4131,23 +4131,23 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 15826,
-            "img": "https://api.dofusdb.fr/img/items/15826.png"
+            "img": "/assets/icons/items/15826.webp"
           },
           {
-            "id": 19975,
-            "name": "Cuerno de vueloceronte",
-            "quantity": 10,
+            "id": 16460,
+            "name": "Concentrado de selva",
+            "quantity": 2,
             "defaultPrice": 1000,
-            "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "iconId": 177003,
+            "img": "/assets/icons/items/177003.webp"
           },
           {
-            "id": 12740,
-            "name": "Guijarro brasa",
-            "quantity": 3,
+            "id": 26870,
+            "name": "Fragmento de anomalía",
+            "quantity": 15,
             "defaultPrice": 1000,
-            "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "iconId": 176051,
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       },
@@ -4158,7 +4158,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Espada",
         "iconId": 6761,
-        "img": "https://api.dofusdb.fr/img/items/6761.png",
+        "img": "/assets/icons/items/6761.webp",
         "defaultSalePrice": 2500000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4168,7 +4168,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 80049,
-            "img": "https://api.dofusdb.fr/img/items/80049.png"
+            "img": "/assets/icons/items/80049.webp"
           },
           {
             "id": 13936,
@@ -4176,7 +4176,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164011,
-            "img": "https://api.dofusdb.fr/img/items/164011.png"
+            "img": "/assets/icons/items/164011.webp"
           },
           {
             "id": 26037,
@@ -4184,7 +4184,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 165044,
-            "img": "https://api.dofusdb.fr/img/items/165044.png"
+            "img": "/assets/icons/items/165044.webp"
           },
           {
             "id": 13928,
@@ -4192,7 +4192,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 47808,
-            "img": "https://api.dofusdb.fr/img/items/47808.png"
+            "img": "/assets/icons/items/47808.webp"
           },
           {
             "id": 13926,
@@ -4200,7 +4200,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 47806,
-            "img": "https://api.dofusdb.fr/img/items/47806.png"
+            "img": "/assets/icons/items/47806.webp"
           },
           {
             "id": 13934,
@@ -4208,7 +4208,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 54690,
-            "img": "https://api.dofusdb.fr/img/items/54690.png"
+            "img": "/assets/icons/items/54690.webp"
           },
           {
             "id": 12728,
@@ -4216,7 +4216,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 14635,
@@ -4224,18 +4224,18 @@ export const BYC_GENERATED_DB = [
             "quantity": 2000,
             "defaultPrice": 1000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           }
         ]
       },
       {
-        "id": 32231,
-        "name": "Cesto helado del Caballero de Hielo",
-        "name_fr": "Ceste gelé du Chevalier de Glace",
+        "id": 32233,
+        "name": "Pavés congelado del Caballero de Hielo",
+        "name_fr": "Pavois frigorifié du Chevalier de Glace",
         "level": 200,
-        "type": "Anillo",
-        "iconId": 9401,
-        "img": "https://api.dofusdb.fr/img/items/9401.png",
+        "type": "Escudo",
+        "iconId": 82562,
+        "img": "/assets/icons/items/82562.webp",
         "defaultSalePrice": 2500000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4245,7 +4245,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 80049,
-            "img": "https://api.dofusdb.fr/img/items/80049.png"
+            "img": "/assets/icons/items/80049.webp"
           },
           {
             "id": 13936,
@@ -4253,15 +4253,23 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 164011,
-            "img": "https://api.dofusdb.fr/img/items/164011.png"
+            "img": "/assets/icons/items/164011.webp"
           },
           {
-            "id": 31628,
-            "name": "Melena de la Despedazadora",
-            "quantity": 1,
+            "id": 22204,
+            "name": "Cuerno de Corrupción",
+            "quantity": 4,
             "defaultPrice": 1000,
-            "iconId": 54720,
-            "img": "https://api.dofusdb.fr/img/items/54720.png"
+            "iconId": 24275,
+            "img": "/assets/icons/items/24275.webp"
+          },
+          {
+            "id": 13934,
+            "name": "Bigote de portoskarcha",
+            "quantity": 3,
+            "defaultPrice": 1000,
+            "iconId": 54690,
+            "img": "/assets/icons/items/54690.webp"
           },
           {
             "id": 13932,
@@ -4269,15 +4277,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 15827,
-            "img": "https://api.dofusdb.fr/img/items/15827.png"
-          },
-          {
-            "id": 13928,
-            "name": "Etmoides de estalarkmis",
-            "quantity": 10,
-            "defaultPrice": 1000,
-            "iconId": 47808,
-            "img": "https://api.dofusdb.fr/img/items/47808.png"
+            "img": "/assets/icons/items/15827.webp"
           },
           {
             "id": 13930,
@@ -4285,23 +4285,23 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 1000,
             "iconId": 15826,
-            "img": "https://api.dofusdb.fr/img/items/15826.png"
+            "img": "/assets/icons/items/15826.webp"
           },
           {
-            "id": 16460,
-            "name": "Concentrado de selva",
-            "quantity": 2,
+            "id": 19975,
+            "name": "Cuerno de vueloceronte",
+            "quantity": 10,
             "defaultPrice": 1000,
-            "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "iconId": 47864,
+            "img": "/assets/icons/items/47864.webp"
           },
           {
-            "id": 26870,
-            "name": "Fragmento de anomalía",
-            "quantity": 15,
+            "id": 12740,
+            "name": "Guijarro brasa",
+            "quantity": 3,
             "defaultPrice": 1000,
-            "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "iconId": 15289,
+            "img": "/assets/icons/items/15289.webp"
           }
         ]
       }
@@ -4323,7 +4323,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Jalalut",
       "name_fr": "Carte de Bouflouth",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -4332,7 +4332,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Jalalut 1/5",
         "name_fr": "Fragment de carte de Bouflouth 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -4340,7 +4340,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Jalalut 2/5",
         "name_fr": "Fragment de carte de Bouflouth 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -4348,7 +4348,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Jalalut 3/5",
         "name_fr": "Fragment de carte de Bouflouth 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -4356,7 +4356,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Jalalut 4/5",
         "name_fr": "Fragment de carte de Bouflouth 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -4364,7 +4364,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Jalalut 5/5",
         "name_fr": "Fragment de carte de Bouflouth 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       }
     ],
@@ -4373,7 +4373,7 @@ export const BYC_GENERATED_DB = [
       "name": "Lana de Jalalut",
       "name_fr": "Laine de Bouflouth",
       "iconId": 57215,
-      "img": "https://api.dofusdb.fr/img/items/57215.png",
+      "img": "/assets/icons/items/57215.webp",
       "type": "Lana",
       "defaultPrice": 360000
     },
@@ -4385,7 +4385,7 @@ export const BYC_GENERATED_DB = [
         "level": 132,
         "type": "Sombrero",
         "iconId": 16877,
-        "img": "https://api.dofusdb.fr/img/items/16877.png",
+        "img": "/assets/icons/items/16877.webp",
         "defaultSalePrice": 1584000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4395,7 +4395,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 57215,
-            "img": "https://api.dofusdb.fr/img/items/57215.png"
+            "img": "/assets/icons/items/57215.webp"
           },
           {
             "id": 11219,
@@ -4403,7 +4403,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65755,
-            "img": "https://api.dofusdb.fr/img/items/65755.png"
+            "img": "/assets/icons/items/65755.webp"
           },
           {
             "id": 1680,
@@ -4411,7 +4411,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47245,
-            "img": "https://api.dofusdb.fr/img/items/47245.png"
+            "img": "/assets/icons/items/47245.webp"
           },
           {
             "id": 11121,
@@ -4419,7 +4419,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 109590,
-            "img": "https://api.dofusdb.fr/img/items/109590.png"
+            "img": "/assets/icons/items/109590.webp"
           },
           {
             "id": 11118,
@@ -4427,7 +4427,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 47660,
-            "img": "https://api.dofusdb.fr/img/items/47660.png"
+            "img": "/assets/icons/items/47660.webp"
           },
           {
             "id": 11135,
@@ -4435,7 +4435,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 65752,
-            "img": "https://api.dofusdb.fr/img/items/65752.png"
+            "img": "/assets/icons/items/65752.webp"
           },
           {
             "id": 12733,
@@ -4443,7 +4443,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 12726,
-            "img": "https://api.dofusdb.fr/img/items/12726.png"
+            "img": "/assets/icons/items/12726.webp"
           },
           {
             "id": 19975,
@@ -4451,7 +4451,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           }
         ]
       },
@@ -4462,7 +4462,7 @@ export const BYC_GENERATED_DB = [
         "level": 128,
         "type": "Amuleto",
         "iconId": 1331,
-        "img": "https://api.dofusdb.fr/img/items/1331.png",
+        "img": "/assets/icons/items/1331.webp",
         "defaultSalePrice": 1536000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4472,7 +4472,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 57215,
-            "img": "https://api.dofusdb.fr/img/items/57215.png"
+            "img": "/assets/icons/items/57215.webp"
           },
           {
             "id": 11219,
@@ -4480,7 +4480,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65755,
-            "img": "https://api.dofusdb.fr/img/items/65755.png"
+            "img": "/assets/icons/items/65755.webp"
           },
           {
             "id": 8387,
@@ -4488,7 +4488,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 53645,
-            "img": "https://api.dofusdb.fr/img/items/53645.png"
+            "img": "/assets/icons/items/53645.webp"
           },
           {
             "id": 11118,
@@ -4496,7 +4496,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 47660,
-            "img": "https://api.dofusdb.fr/img/items/47660.png"
+            "img": "/assets/icons/items/47660.webp"
           },
           {
             "id": 11120,
@@ -4504,7 +4504,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 56659,
-            "img": "https://api.dofusdb.fr/img/items/56659.png"
+            "img": "/assets/icons/items/56659.webp"
           },
           {
             "id": 11135,
@@ -4512,7 +4512,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 65752,
-            "img": "https://api.dofusdb.fr/img/items/65752.png"
+            "img": "/assets/icons/items/65752.webp"
           },
           {
             "id": 6457,
@@ -4520,7 +4520,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40706,
-            "img": "https://api.dofusdb.fr/img/items/40706.png"
+            "img": "/assets/icons/items/40706.webp"
           },
           {
             "id": 12738,
@@ -4528,7 +4528,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           }
         ]
       },
@@ -4539,7 +4539,7 @@ export const BYC_GENERATED_DB = [
         "level": 130,
         "type": "Cinturón",
         "iconId": 10362,
-        "img": "https://api.dofusdb.fr/img/items/10362.png",
+        "img": "/assets/icons/items/10362.webp",
         "defaultSalePrice": 1560000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4549,7 +4549,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 57215,
-            "img": "https://api.dofusdb.fr/img/items/57215.png"
+            "img": "/assets/icons/items/57215.webp"
           },
           {
             "id": 11219,
@@ -4557,7 +4557,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65755,
-            "img": "https://api.dofusdb.fr/img/items/65755.png"
+            "img": "/assets/icons/items/65755.webp"
           },
           {
             "id": 18364,
@@ -4565,7 +4565,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15950,
-            "img": "https://api.dofusdb.fr/img/items/15950.png"
+            "img": "/assets/icons/items/15950.webp"
           },
           {
             "id": 11135,
@@ -4573,7 +4573,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 65752,
-            "img": "https://api.dofusdb.fr/img/items/65752.png"
+            "img": "/assets/icons/items/65752.webp"
           },
           {
             "id": 11120,
@@ -4581,7 +4581,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 56659,
-            "img": "https://api.dofusdb.fr/img/items/56659.png"
+            "img": "/assets/icons/items/56659.webp"
           },
           {
             "id": 11121,
@@ -4589,7 +4589,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 109590,
-            "img": "https://api.dofusdb.fr/img/items/109590.png"
+            "img": "/assets/icons/items/109590.webp"
           },
           {
             "id": 6458,
@@ -4597,7 +4597,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 13366,
@@ -4605,7 +4605,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152005,
-            "img": "https://api.dofusdb.fr/img/items/152005.png"
+            "img": "/assets/icons/items/152005.webp"
           }
         ]
       }
@@ -4627,7 +4627,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Elpin Güino",
       "name_fr": "Carte de Monsieur Pingouin",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -4636,7 +4636,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Elpin Güino 1/5",
         "name_fr": "Fragment de carte de Monsieur Pingouin 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -4644,7 +4644,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Elpin Güino 2/5",
         "name_fr": "Fragment de carte de Monsieur Pingouin 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -4652,7 +4652,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Elpin Güino 3/5",
         "name_fr": "Fragment de carte de Monsieur Pingouin 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -4660,7 +4660,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Elpin Güino 4/5",
         "name_fr": "Fragment de carte de Monsieur Pingouin 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -4668,7 +4668,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Elpin Güino 5/5",
         "name_fr": "Fragment de carte de Monsieur Pingouin 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -4677,7 +4677,7 @@ export const BYC_GENERATED_DB = [
       "name": "Botón de Elpin Güino",
       "name_fr": "Bouton de Monsieur Pingouin",
       "iconId": 24294,
-      "img": "https://api.dofusdb.fr/img/items/24294.png",
+      "img": "/assets/icons/items/24294.webp",
       "type": "Ropaje",
       "defaultPrice": 390000
     },
@@ -4689,7 +4689,7 @@ export const BYC_GENERATED_DB = [
         "level": 142,
         "type": "Amuleto",
         "iconId": 1332,
-        "img": "https://api.dofusdb.fr/img/items/1332.png",
+        "img": "/assets/icons/items/1332.webp",
         "defaultSalePrice": 1704000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4699,7 +4699,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24294,
-            "img": "https://api.dofusdb.fr/img/items/24294.png"
+            "img": "/assets/icons/items/24294.webp"
           },
           {
             "id": 11233,
@@ -4707,7 +4707,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105643,
-            "img": "https://api.dofusdb.fr/img/items/105643.png"
+            "img": "/assets/icons/items/105643.webp"
           },
           {
             "id": 18364,
@@ -4715,7 +4715,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15950,
-            "img": "https://api.dofusdb.fr/img/items/15950.png"
+            "img": "/assets/icons/items/15950.webp"
           },
           {
             "id": 11226,
@@ -4723,7 +4723,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 60072,
-            "img": "https://api.dofusdb.fr/img/items/60072.png"
+            "img": "/assets/icons/items/60072.webp"
           },
           {
             "id": 11228,
@@ -4731,7 +4731,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 47663,
-            "img": "https://api.dofusdb.fr/img/items/47663.png"
+            "img": "/assets/icons/items/47663.webp"
           },
           {
             "id": 11222,
@@ -4739,7 +4739,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 47662,
-            "img": "https://api.dofusdb.fr/img/items/47662.png"
+            "img": "/assets/icons/items/47662.webp"
           },
           {
             "id": 12733,
@@ -4747,7 +4747,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12726,
-            "img": "https://api.dofusdb.fr/img/items/12726.png"
+            "img": "/assets/icons/items/12726.webp"
           },
           {
             "id": 15271,
@@ -4755,7 +4755,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           }
         ]
       },
@@ -4766,7 +4766,7 @@ export const BYC_GENERATED_DB = [
         "level": 140,
         "type": "Cinturón",
         "iconId": 10363,
-        "img": "https://api.dofusdb.fr/img/items/10363.png",
+        "img": "/assets/icons/items/10363.webp",
         "defaultSalePrice": 1680000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4776,7 +4776,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24294,
-            "img": "https://api.dofusdb.fr/img/items/24294.png"
+            "img": "/assets/icons/items/24294.webp"
           },
           {
             "id": 11233,
@@ -4784,7 +4784,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105643,
-            "img": "https://api.dofusdb.fr/img/items/105643.png"
+            "img": "/assets/icons/items/105643.webp"
           },
           {
             "id": 6490,
@@ -4792,7 +4792,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50669,
-            "img": "https://api.dofusdb.fr/img/items/50669.png"
+            "img": "/assets/icons/items/50669.webp"
           },
           {
             "id": 11228,
@@ -4800,7 +4800,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 47663,
-            "img": "https://api.dofusdb.fr/img/items/47663.png"
+            "img": "/assets/icons/items/47663.webp"
           },
           {
             "id": 11222,
@@ -4808,7 +4808,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 47662,
-            "img": "https://api.dofusdb.fr/img/items/47662.png"
+            "img": "/assets/icons/items/47662.webp"
           },
           {
             "id": 11231,
@@ -4816,7 +4816,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 106625,
-            "img": "https://api.dofusdb.fr/img/items/106625.png"
+            "img": "/assets/icons/items/106625.webp"
           },
           {
             "id": 6458,
@@ -4824,7 +4824,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 33515,
@@ -4832,7 +4832,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           }
         ]
       },
@@ -4843,7 +4843,7 @@ export const BYC_GENERATED_DB = [
         "level": 138,
         "type": "Bota",
         "iconId": 11383,
-        "img": "https://api.dofusdb.fr/img/items/11383.png",
+        "img": "/assets/icons/items/11383.webp",
         "defaultSalePrice": 1656000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -4853,7 +4853,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24294,
-            "img": "https://api.dofusdb.fr/img/items/24294.png"
+            "img": "/assets/icons/items/24294.webp"
           },
           {
             "id": 11233,
@@ -4861,7 +4861,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105643,
-            "img": "https://api.dofusdb.fr/img/items/105643.png"
+            "img": "/assets/icons/items/105643.webp"
           },
           {
             "id": 8381,
@@ -4869,7 +4869,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 65751,
-            "img": "https://api.dofusdb.fr/img/items/65751.png"
+            "img": "/assets/icons/items/65751.webp"
           },
           {
             "id": 11231,
@@ -4877,7 +4877,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 106625,
-            "img": "https://api.dofusdb.fr/img/items/106625.png"
+            "img": "/assets/icons/items/106625.webp"
           },
           {
             "id": 11226,
@@ -4885,7 +4885,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 60072,
-            "img": "https://api.dofusdb.fr/img/items/60072.png"
+            "img": "/assets/icons/items/60072.webp"
           },
           {
             "id": 11224,
@@ -4893,7 +4893,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 104216,
-            "img": "https://api.dofusdb.fr/img/items/104216.png"
+            "img": "/assets/icons/items/104216.webp"
           },
           {
             "id": 6458,
@@ -4901,7 +4901,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 12738,
@@ -4909,7 +4909,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           }
         ]
       }
@@ -4931,7 +4931,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Katigrú",
       "name_fr": "Carte de Katigrou",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -4940,7 +4940,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Katigrú 1/5",
         "name_fr": "Fragment de carte de Katigrou 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -4948,7 +4948,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Katigrú 2/5",
         "name_fr": "Fragment de carte de Katigrou 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -4956,7 +4956,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Katigrú 3/5",
         "name_fr": "Fragment de carte de Katigrou 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -4964,7 +4964,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Katigrú 4/5",
         "name_fr": "Fragment de carte de Katigrou 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -4972,7 +4972,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Katigrú 5/5",
         "name_fr": "Fragment de carte de Katigrou 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -4981,7 +4981,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pelo de Katigrú",
       "name_fr": "Poil de Katigrou",
       "iconId": 54724,
-      "img": "https://api.dofusdb.fr/img/items/54724.png",
+      "img": "/assets/icons/items/54724.webp",
       "type": "Pelo",
       "defaultPrice": 420000
     },
@@ -4993,7 +4993,7 @@ export const BYC_GENERATED_DB = [
         "level": 144,
         "type": "Capa",
         "iconId": 17667,
-        "img": "https://api.dofusdb.fr/img/items/17667.png",
+        "img": "/assets/icons/items/17667.webp",
         "defaultSalePrice": 1728000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5003,7 +5003,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54724,
-            "img": "https://api.dofusdb.fr/img/items/54724.png"
+            "img": "/assets/icons/items/54724.webp"
           },
           {
             "id": 11233,
@@ -5011,7 +5011,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105643,
-            "img": "https://api.dofusdb.fr/img/items/105643.png"
+            "img": "/assets/icons/items/105643.webp"
           },
           {
             "id": 8405,
@@ -5019,7 +5019,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 54669,
-            "img": "https://api.dofusdb.fr/img/items/54669.png"
+            "img": "/assets/icons/items/54669.webp"
           },
           {
             "id": 11239,
@@ -5027,7 +5027,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 58068,
-            "img": "https://api.dofusdb.fr/img/items/58068.png"
+            "img": "/assets/icons/items/58068.webp"
           },
           {
             "id": 11249,
@@ -5035,7 +5035,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 55730,
-            "img": "https://api.dofusdb.fr/img/items/55730.png"
+            "img": "/assets/icons/items/55730.webp"
           },
           {
             "id": 11246,
@@ -5043,7 +5043,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 109591,
-            "img": "https://api.dofusdb.fr/img/items/109591.png"
+            "img": "/assets/icons/items/109591.webp"
           },
           {
             "id": 6458,
@@ -5051,15 +5051,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 4,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           }
         ]
       },
@@ -5070,7 +5070,7 @@ export const BYC_GENERATED_DB = [
         "level": 146,
         "type": "Bota",
         "iconId": 11384,
-        "img": "https://api.dofusdb.fr/img/items/11384.png",
+        "img": "/assets/icons/items/11384.webp",
         "defaultSalePrice": 1752000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5080,7 +5080,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54724,
-            "img": "https://api.dofusdb.fr/img/items/54724.png"
+            "img": "/assets/icons/items/54724.webp"
           },
           {
             "id": 11219,
@@ -5088,7 +5088,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65755,
-            "img": "https://api.dofusdb.fr/img/items/65755.png"
+            "img": "/assets/icons/items/65755.webp"
           },
           {
             "id": 18364,
@@ -5096,7 +5096,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15950,
-            "img": "https://api.dofusdb.fr/img/items/15950.png"
+            "img": "/assets/icons/items/15950.webp"
           },
           {
             "id": 11246,
@@ -5104,7 +5104,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 109591,
-            "img": "https://api.dofusdb.fr/img/items/109591.png"
+            "img": "/assets/icons/items/109591.webp"
           },
           {
             "id": 11242,
@@ -5112,7 +5112,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 47665,
-            "img": "https://api.dofusdb.fr/img/items/47665.png"
+            "img": "/assets/icons/items/47665.webp"
           },
           {
             "id": 11240,
@@ -5120,7 +5120,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 47664,
-            "img": "https://api.dofusdb.fr/img/items/47664.png"
+            "img": "/assets/icons/items/47664.webp"
           },
           {
             "id": 12733,
@@ -5128,7 +5128,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12726,
-            "img": "https://api.dofusdb.fr/img/items/12726.png"
+            "img": "/assets/icons/items/12726.webp"
           },
           {
             "id": 19975,
@@ -5136,7 +5136,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           }
         ]
       },
@@ -5147,7 +5147,7 @@ export const BYC_GENERATED_DB = [
         "level": 142,
         "type": "Anillo",
         "iconId": 9393,
-        "img": "https://api.dofusdb.fr/img/items/9393.png",
+        "img": "/assets/icons/items/9393.webp",
         "defaultSalePrice": 1704000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5157,7 +5157,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54724,
-            "img": "https://api.dofusdb.fr/img/items/54724.png"
+            "img": "/assets/icons/items/54724.webp"
           },
           {
             "id": 11233,
@@ -5165,7 +5165,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105643,
-            "img": "https://api.dofusdb.fr/img/items/105643.png"
+            "img": "/assets/icons/items/105643.webp"
           },
           {
             "id": 11219,
@@ -5173,7 +5173,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65755,
-            "img": "https://api.dofusdb.fr/img/items/65755.png"
+            "img": "/assets/icons/items/65755.webp"
           },
           {
             "id": 11240,
@@ -5181,7 +5181,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 47664,
-            "img": "https://api.dofusdb.fr/img/items/47664.png"
+            "img": "/assets/icons/items/47664.webp"
           },
           {
             "id": 11239,
@@ -5189,7 +5189,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 58068,
-            "img": "https://api.dofusdb.fr/img/items/58068.png"
+            "img": "/assets/icons/items/58068.webp"
           },
           {
             "id": 11249,
@@ -5197,7 +5197,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 55730,
-            "img": "https://api.dofusdb.fr/img/items/55730.png"
+            "img": "/assets/icons/items/55730.webp"
           },
           {
             "id": 12733,
@@ -5205,7 +5205,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12726,
-            "img": "https://api.dofusdb.fr/img/items/12726.png"
+            "img": "/assets/icons/items/12726.webp"
           },
           {
             "id": 12738,
@@ -5213,7 +5213,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           }
         ]
       }
@@ -5235,7 +5235,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Phantomeyt",
       "name_fr": "Carte de Fantômayte",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -5244,7 +5244,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Phantomeyt 1/5",
         "name_fr": "Fragment de carte de Fantômayte 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -5252,7 +5252,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Phantomeyt 2/5",
         "name_fr": "Fragment de carte de Fantômayte 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -5260,7 +5260,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Phantomeyt 3/5",
         "name_fr": "Fragment de carte de Fantômayte 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -5268,7 +5268,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Phantomeyt 4/5",
         "name_fr": "Fragment de carte de Fantômayte 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -5276,7 +5276,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Phantomeyt 5/5",
         "name_fr": "Fragment de carte de Fantômayte 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -5285,7 +5285,7 @@ export const BYC_GENERATED_DB = [
       "name": "Tejido espectral de Phantomeyt",
       "name_fr": "Tissu spectral de Fantômayte",
       "iconId": 55021,
-      "img": "https://api.dofusdb.fr/img/items/55021.png",
+      "img": "/assets/icons/items/55021.webp",
       "type": "Tejido",
       "defaultPrice": 450000
     },
@@ -5297,7 +5297,7 @@ export const BYC_GENERATED_DB = [
         "level": 155,
         "type": "Capa",
         "iconId": 17668,
-        "img": "https://api.dofusdb.fr/img/items/17668.png",
+        "img": "/assets/icons/items/17668.webp",
         "defaultSalePrice": 1860000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5307,7 +5307,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55021,
-            "img": "https://api.dofusdb.fr/img/items/55021.png"
+            "img": "/assets/icons/items/55021.webp"
           },
           {
             "id": 11322,
@@ -5315,7 +5315,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47673,
-            "img": "https://api.dofusdb.fr/img/items/47673.png"
+            "img": "/assets/icons/items/47673.webp"
           },
           {
             "id": 8401,
@@ -5323,7 +5323,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164672,
-            "img": "https://api.dofusdb.fr/img/items/164672.png"
+            "img": "/assets/icons/items/164672.webp"
           },
           {
             "id": 11320,
@@ -5331,7 +5331,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 109594,
-            "img": "https://api.dofusdb.fr/img/items/109594.png"
+            "img": "/assets/icons/items/109594.webp"
           },
           {
             "id": 11313,
@@ -5339,7 +5339,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 60074,
-            "img": "https://api.dofusdb.fr/img/items/60074.png"
+            "img": "/assets/icons/items/60074.webp"
           },
           {
             "id": 11311,
@@ -5347,7 +5347,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 15780,
-            "img": "https://api.dofusdb.fr/img/items/15780.png"
+            "img": "/assets/icons/items/15780.webp"
           },
           {
             "id": 16458,
@@ -5355,15 +5355,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177001,
-            "img": "https://api.dofusdb.fr/img/items/177001.png"
+            "img": "/assets/icons/items/177001.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 4,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           }
         ]
       },
@@ -5374,7 +5374,7 @@ export const BYC_GENERATED_DB = [
         "level": 157,
         "type": "Amuleto",
         "iconId": 1333,
-        "img": "https://api.dofusdb.fr/img/items/1333.png",
+        "img": "/assets/icons/items/1333.webp",
         "defaultSalePrice": 1884000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5384,7 +5384,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55021,
-            "img": "https://api.dofusdb.fr/img/items/55021.png"
+            "img": "/assets/icons/items/55021.webp"
           },
           {
             "id": 11322,
@@ -5392,7 +5392,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47673,
-            "img": "https://api.dofusdb.fr/img/items/47673.png"
+            "img": "/assets/icons/items/47673.webp"
           },
           {
             "id": 8400,
@@ -5400,7 +5400,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164671,
-            "img": "https://api.dofusdb.fr/img/items/164671.png"
+            "img": "/assets/icons/items/164671.webp"
           },
           {
             "id": 11320,
@@ -5408,7 +5408,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 109594,
-            "img": "https://api.dofusdb.fr/img/items/109594.png"
+            "img": "/assets/icons/items/109594.webp"
           },
           {
             "id": 11311,
@@ -5416,7 +5416,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 15780,
-            "img": "https://api.dofusdb.fr/img/items/15780.png"
+            "img": "/assets/icons/items/15780.webp"
           },
           {
             "id": 11310,
@@ -5424,7 +5424,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 15779,
-            "img": "https://api.dofusdb.fr/img/items/15779.png"
+            "img": "/assets/icons/items/15779.webp"
           },
           {
             "id": 26870,
@@ -5432,7 +5432,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 13367,
@@ -5440,7 +5440,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 152004,
-            "img": "https://api.dofusdb.fr/img/items/152004.png"
+            "img": "/assets/icons/items/152004.webp"
           }
         ]
       },
@@ -5451,7 +5451,7 @@ export const BYC_GENERATED_DB = [
         "level": 153,
         "type": "Anillo",
         "iconId": 9395,
-        "img": "https://api.dofusdb.fr/img/items/9395.png",
+        "img": "/assets/icons/items/9395.webp",
         "defaultSalePrice": 1836000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5461,7 +5461,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55021,
-            "img": "https://api.dofusdb.fr/img/items/55021.png"
+            "img": "/assets/icons/items/55021.webp"
           },
           {
             "id": 11322,
@@ -5469,7 +5469,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47673,
-            "img": "https://api.dofusdb.fr/img/items/47673.png"
+            "img": "/assets/icons/items/47673.webp"
           },
           {
             "id": 8487,
@@ -5477,7 +5477,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55727,
-            "img": "https://api.dofusdb.fr/img/items/55727.png"
+            "img": "/assets/icons/items/55727.webp"
           },
           {
             "id": 11313,
@@ -5485,7 +5485,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 60074,
-            "img": "https://api.dofusdb.fr/img/items/60074.png"
+            "img": "/assets/icons/items/60074.webp"
           },
           {
             "id": 11316,
@@ -5493,7 +5493,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 47672,
-            "img": "https://api.dofusdb.fr/img/items/47672.png"
+            "img": "/assets/icons/items/47672.webp"
           },
           {
             "id": 11317,
@@ -5501,7 +5501,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 111752,
-            "img": "https://api.dofusdb.fr/img/items/111752.png"
+            "img": "/assets/icons/items/111752.webp"
           },
           {
             "id": 16458,
@@ -5509,7 +5509,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177001,
-            "img": "https://api.dofusdb.fr/img/items/177001.png"
+            "img": "/assets/icons/items/177001.webp"
           },
           {
             "id": 29444,
@@ -5517,7 +5517,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           }
         ]
       }
@@ -5539,7 +5539,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de la Vengadora Enmascarada",
       "name_fr": "Carte de la Vengeuse Masquée",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -5548,7 +5548,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de la Vengadora Enmascarada 1/5",
         "name_fr": "Fragment de carte de la Vengeuse Masquée 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -5556,7 +5556,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de la Vengadora Enmascarada 2/5",
         "name_fr": "Fragment de carte de la Vengeuse Masquée 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -5564,7 +5564,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de la Vengadora Enmascarada 3/5",
         "name_fr": "Fragment de carte de la Vengeuse Masquée 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -5572,7 +5572,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de la Vengadora Enmascarada 4/5",
         "name_fr": "Fragment de carte de la Vengeuse Masquée 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -5580,7 +5580,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de la Vengadora Enmascarada 5/5",
         "name_fr": "Fragment de carte de la Vengeuse Masquée 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -5589,7 +5589,7 @@ export const BYC_GENERATED_DB = [
       "name": "Máscara rota de Vengadora Enmascarada",
       "name_fr": "Masque brisé de Vengeuse Masquée",
       "iconId": 24295,
-      "img": "https://api.dofusdb.fr/img/items/24295.png",
+      "img": "/assets/icons/items/24295.webp",
       "type": "Ropaje",
       "defaultPrice": 480000
     },
@@ -5601,7 +5601,7 @@ export const BYC_GENERATED_DB = [
         "level": 170,
         "type": "Sombrero",
         "iconId": 16878,
-        "img": "https://api.dofusdb.fr/img/items/16878.png",
+        "img": "/assets/icons/items/16878.webp",
         "defaultSalePrice": 2040000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5611,7 +5611,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24295,
-            "img": "https://api.dofusdb.fr/img/items/24295.png"
+            "img": "/assets/icons/items/24295.webp"
           },
           {
             "id": 11334,
@@ -5619,7 +5619,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47676,
-            "img": "https://api.dofusdb.fr/img/items/47676.png"
+            "img": "/assets/icons/items/47676.webp"
           },
           {
             "id": 8408,
@@ -5627,7 +5627,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47754,
-            "img": "https://api.dofusdb.fr/img/items/47754.png"
+            "img": "/assets/icons/items/47754.webp"
           },
           {
             "id": 11330,
@@ -5635,7 +5635,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 50709,
-            "img": "https://api.dofusdb.fr/img/items/50709.png"
+            "img": "/assets/icons/items/50709.webp"
           },
           {
             "id": 11332,
@@ -5643,7 +5643,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 51475,
-            "img": "https://api.dofusdb.fr/img/items/51475.png"
+            "img": "/assets/icons/items/51475.webp"
           },
           {
             "id": 11324,
@@ -5651,7 +5651,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 51470,
-            "img": "https://api.dofusdb.fr/img/items/51470.png"
+            "img": "/assets/icons/items/51470.webp"
           },
           {
             "id": 7036,
@@ -5659,7 +5659,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40707,
-            "img": "https://api.dofusdb.fr/img/items/40707.png"
+            "img": "/assets/icons/items/40707.webp"
           },
           {
             "id": 29444,
@@ -5667,7 +5667,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           }
         ]
       },
@@ -5678,7 +5678,7 @@ export const BYC_GENERATED_DB = [
         "level": 168,
         "type": "Anillo",
         "iconId": 9394,
-        "img": "https://api.dofusdb.fr/img/items/9394.png",
+        "img": "/assets/icons/items/9394.webp",
         "defaultSalePrice": 2016000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5688,7 +5688,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24295,
-            "img": "https://api.dofusdb.fr/img/items/24295.png"
+            "img": "/assets/icons/items/24295.webp"
           },
           {
             "id": 11334,
@@ -5696,7 +5696,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47676,
-            "img": "https://api.dofusdb.fr/img/items/47676.png"
+            "img": "/assets/icons/items/47676.webp"
           },
           {
             "id": 31528,
@@ -5704,7 +5704,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 56671,
-            "img": "https://api.dofusdb.fr/img/items/56671.png"
+            "img": "/assets/icons/items/56671.webp"
           },
           {
             "id": 11324,
@@ -5712,7 +5712,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 51470,
-            "img": "https://api.dofusdb.fr/img/items/51470.png"
+            "img": "/assets/icons/items/51470.webp"
           },
           {
             "id": 11328,
@@ -5720,7 +5720,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 105645,
-            "img": "https://api.dofusdb.fr/img/items/105645.png"
+            "img": "/assets/icons/items/105645.webp"
           },
           {
             "id": 11326,
@@ -5728,7 +5728,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47674,
-            "img": "https://api.dofusdb.fr/img/items/47674.png"
+            "img": "/assets/icons/items/47674.webp"
           },
           {
             "id": 16458,
@@ -5736,7 +5736,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177001,
-            "img": "https://api.dofusdb.fr/img/items/177001.png"
+            "img": "/assets/icons/items/177001.webp"
           },
           {
             "id": 13367,
@@ -5744,7 +5744,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152004,
-            "img": "https://api.dofusdb.fr/img/items/152004.png"
+            "img": "/assets/icons/items/152004.webp"
           }
         ]
       },
@@ -5755,7 +5755,7 @@ export const BYC_GENERATED_DB = [
         "level": 166,
         "type": "Escudo",
         "iconId": 82558,
-        "img": "https://api.dofusdb.fr/img/items/82558.png",
+        "img": "/assets/icons/items/82558.webp",
         "defaultSalePrice": 1992000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5765,7 +5765,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24295,
-            "img": "https://api.dofusdb.fr/img/items/24295.png"
+            "img": "/assets/icons/items/24295.webp"
           },
           {
             "id": 11334,
@@ -5773,7 +5773,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47676,
-            "img": "https://api.dofusdb.fr/img/items/47676.png"
+            "img": "/assets/icons/items/47676.webp"
           },
           {
             "id": 15040,
@@ -5781,7 +5781,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65766,
-            "img": "https://api.dofusdb.fr/img/items/65766.png"
+            "img": "/assets/icons/items/65766.webp"
           },
           {
             "id": 11326,
@@ -5789,7 +5789,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47674,
-            "img": "https://api.dofusdb.fr/img/items/47674.png"
+            "img": "/assets/icons/items/47674.webp"
           },
           {
             "id": 11330,
@@ -5797,7 +5797,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 50709,
-            "img": "https://api.dofusdb.fr/img/items/50709.png"
+            "img": "/assets/icons/items/50709.webp"
           },
           {
             "id": 11332,
@@ -5805,7 +5805,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 51475,
-            "img": "https://api.dofusdb.fr/img/items/51475.png"
+            "img": "/assets/icons/items/51475.webp"
           },
           {
             "id": 7036,
@@ -5813,7 +5813,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40707,
-            "img": "https://api.dofusdb.fr/img/items/40707.png"
+            "img": "/assets/icons/items/40707.webp"
           },
           {
             "id": 26870,
@@ -5821,7 +5821,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       }
@@ -5843,7 +5843,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de YeCh'Ti",
       "name_fr": "Carte du YeCh'Ti",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -5852,7 +5852,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de YeCh'Ti 1/5",
         "name_fr": "Fragment de carte du YeCh'Ti 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -5860,7 +5860,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de YeCh'Ti 2/5",
         "name_fr": "Fragment de carte du YeCh'Ti 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       },
       {
@@ -5868,7 +5868,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de YeCh'Ti 3/5",
         "name_fr": "Fragment de carte du YeCh'Ti 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 63000
       },
       {
@@ -5876,7 +5876,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de YeCh'Ti 4/5",
         "name_fr": "Fragment de carte du YeCh'Ti 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 51000
       },
       {
@@ -5884,7 +5884,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de YeCh'Ti 5/5",
         "name_fr": "Fragment de carte du YeCh'Ti 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 57000
       }
     ],
@@ -5893,7 +5893,7 @@ export const BYC_GENERATED_DB = [
       "name": "Bola de pelos de YeCh'Ti",
       "name_fr": "Touffe de cheveux du YeCh'Ti",
       "iconId": 54725,
-      "img": "https://api.dofusdb.fr/img/items/54725.png",
+      "img": "/assets/icons/items/54725.webp",
       "type": "Pelo",
       "defaultPrice": 510000
     },
@@ -5905,7 +5905,7 @@ export const BYC_GENERATED_DB = [
         "level": 176,
         "type": "Amuleto",
         "iconId": 1334,
-        "img": "https://api.dofusdb.fr/img/items/1334.png",
+        "img": "/assets/icons/items/1334.webp",
         "defaultSalePrice": 2112000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5915,7 +5915,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54725,
-            "img": "https://api.dofusdb.fr/img/items/54725.png"
+            "img": "/assets/icons/items/54725.webp"
           },
           {
             "id": 11342,
@@ -5923,7 +5923,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56662,
-            "img": "https://api.dofusdb.fr/img/items/56662.png"
+            "img": "/assets/icons/items/56662.webp"
           },
           {
             "id": 15040,
@@ -5931,7 +5931,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65766,
-            "img": "https://api.dofusdb.fr/img/items/65766.png"
+            "img": "/assets/icons/items/65766.webp"
           },
           {
             "id": 11948,
@@ -5939,7 +5939,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 109599,
-            "img": "https://api.dofusdb.fr/img/items/109599.png"
+            "img": "/assets/icons/items/109599.webp"
           },
           {
             "id": 11337,
@@ -5947,7 +5947,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 56660,
-            "img": "https://api.dofusdb.fr/img/items/56660.png"
+            "img": "/assets/icons/items/56660.webp"
           },
           {
             "id": 12001,
@@ -5955,7 +5955,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 24871,
-            "img": "https://api.dofusdb.fr/img/items/24871.png"
+            "img": "/assets/icons/items/24871.webp"
           },
           {
             "id": 16459,
@@ -5963,7 +5963,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177002,
-            "img": "https://api.dofusdb.fr/img/items/177002.png"
+            "img": "/assets/icons/items/177002.webp"
           },
           {
             "id": 13367,
@@ -5971,7 +5971,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152004,
-            "img": "https://api.dofusdb.fr/img/items/152004.png"
+            "img": "/assets/icons/items/152004.webp"
           }
         ]
       },
@@ -5982,7 +5982,7 @@ export const BYC_GENERATED_DB = [
         "level": 178,
         "type": "Anillo",
         "iconId": 9396,
-        "img": "https://api.dofusdb.fr/img/items/9396.png",
+        "img": "/assets/icons/items/9396.webp",
         "defaultSalePrice": 2136000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -5992,7 +5992,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54725,
-            "img": "https://api.dofusdb.fr/img/items/54725.png"
+            "img": "/assets/icons/items/54725.webp"
           },
           {
             "id": 11342,
@@ -6000,7 +6000,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56662,
-            "img": "https://api.dofusdb.fr/img/items/56662.png"
+            "img": "/assets/icons/items/56662.webp"
           },
           {
             "id": 31528,
@@ -6008,7 +6008,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 56671,
-            "img": "https://api.dofusdb.fr/img/items/56671.png"
+            "img": "/assets/icons/items/56671.webp"
           },
           {
             "id": 11337,
@@ -6016,7 +6016,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 56660,
-            "img": "https://api.dofusdb.fr/img/items/56660.png"
+            "img": "/assets/icons/items/56660.webp"
           },
           {
             "id": 11335,
@@ -6024,7 +6024,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 103579,
-            "img": "https://api.dofusdb.fr/img/items/103579.png"
+            "img": "/assets/icons/items/103579.webp"
           },
           {
             "id": 12001,
@@ -6032,7 +6032,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 24871,
-            "img": "https://api.dofusdb.fr/img/items/24871.png"
+            "img": "/assets/icons/items/24871.webp"
           },
           {
             "id": 7035,
@@ -6040,7 +6040,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40708,
-            "img": "https://api.dofusdb.fr/img/items/40708.png"
+            "img": "/assets/icons/items/40708.webp"
           },
           {
             "id": 29444,
@@ -6048,7 +6048,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           }
         ]
       },
@@ -6059,7 +6059,7 @@ export const BYC_GENERATED_DB = [
         "level": 180,
         "type": "Escudo",
         "iconId": 82559,
-        "img": "https://api.dofusdb.fr/img/items/82559.png",
+        "img": "/assets/icons/items/82559.webp",
         "defaultSalePrice": 2160000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6069,7 +6069,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54725,
-            "img": "https://api.dofusdb.fr/img/items/54725.png"
+            "img": "/assets/icons/items/54725.webp"
           },
           {
             "id": 11342,
@@ -6077,7 +6077,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56662,
-            "img": "https://api.dofusdb.fr/img/items/56662.png"
+            "img": "/assets/icons/items/56662.webp"
           },
           {
             "id": 31533,
@@ -6085,7 +6085,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 107440,
-            "img": "https://api.dofusdb.fr/img/items/107440.png"
+            "img": "/assets/icons/items/107440.webp"
           },
           {
             "id": 11882,
@@ -6093,7 +6093,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 65758,
-            "img": "https://api.dofusdb.fr/img/items/65758.png"
+            "img": "/assets/icons/items/65758.webp"
           },
           {
             "id": 11340,
@@ -6101,7 +6101,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47675,
-            "img": "https://api.dofusdb.fr/img/items/47675.png"
+            "img": "/assets/icons/items/47675.webp"
           },
           {
             "id": 12001,
@@ -6109,7 +6109,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 24871,
-            "img": "https://api.dofusdb.fr/img/items/24871.png"
+            "img": "/assets/icons/items/24871.webp"
           },
           {
             "id": 7035,
@@ -6117,7 +6117,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40708,
-            "img": "https://api.dofusdb.fr/img/items/40708.png"
+            "img": "/assets/icons/items/40708.webp"
           },
           {
             "id": 26870,
@@ -6125,7 +6125,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       }
@@ -6147,7 +6147,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Fuji Gélifux",
       "name_fr": "Carte de la Fuji Givrefoux",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 750000
     },
     "fragments": [
@@ -6156,7 +6156,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Fuji Gélifux 1/5",
         "name_fr": "Fragment de carte de la Fuji Givrefoux 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -6164,7 +6164,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Fuji Gélifux 2/5",
         "name_fr": "Fragment de carte de la Fuji Givrefoux 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       },
       {
@@ -6172,7 +6172,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Fuji Gélifux 3/5",
         "name_fr": "Fragment de carte de la Fuji Givrefoux 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 94500
       },
       {
@@ -6180,7 +6180,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Fuji Gélifux 4/5",
         "name_fr": "Fragment de carte de la Fuji Givrefoux 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -6188,7 +6188,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Fuji Gélifux 5/5",
         "name_fr": "Fragment de carte de la Fuji Givrefoux 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       }
     ],
@@ -6197,7 +6197,7 @@ export const BYC_GENERATED_DB = [
       "name": "Cóndilo de Fuji Gélifux",
       "name_fr": "Condyle de Fuji Givrefoux",
       "iconId": 47677,
-      "img": "https://api.dofusdb.fr/img/items/47677.png",
+      "img": "/assets/icons/items/47677.webp",
       "type": "Hueso",
       "defaultPrice": 570000
     },
@@ -6209,7 +6209,7 @@ export const BYC_GENERATED_DB = [
         "level": 191,
         "type": "Pala",
         "iconId": 8051,
-        "img": "https://api.dofusdb.fr/img/items/8051.png",
+        "img": "/assets/icons/items/8051.webp",
         "defaultSalePrice": 2292000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6219,7 +6219,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15040,
-            "img": "https://api.dofusdb.fr/img/items/15040.png"
+            "img": "/assets/icons/items/15040.webp"
           },
           {
             "id": 11892,
@@ -6227,7 +6227,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 98669,
-            "img": "https://api.dofusdb.fr/img/items/98669.png"
+            "img": "/assets/icons/items/98669.webp"
           },
           {
             "id": 11889,
@@ -6235,7 +6235,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 119005,
-            "img": "https://api.dofusdb.fr/img/items/119005.png"
+            "img": "/assets/icons/items/119005.webp"
           },
           {
             "id": 11883,
@@ -6243,7 +6243,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 14921,
@@ -6251,7 +6251,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 11894,
@@ -6259,7 +6259,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 119006,
-            "img": "https://api.dofusdb.fr/img/items/119006.png"
+            "img": "/assets/icons/items/119006.webp"
           },
           {
             "id": 16460,
@@ -6267,7 +6267,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 11895,
@@ -6275,7 +6275,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 103580,
-            "img": "https://api.dofusdb.fr/img/items/103580.png"
+            "img": "/assets/icons/items/103580.webp"
           }
         ]
       },
@@ -6286,7 +6286,7 @@ export const BYC_GENERATED_DB = [
         "level": 196,
         "type": "Arco",
         "iconId": 2071,
-        "img": "https://api.dofusdb.fr/img/items/2071.png",
+        "img": "/assets/icons/items/2071.webp",
         "defaultSalePrice": 2352000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6296,7 +6296,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 104217,
-            "img": "https://api.dofusdb.fr/img/items/104217.png"
+            "img": "/assets/icons/items/104217.webp"
           },
           {
             "id": 11892,
@@ -6304,7 +6304,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 98669,
-            "img": "https://api.dofusdb.fr/img/items/98669.png"
+            "img": "/assets/icons/items/98669.webp"
           },
           {
             "id": 11339,
@@ -6312,7 +6312,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 51,
             "defaultPrice": 10000,
             "iconId": 57658,
-            "img": "https://api.dofusdb.fr/img/items/57658.png"
+            "img": "/assets/icons/items/57658.webp"
           },
           {
             "id": 11895,
@@ -6320,7 +6320,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 103580,
-            "img": "https://api.dofusdb.fr/img/items/103580.png"
+            "img": "/assets/icons/items/103580.webp"
           },
           {
             "id": 11944,
@@ -6328,7 +6328,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 11883,
@@ -6336,7 +6336,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 16460,
@@ -6344,7 +6344,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 14921,
@@ -6352,7 +6352,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -6363,7 +6363,7 @@ export const BYC_GENERATED_DB = [
         "level": 189,
         "type": "Bota",
         "iconId": 11192,
-        "img": "https://api.dofusdb.fr/img/items/11192.png",
+        "img": "/assets/icons/items/11192.webp",
         "defaultSalePrice": 2268000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6373,7 +6373,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11884,
@@ -6381,7 +6381,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 56661,
-            "img": "https://api.dofusdb.fr/img/items/56661.png"
+            "img": "/assets/icons/items/56661.webp"
           },
           {
             "id": 7385,
@@ -6389,7 +6389,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164740,
-            "img": "https://api.dofusdb.fr/img/items/164740.png"
+            "img": "/assets/icons/items/164740.webp"
           },
           {
             "id": 7035,
@@ -6397,7 +6397,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40708,
-            "img": "https://api.dofusdb.fr/img/items/40708.png"
+            "img": "/assets/icons/items/40708.webp"
           },
           {
             "id": 33515,
@@ -6405,7 +6405,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           },
           {
             "id": 11948,
@@ -6413,7 +6413,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 109599,
-            "img": "https://api.dofusdb.fr/img/items/109599.png"
+            "img": "/assets/icons/items/109599.webp"
           },
           {
             "id": 11882,
@@ -6421,7 +6421,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 65758,
-            "img": "https://api.dofusdb.fr/img/items/65758.png"
+            "img": "/assets/icons/items/65758.webp"
           },
           {
             "id": 11335,
@@ -6429,7 +6429,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 103579,
-            "img": "https://api.dofusdb.fr/img/items/103579.png"
+            "img": "/assets/icons/items/103579.webp"
           }
         ]
       },
@@ -6440,7 +6440,7 @@ export const BYC_GENERATED_DB = [
         "level": 197,
         "type": "Anillo",
         "iconId": 9225,
-        "img": "https://api.dofusdb.fr/img/items/9225.png",
+        "img": "/assets/icons/items/9225.webp",
         "defaultSalePrice": 2364000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6450,7 +6450,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 15451,
@@ -6458,7 +6458,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15889,
-            "img": "https://api.dofusdb.fr/img/items/15889.png"
+            "img": "/assets/icons/items/15889.webp"
           },
           {
             "id": 11883,
@@ -6466,7 +6466,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11940,
@@ -6474,7 +6474,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 55736,
-            "img": "https://api.dofusdb.fr/img/items/55736.png"
+            "img": "/assets/icons/items/55736.webp"
           },
           {
             "id": 11946,
@@ -6482,7 +6482,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47688,
-            "img": "https://api.dofusdb.fr/img/items/47688.png"
+            "img": "/assets/icons/items/47688.webp"
           },
           {
             "id": 11933,
@@ -6490,7 +6490,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47684,
-            "img": "https://api.dofusdb.fr/img/items/47684.png"
+            "img": "/assets/icons/items/47684.webp"
           },
           {
             "id": 14921,
@@ -6498,7 +6498,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           },
           {
             "id": 33515,
@@ -6506,7 +6506,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           }
         ]
       },
@@ -6517,7 +6517,7 @@ export const BYC_GENERATED_DB = [
         "level": 194,
         "type": "Cinturón",
         "iconId": 10224,
-        "img": "https://api.dofusdb.fr/img/items/10224.png",
+        "img": "/assets/icons/items/10224.webp",
         "defaultSalePrice": 2328000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6527,7 +6527,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 13,
             "defaultPrice": 10000,
             "iconId": 164000,
-            "img": "https://api.dofusdb.fr/img/items/164000.png"
+            "img": "/assets/icons/items/164000.webp"
           },
           {
             "id": 13736,
@@ -6535,7 +6535,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 15819,
-            "img": "https://api.dofusdb.fr/img/items/15819.png"
+            "img": "/assets/icons/items/15819.webp"
           },
           {
             "id": 13747,
@@ -6543,7 +6543,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 164009,
-            "img": "https://api.dofusdb.fr/img/items/164009.png"
+            "img": "/assets/icons/items/164009.webp"
           },
           {
             "id": 9401,
@@ -6551,7 +6551,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59009,
-            "img": "https://api.dofusdb.fr/img/items/59009.png"
+            "img": "/assets/icons/items/59009.webp"
           },
           {
             "id": 11883,
@@ -6559,7 +6559,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 15451,
@@ -6567,7 +6567,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15889,
-            "img": "https://api.dofusdb.fr/img/items/15889.png"
+            "img": "/assets/icons/items/15889.webp"
           },
           {
             "id": 14635,
@@ -6575,7 +6575,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1500,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 16460,
@@ -6583,7 +6583,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           }
         ]
       },
@@ -6594,7 +6594,7 @@ export const BYC_GENERATED_DB = [
         "level": 198,
         "type": "Capa",
         "iconId": 17254,
-        "img": "https://api.dofusdb.fr/img/items/17254.png",
+        "img": "/assets/icons/items/17254.webp",
         "defaultSalePrice": 2376000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6604,7 +6604,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 11342,
@@ -6612,7 +6612,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56662,
-            "img": "https://api.dofusdb.fr/img/items/56662.png"
+            "img": "/assets/icons/items/56662.webp"
           },
           {
             "id": 11932,
@@ -6620,7 +6620,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 11896,
@@ -6628,7 +6628,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11883,
@@ -6636,7 +6636,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11334,
@@ -6644,7 +6644,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47676,
-            "img": "https://api.dofusdb.fr/img/items/47676.png"
+            "img": "/assets/icons/items/47676.webp"
           },
           {
             "id": 13196,
@@ -6652,7 +6652,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56664,
-            "img": "https://api.dofusdb.fr/img/items/56664.png"
+            "img": "/assets/icons/items/56664.webp"
           },
           {
             "id": 14921,
@@ -6660,7 +6660,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15848,
-            "img": "https://api.dofusdb.fr/img/items/15848.png"
+            "img": "/assets/icons/items/15848.webp"
           }
         ]
       },
@@ -6671,7 +6671,7 @@ export const BYC_GENERATED_DB = [
         "level": 195,
         "type": "Cinturón",
         "iconId": 10237,
-        "img": "https://api.dofusdb.fr/img/items/10237.png",
+        "img": "/assets/icons/items/10237.webp",
         "defaultSalePrice": 2340000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6681,7 +6681,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 109598,
-            "img": "https://api.dofusdb.fr/img/items/109598.png"
+            "img": "/assets/icons/items/109598.webp"
           },
           {
             "id": 11919,
@@ -6689,7 +6689,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 109597,
-            "img": "https://api.dofusdb.fr/img/items/109597.png"
+            "img": "/assets/icons/items/109597.webp"
           },
           {
             "id": 11340,
@@ -6697,7 +6697,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 47675,
-            "img": "https://api.dofusdb.fr/img/items/47675.png"
+            "img": "/assets/icons/items/47675.webp"
           },
           {
             "id": 11944,
@@ -6705,7 +6705,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 11883,
@@ -6713,7 +6713,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11931,
@@ -6721,7 +6721,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47683,
-            "img": "https://api.dofusdb.fr/img/items/47683.png"
+            "img": "/assets/icons/items/47683.webp"
           },
           {
             "id": 12728,
@@ -6729,7 +6729,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 15271,
@@ -6737,7 +6737,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           }
         ]
       },
@@ -6748,7 +6748,7 @@ export const BYC_GENERATED_DB = [
         "level": 198,
         "type": "Sombrero",
         "iconId": 16348,
-        "img": "https://api.dofusdb.fr/img/items/16348.png",
+        "img": "/assets/icons/items/16348.webp",
         "defaultSalePrice": 2376000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6758,7 +6758,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 54681,
-            "img": "https://api.dofusdb.fr/img/items/54681.png"
+            "img": "/assets/icons/items/54681.webp"
           },
           {
             "id": 11930,
@@ -6766,7 +6766,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 47682,
-            "img": "https://api.dofusdb.fr/img/items/47682.png"
+            "img": "/assets/icons/items/47682.webp"
           },
           {
             "id": 7442,
@@ -6774,7 +6774,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 78019,
-            "img": "https://api.dofusdb.fr/img/items/78019.png"
+            "img": "/assets/icons/items/78019.webp"
           },
           {
             "id": 11883,
@@ -6782,7 +6782,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11932,
@@ -6790,7 +6790,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 18734,
@@ -6798,7 +6798,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15961,
-            "img": "https://api.dofusdb.fr/img/items/15961.png"
+            "img": "/assets/icons/items/15961.webp"
           },
           {
             "id": 16460,
@@ -6806,7 +6806,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 12740,
@@ -6814,7 +6814,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           }
         ]
       },
@@ -6825,7 +6825,7 @@ export const BYC_GENERATED_DB = [
         "level": 196,
         "type": "Capa",
         "iconId": 17258,
-        "img": "https://api.dofusdb.fr/img/items/17258.png",
+        "img": "/assets/icons/items/17258.webp",
         "defaultSalePrice": 2352000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6835,7 +6835,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 56660,
-            "img": "https://api.dofusdb.fr/img/items/56660.png"
+            "img": "/assets/icons/items/56660.webp"
           },
           {
             "id": 11887,
@@ -6843,7 +6843,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 106630,
-            "img": "https://api.dofusdb.fr/img/items/106630.png"
+            "img": "/assets/icons/items/106630.webp"
           },
           {
             "id": 426,
@@ -6851,7 +6851,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 55123,
-            "img": "https://api.dofusdb.fr/img/items/55123.png"
+            "img": "/assets/icons/items/55123.webp"
           },
           {
             "id": 11883,
@@ -6859,7 +6859,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 9281,
@@ -6867,7 +6867,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15041,
-            "img": "https://api.dofusdb.fr/img/items/15041.png"
+            "img": "/assets/icons/items/15041.webp"
           },
           {
             "id": 11895,
@@ -6875,7 +6875,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 103580,
-            "img": "https://api.dofusdb.fr/img/items/103580.png"
+            "img": "/assets/icons/items/103580.webp"
           },
           {
             "id": 16460,
@@ -6883,7 +6883,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 14635,
@@ -6891,7 +6891,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1500,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           }
         ]
       },
@@ -6902,7 +6902,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Daga",
         "iconId": 5093,
-        "img": "https://api.dofusdb.fr/img/items/5093.png",
+        "img": "/assets/icons/items/5093.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6912,7 +6912,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 15885,
-            "img": "https://api.dofusdb.fr/img/items/15885.png"
+            "img": "/assets/icons/items/15885.webp"
           },
           {
             "id": 15219,
@@ -6920,7 +6920,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 15445,
@@ -6928,7 +6928,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 59643,
-            "img": "https://api.dofusdb.fr/img/items/59643.png"
+            "img": "/assets/icons/items/59643.webp"
           },
           {
             "id": 19975,
@@ -6936,7 +6936,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           },
           {
             "id": 15449,
@@ -6944,7 +6944,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 80,
             "defaultPrice": 10000,
             "iconId": 15888,
-            "img": "https://api.dofusdb.fr/img/items/15888.png"
+            "img": "/assets/icons/items/15888.webp"
           },
           {
             "id": 15447,
@@ -6952,7 +6952,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 72,
             "defaultPrice": 10000,
             "iconId": 15887,
-            "img": "https://api.dofusdb.fr/img/items/15887.png"
+            "img": "/assets/icons/items/15887.webp"
           },
           {
             "id": 13982,
@@ -6960,7 +6960,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 57660,
-            "img": "https://api.dofusdb.fr/img/items/57660.png"
+            "img": "/assets/icons/items/57660.webp"
           },
           {
             "id": 11883,
@@ -6968,7 +6968,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           }
         ]
       },
@@ -6979,7 +6979,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Bota",
         "iconId": 11275,
-        "img": "https://api.dofusdb.fr/img/items/11275.png",
+        "img": "/assets/icons/items/11275.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -6989,7 +6989,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 65,
             "defaultPrice": 10000,
             "iconId": 103723,
-            "img": "https://api.dofusdb.fr/img/items/103723.png"
+            "img": "/assets/icons/items/103723.webp"
           },
           {
             "id": 15686,
@@ -6997,7 +6997,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 78,
             "defaultPrice": 10000,
             "iconId": 164046,
-            "img": "https://api.dofusdb.fr/img/items/164046.png"
+            "img": "/assets/icons/items/164046.webp"
           },
           {
             "id": 15691,
@@ -7005,7 +7005,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 164045,
-            "img": "https://api.dofusdb.fr/img/items/164045.png"
+            "img": "/assets/icons/items/164045.webp"
           },
           {
             "id": 15689,
@@ -7013,7 +7013,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 164047,
-            "img": "https://api.dofusdb.fr/img/items/164047.png"
+            "img": "/assets/icons/items/164047.webp"
           },
           {
             "id": 14864,
@@ -7021,7 +7021,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 54696,
-            "img": "https://api.dofusdb.fr/img/items/54696.png"
+            "img": "/assets/icons/items/54696.webp"
           },
           {
             "id": 11883,
@@ -7029,7 +7029,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 12740,
@@ -7037,7 +7037,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 26870,
@@ -7045,7 +7045,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       },
@@ -7056,7 +7056,7 @@ export const BYC_GENERATED_DB = [
         "level": 199,
         "type": "Escudo",
         "iconId": 82163,
-        "img": "https://api.dofusdb.fr/img/items/82163.png",
+        "img": "/assets/icons/items/82163.webp",
         "defaultSalePrice": 2388000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7066,7 +7066,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 16460,
@@ -7074,7 +7074,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 13154,
@@ -7082,7 +7082,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 48292,
-            "img": "https://api.dofusdb.fr/img/items/48292.png"
+            "img": "/assets/icons/items/48292.webp"
           },
           {
             "id": 11883,
@@ -7090,7 +7090,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11943,
@@ -7098,7 +7098,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 65761,
-            "img": "https://api.dofusdb.fr/img/items/65761.png"
+            "img": "/assets/icons/items/65761.webp"
           },
           {
             "id": 11942,
@@ -7106,7 +7106,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 15787,
-            "img": "https://api.dofusdb.fr/img/items/15787.png"
+            "img": "/assets/icons/items/15787.webp"
           },
           {
             "id": 11946,
@@ -7114,7 +7114,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47688,
-            "img": "https://api.dofusdb.fr/img/items/47688.png"
+            "img": "/assets/icons/items/47688.webp"
           },
           {
             "id": 11933,
@@ -7122,7 +7122,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47684,
-            "img": "https://api.dofusdb.fr/img/items/47684.png"
+            "img": "/assets/icons/items/47684.webp"
           }
         ]
       },
@@ -7133,7 +7133,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Bota",
         "iconId": 11330,
-        "img": "https://api.dofusdb.fr/img/items/11330.png",
+        "img": "/assets/icons/items/11330.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7143,7 +7143,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 104749,
-            "img": "https://api.dofusdb.fr/img/items/104749.png"
+            "img": "/assets/icons/items/104749.webp"
           },
           {
             "id": 19237,
@@ -7151,7 +7151,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15991,
-            "img": "https://api.dofusdb.fr/img/items/15991.png"
+            "img": "/assets/icons/items/15991.webp"
           },
           {
             "id": 19234,
@@ -7159,7 +7159,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 18,
             "defaultPrice": 10000,
             "iconId": 15986,
-            "img": "https://api.dofusdb.fr/img/items/15986.png"
+            "img": "/assets/icons/items/15986.webp"
           },
           {
             "id": 19233,
@@ -7167,7 +7167,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15984,
-            "img": "https://api.dofusdb.fr/img/items/15984.png"
+            "img": "/assets/icons/items/15984.webp"
           },
           {
             "id": 11883,
@@ -7175,15 +7175,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 10,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           },
           {
             "id": 11504,
@@ -7191,7 +7191,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 33073,
-            "img": "https://api.dofusdb.fr/img/items/33073.png"
+            "img": "/assets/icons/items/33073.webp"
           },
           {
             "id": 17021,
@@ -7199,7 +7199,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51497,
-            "img": "https://api.dofusdb.fr/img/items/51497.png"
+            "img": "/assets/icons/items/51497.webp"
           }
         ]
       },
@@ -7210,7 +7210,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Bota",
         "iconId": 11331,
-        "img": "https://api.dofusdb.fr/img/items/11331.png",
+        "img": "/assets/icons/items/11331.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7220,7 +7220,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15991,
-            "img": "https://api.dofusdb.fr/img/items/15991.png"
+            "img": "/assets/icons/items/15991.webp"
           },
           {
             "id": 17989,
@@ -7228,7 +7228,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 104749,
-            "img": "https://api.dofusdb.fr/img/items/104749.png"
+            "img": "/assets/icons/items/104749.webp"
           },
           {
             "id": 19234,
@@ -7236,7 +7236,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 18,
             "defaultPrice": 10000,
             "iconId": 15986,
-            "img": "https://api.dofusdb.fr/img/items/15986.png"
+            "img": "/assets/icons/items/15986.webp"
           },
           {
             "id": 19233,
@@ -7244,7 +7244,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15984,
-            "img": "https://api.dofusdb.fr/img/items/15984.png"
+            "img": "/assets/icons/items/15984.webp"
           },
           {
             "id": 11883,
@@ -7252,7 +7252,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 16460,
@@ -7260,7 +7260,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 11504,
@@ -7268,7 +7268,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 33073,
-            "img": "https://api.dofusdb.fr/img/items/33073.png"
+            "img": "/assets/icons/items/33073.webp"
           },
           {
             "id": 17022,
@@ -7276,7 +7276,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51498,
-            "img": "https://api.dofusdb.fr/img/items/51498.png"
+            "img": "/assets/icons/items/51498.webp"
           }
         ]
       },
@@ -7287,7 +7287,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Daga",
         "iconId": 5097,
-        "img": "https://api.dofusdb.fr/img/items/5097.png",
+        "img": "/assets/icons/items/5097.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7297,7 +7297,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 47824,
-            "img": "https://api.dofusdb.fr/img/items/47824.png"
+            "img": "/assets/icons/items/47824.webp"
           },
           {
             "id": 19237,
@@ -7305,7 +7305,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15991,
-            "img": "https://api.dofusdb.fr/img/items/15991.png"
+            "img": "/assets/icons/items/15991.webp"
           },
           {
             "id": 19231,
@@ -7313,7 +7313,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 80,
             "defaultPrice": 10000,
             "iconId": 15988,
-            "img": "https://api.dofusdb.fr/img/items/15988.png"
+            "img": "/assets/icons/items/15988.webp"
           },
           {
             "id": 19233,
@@ -7321,7 +7321,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 15984,
-            "img": "https://api.dofusdb.fr/img/items/15984.png"
+            "img": "/assets/icons/items/15984.webp"
           },
           {
             "id": 12728,
@@ -7329,7 +7329,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 19236,
@@ -7337,7 +7337,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 74,
             "defaultPrice": 10000,
             "iconId": 15985,
-            "img": "https://api.dofusdb.fr/img/items/15985.png"
+            "img": "/assets/icons/items/15985.webp"
           },
           {
             "id": 11883,
@@ -7345,7 +7345,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 33515,
@@ -7353,7 +7353,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           }
         ]
       },
@@ -7364,7 +7364,7 @@ export const BYC_GENERATED_DB = [
         "level": 197,
         "type": "Sombrero",
         "iconId": 16863,
-        "img": "https://api.dofusdb.fr/img/items/16863.png",
+        "img": "/assets/icons/items/16863.webp",
         "defaultSalePrice": 2364000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7374,7 +7374,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1500,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 15219,
@@ -7382,7 +7382,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 59642,
-            "img": "https://api.dofusdb.fr/img/items/59642.png"
+            "img": "/assets/icons/items/59642.webp"
           },
           {
             "id": 31528,
@@ -7390,7 +7390,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 56671,
-            "img": "https://api.dofusdb.fr/img/items/56671.png"
+            "img": "/assets/icons/items/56671.webp"
           },
           {
             "id": 15721,
@@ -7398,7 +7398,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15901,
-            "img": "https://api.dofusdb.fr/img/items/15901.png"
+            "img": "/assets/icons/items/15901.webp"
           },
           {
             "id": 31678,
@@ -7406,7 +7406,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47891,
-            "img": "https://api.dofusdb.fr/img/items/47891.png"
+            "img": "/assets/icons/items/47891.webp"
           },
           {
             "id": 11517,
@@ -7414,7 +7414,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50708,
-            "img": "https://api.dofusdb.fr/img/items/50708.png"
+            "img": "/assets/icons/items/50708.webp"
           },
           {
             "id": 11883,
@@ -7422,7 +7422,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 16460,
@@ -7430,7 +7430,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           }
         ]
       },
@@ -7441,7 +7441,7 @@ export const BYC_GENERATED_DB = [
         "level": 197,
         "type": "Arco",
         "iconId": 2094,
-        "img": "https://api.dofusdb.fr/img/items/2094.png",
+        "img": "/assets/icons/items/2094.webp",
         "defaultSalePrice": 2364000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7451,7 +7451,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 106633,
-            "img": "https://api.dofusdb.fr/img/items/106633.png"
+            "img": "/assets/icons/items/106633.webp"
           },
           {
             "id": 11946,
@@ -7459,7 +7459,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47688,
-            "img": "https://api.dofusdb.fr/img/items/47688.png"
+            "img": "/assets/icons/items/47688.webp"
           },
           {
             "id": 11880,
@@ -7467,7 +7467,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 59,
             "defaultPrice": 10000,
             "iconId": 47678,
-            "img": "https://api.dofusdb.fr/img/items/47678.png"
+            "img": "/assets/icons/items/47678.webp"
           },
           {
             "id": 11943,
@@ -7475,7 +7475,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 65761,
-            "img": "https://api.dofusdb.fr/img/items/65761.png"
+            "img": "/assets/icons/items/65761.webp"
           },
           {
             "id": 11883,
@@ -7483,7 +7483,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 11932,
@@ -7491,7 +7491,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 12728,
@@ -7499,7 +7499,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 19975,
@@ -7507,7 +7507,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           }
         ]
       },
@@ -7518,7 +7518,7 @@ export const BYC_GENERATED_DB = [
         "level": 196,
         "type": "Cinturón",
         "iconId": 10364,
-        "img": "https://api.dofusdb.fr/img/items/10364.png",
+        "img": "/assets/icons/items/10364.webp",
         "defaultSalePrice": 2352000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7528,7 +7528,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 57216,
-            "img": "https://api.dofusdb.fr/img/items/57216.png"
+            "img": "/assets/icons/items/57216.webp"
           },
           {
             "id": 11883,
@@ -7536,7 +7536,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 31528,
@@ -7544,7 +7544,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 56671,
-            "img": "https://api.dofusdb.fr/img/items/56671.png"
+            "img": "/assets/icons/items/56671.webp"
           },
           {
             "id": 11335,
@@ -7552,7 +7552,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 103579,
-            "img": "https://api.dofusdb.fr/img/items/103579.png"
+            "img": "/assets/icons/items/103579.webp"
           },
           {
             "id": 11948,
@@ -7560,7 +7560,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 109599,
-            "img": "https://api.dofusdb.fr/img/items/109599.png"
+            "img": "/assets/icons/items/109599.webp"
           },
           {
             "id": 12001,
@@ -7568,7 +7568,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 24871,
-            "img": "https://api.dofusdb.fr/img/items/24871.png"
+            "img": "/assets/icons/items/24871.webp"
           },
           {
             "id": 16460,
@@ -7576,7 +7576,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 19975,
@@ -7584,7 +7584,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           }
         ]
       },
@@ -7595,7 +7595,7 @@ export const BYC_GENERATED_DB = [
         "level": 192,
         "type": "Anillo",
         "iconId": 9397,
-        "img": "https://api.dofusdb.fr/img/items/9397.png",
+        "img": "/assets/icons/items/9397.webp",
         "defaultSalePrice": 2304000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7605,7 +7605,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 57216,
-            "img": "https://api.dofusdb.fr/img/items/57216.png"
+            "img": "/assets/icons/items/57216.webp"
           },
           {
             "id": 11883,
@@ -7613,7 +7613,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 18568,
@@ -7621,7 +7621,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 109616,
-            "img": "https://api.dofusdb.fr/img/items/109616.png"
+            "img": "/assets/icons/items/109616.webp"
           },
           {
             "id": 11340,
@@ -7629,7 +7629,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 47675,
-            "img": "https://api.dofusdb.fr/img/items/47675.png"
+            "img": "/assets/icons/items/47675.webp"
           },
           {
             "id": 11337,
@@ -7637,7 +7637,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 56660,
-            "img": "https://api.dofusdb.fr/img/items/56660.png"
+            "img": "/assets/icons/items/56660.webp"
           },
           {
             "id": 12001,
@@ -7645,7 +7645,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 24871,
-            "img": "https://api.dofusdb.fr/img/items/24871.png"
+            "img": "/assets/icons/items/24871.webp"
           },
           {
             "id": 12728,
@@ -7653,7 +7653,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 26870,
@@ -7661,7 +7661,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       },
@@ -7672,7 +7672,7 @@ export const BYC_GENERATED_DB = [
         "level": 194,
         "type": "Guadaña",
         "iconId": 22015,
-        "img": "https://api.dofusdb.fr/img/items/22015.png",
+        "img": "/assets/icons/items/22015.webp",
         "defaultSalePrice": 2328000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7682,7 +7682,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 57216,
-            "img": "https://api.dofusdb.fr/img/items/57216.png"
+            "img": "/assets/icons/items/57216.webp"
           },
           {
             "id": 11883,
@@ -7690,7 +7690,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47677,
-            "img": "https://api.dofusdb.fr/img/items/47677.png"
+            "img": "/assets/icons/items/47677.webp"
           },
           {
             "id": 31533,
@@ -7698,7 +7698,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 107440,
-            "img": "https://api.dofusdb.fr/img/items/107440.png"
+            "img": "/assets/icons/items/107440.webp"
           },
           {
             "id": 11948,
@@ -7706,7 +7706,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 109599,
-            "img": "https://api.dofusdb.fr/img/items/109599.png"
+            "img": "/assets/icons/items/109599.webp"
           },
           {
             "id": 11882,
@@ -7714,7 +7714,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 65758,
-            "img": "https://api.dofusdb.fr/img/items/65758.png"
+            "img": "/assets/icons/items/65758.webp"
           },
           {
             "id": 12001,
@@ -7722,7 +7722,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 24871,
-            "img": "https://api.dofusdb.fr/img/items/24871.png"
+            "img": "/assets/icons/items/24871.webp"
           },
           {
             "id": 12728,
@@ -7730,7 +7730,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 29444,
@@ -7738,7 +7738,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           }
         ]
       }
@@ -7760,7 +7760,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Tejash",
       "name_fr": "Carte de Flasho",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 750000
     },
     "fragments": [
@@ -7769,7 +7769,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tejash 1/5",
         "name_fr": "Fragment de carte de Flasho 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -7777,7 +7777,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tejash 2/5",
         "name_fr": "Fragment de carte de Flasho 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       },
       {
@@ -7785,7 +7785,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tejash 3/5",
         "name_fr": "Fragment de carte de Flasho 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 94500
       },
       {
@@ -7793,7 +7793,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tejash 4/5",
         "name_fr": "Fragment de carte de Flasho 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -7801,7 +7801,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tejash 5/5",
         "name_fr": "Fragment de carte de Flasho 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       }
     ],
@@ -7810,7 +7810,7 @@ export const BYC_GENERATED_DB = [
       "name": "Rayo de Tejash",
       "name_fr": "Éclair de Flasho",
       "iconId": 80047,
-      "img": "https://api.dofusdb.fr/img/items/80047.png",
+      "img": "/assets/icons/items/80047.webp",
       "type": "Recurso variado",
       "defaultPrice": 570000
     },
@@ -7822,7 +7822,7 @@ export const BYC_GENERATED_DB = [
         "level": 194,
         "type": "Anillo",
         "iconId": 9398,
-        "img": "https://api.dofusdb.fr/img/items/9398.png",
+        "img": "/assets/icons/items/9398.webp",
         "defaultSalePrice": 2328000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7832,7 +7832,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80047,
-            "img": "https://api.dofusdb.fr/img/items/80047.png"
+            "img": "/assets/icons/items/80047.webp"
           },
           {
             "id": 11932,
@@ -7840,7 +7840,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 11896,
@@ -7848,7 +7848,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11928,
@@ -7856,7 +7856,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 106633,
-            "img": "https://api.dofusdb.fr/img/items/106633.png"
+            "img": "/assets/icons/items/106633.webp"
           },
           {
             "id": 11929,
@@ -7864,7 +7864,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 65760,
-            "img": "https://api.dofusdb.fr/img/items/65760.png"
+            "img": "/assets/icons/items/65760.webp"
           },
           {
             "id": 11922,
@@ -7872,7 +7872,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 47679,
-            "img": "https://api.dofusdb.fr/img/items/47679.png"
+            "img": "/assets/icons/items/47679.webp"
           },
           {
             "id": 16460,
@@ -7880,7 +7880,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 26870,
@@ -7888,7 +7888,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       },
@@ -7899,7 +7899,7 @@ export const BYC_GENERATED_DB = [
         "level": 190,
         "type": "Guadaña",
         "iconId": 22016,
-        "img": "https://api.dofusdb.fr/img/items/22016.png",
+        "img": "/assets/icons/items/22016.webp",
         "defaultSalePrice": 2280000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7909,7 +7909,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80047,
-            "img": "https://api.dofusdb.fr/img/items/80047.png"
+            "img": "/assets/icons/items/80047.webp"
           },
           {
             "id": 11932,
@@ -7917,7 +7917,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 31533,
@@ -7925,7 +7925,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 107440,
-            "img": "https://api.dofusdb.fr/img/items/107440.png"
+            "img": "/assets/icons/items/107440.webp"
           },
           {
             "id": 11922,
@@ -7933,7 +7933,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 47679,
-            "img": "https://api.dofusdb.fr/img/items/47679.png"
+            "img": "/assets/icons/items/47679.webp"
           },
           {
             "id": 11929,
@@ -7941,7 +7941,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 65760,
-            "img": "https://api.dofusdb.fr/img/items/65760.png"
+            "img": "/assets/icons/items/65760.webp"
           },
           {
             "id": 11924,
@@ -7949,7 +7949,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 54681,
-            "img": "https://api.dofusdb.fr/img/items/54681.png"
+            "img": "/assets/icons/items/54681.webp"
           },
           {
             "id": 12728,
@@ -7957,7 +7957,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 29444,
@@ -7965,7 +7965,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           }
         ]
       },
@@ -7976,7 +7976,7 @@ export const BYC_GENERATED_DB = [
         "level": 192,
         "type": "Escudo",
         "iconId": 82560,
-        "img": "https://api.dofusdb.fr/img/items/82560.png",
+        "img": "/assets/icons/items/82560.webp",
         "defaultSalePrice": 2304000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -7986,7 +7986,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80047,
-            "img": "https://api.dofusdb.fr/img/items/80047.png"
+            "img": "/assets/icons/items/80047.webp"
           },
           {
             "id": 11932,
@@ -7994,7 +7994,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 9281,
@@ -8002,7 +8002,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15041,
-            "img": "https://api.dofusdb.fr/img/items/15041.png"
+            "img": "/assets/icons/items/15041.webp"
           },
           {
             "id": 11928,
@@ -8010,7 +8010,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 106633,
-            "img": "https://api.dofusdb.fr/img/items/106633.png"
+            "img": "/assets/icons/items/106633.webp"
           },
           {
             "id": 11919,
@@ -8018,7 +8018,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 109597,
-            "img": "https://api.dofusdb.fr/img/items/109597.png"
+            "img": "/assets/icons/items/109597.webp"
           },
           {
             "id": 11925,
@@ -8026,7 +8026,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 55734,
-            "img": "https://api.dofusdb.fr/img/items/55734.png"
+            "img": "/assets/icons/items/55734.webp"
           },
           {
             "id": 12728,
@@ -8034,7 +8034,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 19975,
@@ -8042,7 +8042,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           }
         ]
       }
@@ -8064,7 +8064,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa del doctor Eggob",
       "name_fr": "Carte de Docteur Eggob",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 750000
     },
     "fragments": [
@@ -8073,7 +8073,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del doctor Eggob 1/5",
         "name_fr": "Fragment de carte de Docteur Eggob 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -8081,7 +8081,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del doctor Eggob 2/5",
         "name_fr": "Fragment de carte de Docteur Eggob 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       },
       {
@@ -8089,7 +8089,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del doctor Eggob 3/5",
         "name_fr": "Fragment de carte de Docteur Eggob 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 94500
       },
       {
@@ -8097,7 +8097,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del doctor Eggob 4/5",
         "name_fr": "Fragment de carte de Docteur Eggob 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -8105,7 +8105,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa del doctor Eggob 5/5",
         "name_fr": "Fragment de carte de Docteur Eggob 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       }
     ],
@@ -8114,7 +8114,7 @@ export const BYC_GENERATED_DB = [
       "name": "Bigote del doctor Eggob",
       "name_fr": "Moustache du Docteur Eggob",
       "iconId": 54016,
-      "img": "https://api.dofusdb.fr/img/items/54016.png",
+      "img": "/assets/icons/items/54016.webp",
       "type": "Pelo",
       "defaultPrice": 570000
     },
@@ -8126,7 +8126,7 @@ export const BYC_GENERATED_DB = [
         "level": 191,
         "type": "Sombrero",
         "iconId": 16879,
-        "img": "https://api.dofusdb.fr/img/items/16879.png",
+        "img": "/assets/icons/items/16879.webp",
         "defaultSalePrice": 2292000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8136,7 +8136,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54016,
-            "img": "https://api.dofusdb.fr/img/items/54016.png"
+            "img": "/assets/icons/items/54016.webp"
           },
           {
             "id": 11517,
@@ -8144,7 +8144,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50708,
-            "img": "https://api.dofusdb.fr/img/items/50708.png"
+            "img": "/assets/icons/items/50708.webp"
           },
           {
             "id": 9401,
@@ -8152,7 +8152,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59009,
-            "img": "https://api.dofusdb.fr/img/items/59009.png"
+            "img": "/assets/icons/items/59009.webp"
           },
           {
             "id": 11527,
@@ -8160,7 +8160,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 58,
             "defaultPrice": 10000,
             "iconId": 59630,
-            "img": "https://api.dofusdb.fr/img/items/59630.png"
+            "img": "/assets/icons/items/59630.webp"
           },
           {
             "id": 11525,
@@ -8168,7 +8168,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 48,
             "defaultPrice": 10000,
             "iconId": 47670,
-            "img": "https://api.dofusdb.fr/img/items/47670.png"
+            "img": "/assets/icons/items/47670.webp"
           },
           {
             "id": 11522,
@@ -8176,7 +8176,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 51467,
-            "img": "https://api.dofusdb.fr/img/items/51467.png"
+            "img": "/assets/icons/items/51467.webp"
           },
           {
             "id": 12728,
@@ -8184,7 +8184,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 26870,
@@ -8192,7 +8192,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       },
@@ -8203,7 +8203,7 @@ export const BYC_GENERATED_DB = [
         "level": 193,
         "type": "Anillo",
         "iconId": 9399,
-        "img": "https://api.dofusdb.fr/img/items/9399.png",
+        "img": "/assets/icons/items/9399.webp",
         "defaultSalePrice": 2316000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8213,7 +8213,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54016,
-            "img": "https://api.dofusdb.fr/img/items/54016.png"
+            "img": "/assets/icons/items/54016.webp"
           },
           {
             "id": 11517,
@@ -8221,7 +8221,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50708,
-            "img": "https://api.dofusdb.fr/img/items/50708.png"
+            "img": "/assets/icons/items/50708.webp"
           },
           {
             "id": 11896,
@@ -8229,7 +8229,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11533,
@@ -8237,7 +8237,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 105644,
-            "img": "https://api.dofusdb.fr/img/items/105644.png"
+            "img": "/assets/icons/items/105644.webp"
           },
           {
             "id": 11521,
@@ -8245,7 +8245,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 63,
             "defaultPrice": 10000,
             "iconId": 109593,
-            "img": "https://api.dofusdb.fr/img/items/109593.png"
+            "img": "/assets/icons/items/109593.webp"
           },
           {
             "id": 11522,
@@ -8253,7 +8253,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 51467,
-            "img": "https://api.dofusdb.fr/img/items/51467.png"
+            "img": "/assets/icons/items/51467.webp"
           },
           {
             "id": 16460,
@@ -8261,7 +8261,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 29444,
@@ -8269,7 +8269,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           }
         ]
       },
@@ -8280,7 +8280,7 @@ export const BYC_GENERATED_DB = [
         "level": 195,
         "type": "Varita",
         "iconId": 3095,
-        "img": "https://api.dofusdb.fr/img/items/3095.png",
+        "img": "/assets/icons/items/3095.webp",
         "defaultSalePrice": 2340000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8290,7 +8290,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54016,
-            "img": "https://api.dofusdb.fr/img/items/54016.png"
+            "img": "/assets/icons/items/54016.webp"
           },
           {
             "id": 11517,
@@ -8298,7 +8298,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50708,
-            "img": "https://api.dofusdb.fr/img/items/50708.png"
+            "img": "/assets/icons/items/50708.webp"
           },
           {
             "id": 9281,
@@ -8306,7 +8306,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15041,
-            "img": "https://api.dofusdb.fr/img/items/15041.png"
+            "img": "/assets/icons/items/15041.webp"
           },
           {
             "id": 11530,
@@ -8314,7 +8314,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 13,
             "defaultPrice": 10000,
             "iconId": 51466,
-            "img": "https://api.dofusdb.fr/img/items/51466.png"
+            "img": "/assets/icons/items/51466.webp"
           },
           {
             "id": 11519,
@@ -8322,7 +8322,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 48,
             "defaultPrice": 10000,
             "iconId": 106628,
-            "img": "https://api.dofusdb.fr/img/items/106628.png"
+            "img": "/assets/icons/items/106628.webp"
           },
           {
             "id": 11522,
@@ -8330,7 +8330,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 51467,
-            "img": "https://api.dofusdb.fr/img/items/51467.png"
+            "img": "/assets/icons/items/51467.webp"
           },
           {
             "id": 16460,
@@ -8338,7 +8338,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 19975,
@@ -8346,7 +8346,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           }
         ]
       }
@@ -8368,7 +8368,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Huini Golosote",
       "name_fr": "Carte de Viti Glourson",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 750000
     },
     "fragments": [
@@ -8377,7 +8377,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Huini Golosote 1/5",
         "name_fr": "Fragment de carte de Viti Glourson 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -8385,7 +8385,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Huini Golosote 2/5",
         "name_fr": "Fragment de carte de Viti Glourson 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       },
       {
@@ -8393,7 +8393,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Huini Golosote 3/5",
         "name_fr": "Fragment de carte de Viti Glourson 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 94500
       },
       {
@@ -8401,7 +8401,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Huini Golosote 4/5",
         "name_fr": "Fragment de carte de Viti Glourson 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 76500
       },
       {
@@ -8409,7 +8409,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Huini Golosote 5/5",
         "name_fr": "Fragment de carte de Viti Glourson 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 85500
       }
     ],
@@ -8418,7 +8418,7 @@ export const BYC_GENERATED_DB = [
       "name": "Miel de Huini Golosote",
       "name_fr": "Miel de Viti Glourson",
       "iconId": 80048,
-      "img": "https://api.dofusdb.fr/img/items/80048.png",
+      "img": "/assets/icons/items/80048.webp",
       "type": "Líquido",
       "defaultPrice": 570000
     },
@@ -8430,7 +8430,7 @@ export const BYC_GENERATED_DB = [
         "level": 199,
         "type": "Capa",
         "iconId": 81076,
-        "img": "https://api.dofusdb.fr/img/items/81076.png",
+        "img": "/assets/icons/items/81076.webp",
         "defaultSalePrice": 2388000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8440,7 +8440,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80048,
-            "img": "https://api.dofusdb.fr/img/items/80048.png"
+            "img": "/assets/icons/items/80048.webp"
           },
           {
             "id": 11944,
@@ -8448,7 +8448,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 11896,
@@ -8456,7 +8456,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 11937,
@@ -8464,7 +8464,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 57214,
-            "img": "https://api.dofusdb.fr/img/items/57214.png"
+            "img": "/assets/icons/items/57214.webp"
           },
           {
             "id": 11940,
@@ -8472,7 +8472,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 55736,
-            "img": "https://api.dofusdb.fr/img/items/55736.png"
+            "img": "/assets/icons/items/55736.webp"
           },
           {
             "id": 11941,
@@ -8480,7 +8480,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 104217,
-            "img": "https://api.dofusdb.fr/img/items/104217.png"
+            "img": "/assets/icons/items/104217.webp"
           },
           {
             "id": 33515,
@@ -8488,7 +8488,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           },
           {
             "id": 26870,
@@ -8496,7 +8496,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       },
@@ -8507,7 +8507,7 @@ export const BYC_GENERATED_DB = [
         "level": 197,
         "type": "Amuleto",
         "iconId": 1335,
-        "img": "https://api.dofusdb.fr/img/items/1335.png",
+        "img": "/assets/icons/items/1335.webp",
         "defaultSalePrice": 2364000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8517,7 +8517,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80048,
-            "img": "https://api.dofusdb.fr/img/items/80048.png"
+            "img": "/assets/icons/items/80048.webp"
           },
           {
             "id": 11944,
@@ -8525,7 +8525,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 9401,
@@ -8533,7 +8533,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59009,
-            "img": "https://api.dofusdb.fr/img/items/59009.png"
+            "img": "/assets/icons/items/59009.webp"
           },
           {
             "id": 11941,
@@ -8541,7 +8541,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 104217,
-            "img": "https://api.dofusdb.fr/img/items/104217.png"
+            "img": "/assets/icons/items/104217.webp"
           },
           {
             "id": 11935,
@@ -8549,7 +8549,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 109598,
-            "img": "https://api.dofusdb.fr/img/items/109598.png"
+            "img": "/assets/icons/items/109598.webp"
           },
           {
             "id": 11946,
@@ -8557,7 +8557,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 47688,
-            "img": "https://api.dofusdb.fr/img/items/47688.png"
+            "img": "/assets/icons/items/47688.webp"
           },
           {
             "id": 12728,
@@ -8565,7 +8565,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 12740,
@@ -8573,7 +8573,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           }
         ]
       },
@@ -8584,7 +8584,7 @@ export const BYC_GENERATED_DB = [
         "level": 198,
         "type": "Cinturón",
         "iconId": 10365,
-        "img": "https://api.dofusdb.fr/img/items/10365.png",
+        "img": "/assets/icons/items/10365.webp",
         "defaultSalePrice": 2376000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8594,7 +8594,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80048,
-            "img": "https://api.dofusdb.fr/img/items/80048.png"
+            "img": "/assets/icons/items/80048.webp"
           },
           {
             "id": 11944,
@@ -8602,7 +8602,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47687,
-            "img": "https://api.dofusdb.fr/img/items/47687.png"
+            "img": "/assets/icons/items/47687.webp"
           },
           {
             "id": 9281,
@@ -8610,7 +8610,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15041,
-            "img": "https://api.dofusdb.fr/img/items/15041.png"
+            "img": "/assets/icons/items/15041.webp"
           },
           {
             "id": 11940,
@@ -8618,7 +8618,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 55736,
-            "img": "https://api.dofusdb.fr/img/items/55736.png"
+            "img": "/assets/icons/items/55736.webp"
           },
           {
             "id": 11937,
@@ -8626,7 +8626,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 57214,
-            "img": "https://api.dofusdb.fr/img/items/57214.png"
+            "img": "/assets/icons/items/57214.webp"
           },
           {
             "id": 11946,
@@ -8634,7 +8634,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 47688,
-            "img": "https://api.dofusdb.fr/img/items/47688.png"
+            "img": "/assets/icons/items/47688.webp"
           },
           {
             "id": 16460,
@@ -8642,7 +8642,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 14635,
@@ -8650,7 +8650,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1500,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           }
         ]
       }
@@ -8672,7 +8672,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Golosorak",
       "name_fr": "Carte de Glourdorak",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -8681,7 +8681,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 1/8",
         "name_fr": "Fragment de carte de Glourdorak 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -8689,7 +8689,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 2/8",
         "name_fr": "Fragment de carte de Glourdorak 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -8697,7 +8697,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 3/8",
         "name_fr": "Fragment de carte de Glourdorak 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -8705,7 +8705,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 4/8",
         "name_fr": "Fragment de carte de Glourdorak 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -8713,7 +8713,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 5/8",
         "name_fr": "Fragment de carte de Glourdorak 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -8721,7 +8721,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 6/8",
         "name_fr": "Fragment de carte de Glourdorak 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -8729,7 +8729,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 7/8",
         "name_fr": "Fragment de carte de Glourdorak 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -8737,7 +8737,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Golosorak 8/8",
         "name_fr": "Fragment de carte de Glourdorak 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -8746,7 +8746,7 @@ export const BYC_GENERATED_DB = [
       "name": "Aguijón de abeja de Golosorak",
       "name_fr": "Dard d'abeille de Glourdorak",
       "iconId": 80050,
-      "img": "https://api.dofusdb.fr/img/items/80050.png",
+      "img": "/assets/icons/items/80050.webp",
       "type": "Recurso variado",
       "defaultPrice": 1000000
     },
@@ -8758,7 +8758,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Capa",
         "iconId": 17669,
-        "img": "https://api.dofusdb.fr/img/items/17669.png",
+        "img": "/assets/icons/items/17669.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8768,7 +8768,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80050,
-            "img": "https://api.dofusdb.fr/img/items/80050.png"
+            "img": "/assets/icons/items/80050.webp"
           },
           {
             "id": 13948,
@@ -8776,7 +8776,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164013,
-            "img": "https://api.dofusdb.fr/img/items/164013.png"
+            "img": "/assets/icons/items/164013.webp"
           },
           {
             "id": 31628,
@@ -8784,7 +8784,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54720,
-            "img": "https://api.dofusdb.fr/img/items/54720.png"
+            "img": "/assets/icons/items/54720.webp"
           },
           {
             "id": 13942,
@@ -8792,7 +8792,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47813,
-            "img": "https://api.dofusdb.fr/img/items/47813.png"
+            "img": "/assets/icons/items/47813.webp"
           },
           {
             "id": 13940,
@@ -8800,7 +8800,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 54692,
-            "img": "https://api.dofusdb.fr/img/items/54692.png"
+            "img": "/assets/icons/items/54692.webp"
           },
           {
             "id": 13944,
@@ -8808,7 +8808,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 107736,
-            "img": "https://api.dofusdb.fr/img/items/107736.png"
+            "img": "/assets/icons/items/107736.webp"
           },
           {
             "id": 14635,
@@ -8816,7 +8816,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2000,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 16460,
@@ -8824,7 +8824,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           }
         ]
       },
@@ -8835,7 +8835,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Martillo",
         "iconId": 7749,
-        "img": "https://api.dofusdb.fr/img/items/7749.png",
+        "img": "/assets/icons/items/7749.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8845,7 +8845,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80050,
-            "img": "https://api.dofusdb.fr/img/items/80050.png"
+            "img": "/assets/icons/items/80050.webp"
           },
           {
             "id": 13948,
@@ -8853,7 +8853,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164013,
-            "img": "https://api.dofusdb.fr/img/items/164013.png"
+            "img": "/assets/icons/items/164013.webp"
           },
           {
             "id": 22219,
@@ -8861,7 +8861,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 24268,
-            "img": "https://api.dofusdb.fr/img/items/24268.png"
+            "img": "/assets/icons/items/24268.webp"
           },
           {
             "id": 13940,
@@ -8869,7 +8869,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 54692,
-            "img": "https://api.dofusdb.fr/img/items/54692.png"
+            "img": "/assets/icons/items/54692.webp"
           },
           {
             "id": 13938,
@@ -8877,7 +8877,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47811,
-            "img": "https://api.dofusdb.fr/img/items/47811.png"
+            "img": "/assets/icons/items/47811.webp"
           },
           {
             "id": 13946,
@@ -8885,7 +8885,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 36640,
-            "img": "https://api.dofusdb.fr/img/items/36640.png"
+            "img": "/assets/icons/items/36640.webp"
           },
           {
             "id": 19975,
@@ -8893,7 +8893,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           },
           {
             "id": 12740,
@@ -8901,7 +8901,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           }
         ]
       },
@@ -8912,7 +8912,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Escudo",
         "iconId": 82563,
-        "img": "https://api.dofusdb.fr/img/items/82563.png",
+        "img": "/assets/icons/items/82563.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -8922,7 +8922,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 80050,
-            "img": "https://api.dofusdb.fr/img/items/80050.png"
+            "img": "/assets/icons/items/80050.webp"
           },
           {
             "id": 13948,
@@ -8930,7 +8930,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164013,
-            "img": "https://api.dofusdb.fr/img/items/164013.png"
+            "img": "/assets/icons/items/164013.webp"
           },
           {
             "id": 22204,
@@ -8938,7 +8938,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 24275,
-            "img": "https://api.dofusdb.fr/img/items/24275.png"
+            "img": "/assets/icons/items/24275.webp"
           },
           {
             "id": 13946,
@@ -8946,7 +8946,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 36640,
-            "img": "https://api.dofusdb.fr/img/items/36640.png"
+            "img": "/assets/icons/items/36640.webp"
           },
           {
             "id": 13944,
@@ -8954,7 +8954,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 107736,
-            "img": "https://api.dofusdb.fr/img/items/107736.png"
+            "img": "/assets/icons/items/107736.webp"
           },
           {
             "id": 13942,
@@ -8962,7 +8962,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47813,
-            "img": "https://api.dofusdb.fr/img/items/47813.png"
+            "img": "/assets/icons/items/47813.webp"
           },
           {
             "id": 26870,
@@ -8970,7 +8970,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 12728,
@@ -8978,7 +8978,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           }
         ]
       }
@@ -9000,7 +9000,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Mecanimut",
       "name_fr": "Carte de Mekamouth",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -9009,7 +9009,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 1/8",
         "name_fr": "Fragment de carte de Mekamouth 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9017,7 +9017,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 2/8",
         "name_fr": "Fragment de carte de Mekamouth 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -9025,7 +9025,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 3/8",
         "name_fr": "Fragment de carte de Mekamouth 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -9033,7 +9033,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 4/8",
         "name_fr": "Fragment de carte de Mekamouth 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9041,7 +9041,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 5/8",
         "name_fr": "Fragment de carte de Mekamouth 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -9049,7 +9049,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 6/8",
         "name_fr": "Fragment de carte de Mekamouth 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -9057,7 +9057,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 7/8",
         "name_fr": "Fragment de carte de Mekamouth 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9065,7 +9065,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Mecanimut 8/8",
         "name_fr": "Fragment de carte de Mekamouth 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -9074,7 +9074,7 @@ export const BYC_GENERATED_DB = [
       "name": "Aceite de Mecanimut",
       "name_fr": "Huile de Mekamouth",
       "iconId": 15704,
-      "img": "https://api.dofusdb.fr/img/items/15704.png",
+      "img": "/assets/icons/items/15704.webp",
       "type": "Aceite",
       "defaultPrice": 1000000
     },
@@ -9086,7 +9086,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Anillo",
         "iconId": 9403,
-        "img": "https://api.dofusdb.fr/img/items/9403.png",
+        "img": "/assets/icons/items/9403.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9096,7 +9096,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15704,
-            "img": "https://api.dofusdb.fr/img/items/15704.png"
+            "img": "/assets/icons/items/15704.webp"
           },
           {
             "id": 13983,
@@ -9104,7 +9104,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47820,
-            "img": "https://api.dofusdb.fr/img/items/47820.png"
+            "img": "/assets/icons/items/47820.webp"
           },
           {
             "id": 26037,
@@ -9112,7 +9112,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 165044,
-            "img": "https://api.dofusdb.fr/img/items/165044.png"
+            "img": "/assets/icons/items/165044.webp"
           },
           {
             "id": 13974,
@@ -9120,7 +9120,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47818,
-            "img": "https://api.dofusdb.fr/img/items/47818.png"
+            "img": "/assets/icons/items/47818.webp"
           },
           {
             "id": 13972,
@@ -9128,7 +9128,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 65763,
-            "img": "https://api.dofusdb.fr/img/items/65763.png"
+            "img": "/assets/icons/items/65763.webp"
           },
           {
             "id": 13950,
@@ -9136,7 +9136,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47815,
-            "img": "https://api.dofusdb.fr/img/items/47815.png"
+            "img": "/assets/icons/items/47815.webp"
           },
           {
             "id": 26870,
@@ -9144,7 +9144,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 33515,
@@ -9152,7 +9152,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           }
         ]
       },
@@ -9163,7 +9163,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Anillo",
         "iconId": 9402,
-        "img": "https://api.dofusdb.fr/img/items/9402.png",
+        "img": "/assets/icons/items/9402.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9173,7 +9173,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15704,
-            "img": "https://api.dofusdb.fr/img/items/15704.png"
+            "img": "/assets/icons/items/15704.webp"
           },
           {
             "id": 13983,
@@ -9181,7 +9181,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47820,
-            "img": "https://api.dofusdb.fr/img/items/47820.png"
+            "img": "/assets/icons/items/47820.webp"
           },
           {
             "id": 31678,
@@ -9189,7 +9189,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47891,
-            "img": "https://api.dofusdb.fr/img/items/47891.png"
+            "img": "/assets/icons/items/47891.webp"
           },
           {
             "id": 13976,
@@ -9197,7 +9197,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 106636,
-            "img": "https://api.dofusdb.fr/img/items/106636.png"
+            "img": "/assets/icons/items/106636.webp"
           },
           {
             "id": 13950,
@@ -9205,7 +9205,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47815,
-            "img": "https://api.dofusdb.fr/img/items/47815.png"
+            "img": "/assets/icons/items/47815.webp"
           },
           {
             "id": 13978,
@@ -9213,7 +9213,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 119008,
-            "img": "https://api.dofusdb.fr/img/items/119008.png"
+            "img": "/assets/icons/items/119008.webp"
           },
           {
             "id": 12740,
@@ -9221,7 +9221,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           },
           {
             "id": 16460,
@@ -9229,7 +9229,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           }
         ]
       },
@@ -9240,7 +9240,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Pala",
         "iconId": 8080,
-        "img": "https://api.dofusdb.fr/img/items/8080.png",
+        "img": "/assets/icons/items/8080.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9250,7 +9250,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15704,
-            "img": "https://api.dofusdb.fr/img/items/15704.png"
+            "img": "/assets/icons/items/15704.webp"
           },
           {
             "id": 13983,
@@ -9258,7 +9258,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47820,
-            "img": "https://api.dofusdb.fr/img/items/47820.png"
+            "img": "/assets/icons/items/47820.webp"
           },
           {
             "id": 22046,
@@ -9266,7 +9266,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 53666,
-            "img": "https://api.dofusdb.fr/img/items/53666.png"
+            "img": "/assets/icons/items/53666.webp"
           },
           {
             "id": 13978,
@@ -9274,7 +9274,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 119008,
-            "img": "https://api.dofusdb.fr/img/items/119008.png"
+            "img": "/assets/icons/items/119008.webp"
           },
           {
             "id": 13976,
@@ -9282,7 +9282,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 106636,
-            "img": "https://api.dofusdb.fr/img/items/106636.png"
+            "img": "/assets/icons/items/106636.webp"
           },
           {
             "id": 13972,
@@ -9290,7 +9290,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 65763,
-            "img": "https://api.dofusdb.fr/img/items/65763.png"
+            "img": "/assets/icons/items/65763.webp"
           },
           {
             "id": 19975,
@@ -9298,7 +9298,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           },
           {
             "id": 12728,
@@ -9306,7 +9306,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           }
         ]
       }
@@ -9328,7 +9328,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Psikopomzopato",
       "name_fr": "Carte de Psikopompe",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -9337,7 +9337,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 1/8",
         "name_fr": "Fragment de carte de Psikopompe 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9345,7 +9345,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 2/8",
         "name_fr": "Fragment de carte de Psikopompe 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -9353,7 +9353,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 3/8",
         "name_fr": "Fragment de carte de Psikopompe 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -9361,7 +9361,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 4/8",
         "name_fr": "Fragment de carte de Psikopompe 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9369,7 +9369,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 5/8",
         "name_fr": "Fragment de carte de Psikopompe 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -9377,7 +9377,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 6/8",
         "name_fr": "Fragment de carte de Psikopompe 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -9385,7 +9385,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 7/8",
         "name_fr": "Fragment de carte de Psikopompe 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9393,7 +9393,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Psikopomzopato 8/8",
         "name_fr": "Fragment de carte de Psikopompe 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -9402,7 +9402,7 @@ export const BYC_GENERATED_DB = [
       "name": "Cuero de Psikopomzopato",
       "name_fr": "Cuir de Psikopompe",
       "iconId": 56015,
-      "img": "https://api.dofusdb.fr/img/items/56015.png",
+      "img": "/assets/icons/items/56015.webp",
       "type": "Cuero",
       "defaultPrice": 1000000
     },
@@ -9414,7 +9414,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Anillo",
         "iconId": 9404,
-        "img": "https://api.dofusdb.fr/img/items/9404.png",
+        "img": "/assets/icons/items/9404.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9424,7 +9424,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56015,
-            "img": "https://api.dofusdb.fr/img/items/56015.png"
+            "img": "/assets/icons/items/56015.webp"
           },
           {
             "id": 13924,
@@ -9432,7 +9432,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15823,
-            "img": "https://api.dofusdb.fr/img/items/15823.png"
+            "img": "/assets/icons/items/15823.webp"
           },
           {
             "id": 31678,
@@ -9440,7 +9440,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47891,
-            "img": "https://api.dofusdb.fr/img/items/47891.png"
+            "img": "/assets/icons/items/47891.webp"
           },
           {
             "id": 13914,
@@ -9448,7 +9448,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 164010,
-            "img": "https://api.dofusdb.fr/img/items/164010.png"
+            "img": "/assets/icons/items/164010.webp"
           },
           {
             "id": 13917,
@@ -9456,7 +9456,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15821,
-            "img": "https://api.dofusdb.fr/img/items/15821.png"
+            "img": "/assets/icons/items/15821.webp"
           },
           {
             "id": 13922,
@@ -9464,15 +9464,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47805,
-            "img": "https://api.dofusdb.fr/img/items/47805.png"
+            "img": "/assets/icons/items/47805.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 10,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           },
           {
             "id": 16460,
@@ -9480,7 +9480,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           }
         ]
       },
@@ -9491,7 +9491,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Lanza",
         "iconId": 183012,
-        "img": "https://api.dofusdb.fr/img/items/183012.png",
+        "img": "/assets/icons/items/183012.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9501,7 +9501,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56015,
-            "img": "https://api.dofusdb.fr/img/items/56015.png"
+            "img": "/assets/icons/items/56015.webp"
           },
           {
             "id": 13924,
@@ -9509,7 +9509,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15823,
-            "img": "https://api.dofusdb.fr/img/items/15823.png"
+            "img": "/assets/icons/items/15823.webp"
           },
           {
             "id": 27518,
@@ -9517,7 +9517,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 165067,
-            "img": "https://api.dofusdb.fr/img/items/165067.png"
+            "img": "/assets/icons/items/165067.webp"
           },
           {
             "id": 13917,
@@ -9525,7 +9525,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15821,
-            "img": "https://api.dofusdb.fr/img/items/15821.png"
+            "img": "/assets/icons/items/15821.webp"
           },
           {
             "id": 13920,
@@ -9533,7 +9533,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15822,
-            "img": "https://api.dofusdb.fr/img/items/15822.png"
+            "img": "/assets/icons/items/15822.webp"
           },
           {
             "id": 13916,
@@ -9541,7 +9541,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 55737,
-            "img": "https://api.dofusdb.fr/img/items/55737.png"
+            "img": "/assets/icons/items/55737.webp"
           },
           {
             "id": 19975,
@@ -9549,7 +9549,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           },
           {
             "id": 12728,
@@ -9557,7 +9557,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           }
         ]
       },
@@ -9568,7 +9568,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Escudo",
         "iconId": 82564,
-        "img": "https://api.dofusdb.fr/img/items/82564.png",
+        "img": "/assets/icons/items/82564.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9578,7 +9578,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 56015,
-            "img": "https://api.dofusdb.fr/img/items/56015.png"
+            "img": "/assets/icons/items/56015.webp"
           },
           {
             "id": 13924,
@@ -9586,7 +9586,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15823,
-            "img": "https://api.dofusdb.fr/img/items/15823.png"
+            "img": "/assets/icons/items/15823.webp"
           },
           {
             "id": 31628,
@@ -9594,7 +9594,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54720,
-            "img": "https://api.dofusdb.fr/img/items/54720.png"
+            "img": "/assets/icons/items/54720.webp"
           },
           {
             "id": 13916,
@@ -9602,7 +9602,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 55737,
-            "img": "https://api.dofusdb.fr/img/items/55737.png"
+            "img": "/assets/icons/items/55737.webp"
           },
           {
             "id": 13922,
@@ -9610,7 +9610,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47805,
-            "img": "https://api.dofusdb.fr/img/items/47805.png"
+            "img": "/assets/icons/items/47805.webp"
           },
           {
             "id": 13914,
@@ -9618,7 +9618,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 164010,
-            "img": "https://api.dofusdb.fr/img/items/164010.png"
+            "img": "/assets/icons/items/164010.webp"
           },
           {
             "id": 26870,
@@ -9626,7 +9626,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           },
           {
             "id": 12740,
@@ -9634,7 +9634,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           }
         ]
       }
@@ -9656,7 +9656,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Tentenhuevo",
       "name_fr": "Carte de Culbutœuf",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1200000
     },
     "fragments": [
@@ -9665,7 +9665,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 1/8",
         "name_fr": "Fragment de carte de Culbutœuf 1/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9673,7 +9673,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 2/8",
         "name_fr": "Fragment de carte de Culbutœuf 2/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -9681,7 +9681,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 3/8",
         "name_fr": "Fragment de carte de Culbutœuf 3/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -9689,7 +9689,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 4/8",
         "name_fr": "Fragment de carte de Culbutœuf 4/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9697,7 +9697,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 5/8",
         "name_fr": "Fragment de carte de Culbutœuf 5/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       },
       {
@@ -9705,7 +9705,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 6/8",
         "name_fr": "Fragment de carte de Culbutœuf 6/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 126000
       },
       {
@@ -9713,7 +9713,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 7/8",
         "name_fr": "Fragment de carte de Culbutœuf 7/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 102000
       },
       {
@@ -9721,7 +9721,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tentenhuevo 8/8",
         "name_fr": "Fragment de carte de Culbutœuf 8/8",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114000
       }
     ],
@@ -9730,7 +9730,7 @@ export const BYC_GENERATED_DB = [
       "name": "Corazón de Tentenhuevo",
       "name_fr": "Cœur de Culbutœuf",
       "iconId": 15699,
-      "img": "https://api.dofusdb.fr/img/items/15699.png",
+      "img": "/assets/icons/items/15699.webp",
       "type": "Recurso variado",
       "defaultPrice": 1000000
     },
@@ -9742,7 +9742,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Anillo",
         "iconId": 9400,
-        "img": "https://api.dofusdb.fr/img/items/9400.png",
+        "img": "/assets/icons/items/9400.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9752,7 +9752,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15699,
-            "img": "https://api.dofusdb.fr/img/items/15699.png"
+            "img": "/assets/icons/items/15699.webp"
           },
           {
             "id": 13995,
@@ -9760,7 +9760,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15831,
-            "img": "https://api.dofusdb.fr/img/items/15831.png"
+            "img": "/assets/icons/items/15831.webp"
           },
           {
             "id": 22219,
@@ -9768,7 +9768,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 24268,
-            "img": "https://api.dofusdb.fr/img/items/24268.png"
+            "img": "/assets/icons/items/24268.webp"
           },
           {
             "id": 13991,
@@ -9776,7 +9776,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 65764,
-            "img": "https://api.dofusdb.fr/img/items/65764.png"
+            "img": "/assets/icons/items/65764.webp"
           },
           {
             "id": 13985,
@@ -9784,7 +9784,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47821,
-            "img": "https://api.dofusdb.fr/img/items/47821.png"
+            "img": "/assets/icons/items/47821.webp"
           },
           {
             "id": 13987,
@@ -9792,7 +9792,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47822,
-            "img": "https://api.dofusdb.fr/img/items/47822.png"
+            "img": "/assets/icons/items/47822.webp"
           },
           {
             "id": 12728,
@@ -9800,7 +9800,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 12740,
@@ -9808,7 +9808,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15289,
-            "img": "https://api.dofusdb.fr/img/items/15289.png"
+            "img": "/assets/icons/items/15289.webp"
           }
         ]
       },
@@ -9819,7 +9819,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Arco",
         "iconId": 2096,
-        "img": "https://api.dofusdb.fr/img/items/2096.png",
+        "img": "/assets/icons/items/2096.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9829,7 +9829,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15699,
-            "img": "https://api.dofusdb.fr/img/items/15699.png"
+            "img": "/assets/icons/items/15699.webp"
           },
           {
             "id": 13995,
@@ -9837,7 +9837,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15831,
-            "img": "https://api.dofusdb.fr/img/items/15831.png"
+            "img": "/assets/icons/items/15831.webp"
           },
           {
             "id": 31678,
@@ -9845,7 +9845,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47891,
-            "img": "https://api.dofusdb.fr/img/items/47891.png"
+            "img": "/assets/icons/items/47891.webp"
           },
           {
             "id": 13987,
@@ -9853,7 +9853,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47822,
-            "img": "https://api.dofusdb.fr/img/items/47822.png"
+            "img": "/assets/icons/items/47822.webp"
           },
           {
             "id": 13985,
@@ -9861,7 +9861,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47821,
-            "img": "https://api.dofusdb.fr/img/items/47821.png"
+            "img": "/assets/icons/items/47821.webp"
           },
           {
             "id": 13993,
@@ -9869,15 +9869,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47823,
-            "img": "https://api.dofusdb.fr/img/items/47823.png"
+            "img": "/assets/icons/items/47823.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 10,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           },
           {
             "id": 16460,
@@ -9885,7 +9885,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           }
         ]
       },
@@ -9896,7 +9896,7 @@ export const BYC_GENERATED_DB = [
         "level": 200,
         "type": "Escudo",
         "iconId": 82561,
-        "img": "https://api.dofusdb.fr/img/items/82561.png",
+        "img": "/assets/icons/items/82561.webp",
         "defaultSalePrice": 4000000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -9906,7 +9906,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15699,
-            "img": "https://api.dofusdb.fr/img/items/15699.png"
+            "img": "/assets/icons/items/15699.webp"
           },
           {
             "id": 13995,
@@ -9914,7 +9914,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15831,
-            "img": "https://api.dofusdb.fr/img/items/15831.png"
+            "img": "/assets/icons/items/15831.webp"
           },
           {
             "id": 22246,
@@ -9922,7 +9922,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164640,
-            "img": "https://api.dofusdb.fr/img/items/164640.png"
+            "img": "/assets/icons/items/164640.webp"
           },
           {
             "id": 13993,
@@ -9930,7 +9930,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47823,
-            "img": "https://api.dofusdb.fr/img/items/47823.png"
+            "img": "/assets/icons/items/47823.webp"
           },
           {
             "id": 13991,
@@ -9938,7 +9938,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 65764,
-            "img": "https://api.dofusdb.fr/img/items/65764.png"
+            "img": "/assets/icons/items/65764.webp"
           },
           {
             "id": 13989,
@@ -9946,7 +9946,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 53657,
-            "img": "https://api.dofusdb.fr/img/items/53657.png"
+            "img": "/assets/icons/items/53657.webp"
           },
           {
             "id": 19975,
@@ -9954,7 +9954,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 47864,
-            "img": "https://api.dofusdb.fr/img/items/47864.png"
+            "img": "/assets/icons/items/47864.webp"
           },
           {
             "id": 26870,
@@ -9962,7 +9962,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 15,
             "defaultPrice": 10000,
             "iconId": 176051,
-            "img": "https://api.dofusdb.fr/img/items/176051.png"
+            "img": "/assets/icons/items/176051.webp"
           }
         ]
       }
@@ -9984,7 +9984,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Ogivol Scarratero",
       "name_fr": "Carte d'Ogivol Scalarcin",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 80000
     },
     "fragments": [
@@ -9993,7 +9993,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ogivol 1/4",
         "name_fr": "Fragment de carte d'Ogivol 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       },
       {
@@ -10001,7 +10001,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ogivol 2/4",
         "name_fr": "Fragment de carte d'Ogivol 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14250
       },
       {
@@ -10009,7 +10009,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ogivol 3/4",
         "name_fr": "Fragment de carte d'Ogivol 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 15750
       },
       {
@@ -10017,7 +10017,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Ogivol 4/4",
         "name_fr": "Fragment de carte d'Ogivol 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       }
     ],
@@ -10026,7 +10026,7 @@ export const BYC_GENERATED_DB = [
       "name": "Hueso de Scarratero",
       "name_fr": "Os de Scalarcin",
       "iconId": 47898,
-      "img": "https://api.dofusdb.fr/img/items/47898.png",
+      "img": "/assets/icons/items/47898.webp",
       "type": "Hueso",
       "defaultPrice": 31497
     },
@@ -10038,7 +10038,7 @@ export const BYC_GENERATED_DB = [
         "level": 51,
         "type": "Anillo",
         "iconId": 9410,
-        "img": "https://api.dofusdb.fr/img/items/9410.png",
+        "img": "/assets/icons/items/9410.webp",
         "defaultSalePrice": 51000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10048,7 +10048,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 31497,
             "iconId": 47898,
-            "img": "https://api.dofusdb.fr/img/items/47898.png"
+            "img": "/assets/icons/items/47898.webp"
           },
           {
             "id": 13096,
@@ -10056,7 +10056,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 47696,
-            "img": "https://api.dofusdb.fr/img/items/47696.png"
+            "img": "/assets/icons/items/47696.webp"
           },
           {
             "id": 2540,
@@ -10064,7 +10064,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 15000,
             "iconId": 26017,
-            "img": "https://api.dofusdb.fr/img/items/26017.png"
+            "img": "/assets/icons/items/26017.webp"
           },
           {
             "id": 6479,
@@ -10072,7 +10072,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 2000,
             "iconId": 15703,
-            "img": "https://api.dofusdb.fr/img/items/15703.png"
+            "img": "/assets/icons/items/15703.webp"
           }
         ]
       },
@@ -10083,7 +10083,7 @@ export const BYC_GENERATED_DB = [
         "level": 53,
         "type": "Bota",
         "iconId": 11385,
-        "img": "https://api.dofusdb.fr/img/items/11385.png",
+        "img": "/assets/icons/items/11385.webp",
         "defaultSalePrice": 53000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10093,7 +10093,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 31497,
             "iconId": 47898,
-            "img": "https://api.dofusdb.fr/img/items/47898.png"
+            "img": "/assets/icons/items/47898.webp"
           },
           {
             "id": 13096,
@@ -10101,7 +10101,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 47696,
-            "img": "https://api.dofusdb.fr/img/items/47696.png"
+            "img": "/assets/icons/items/47696.webp"
           },
           {
             "id": 748,
@@ -10109,7 +10109,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 3500,
             "iconId": 40659,
-            "img": "https://api.dofusdb.fr/img/items/40659.png"
+            "img": "/assets/icons/items/40659.webp"
           },
           {
             "id": 2277,
@@ -10117,7 +10117,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1500,
             "iconId": 55430,
-            "img": "https://api.dofusdb.fr/img/items/55430.png"
+            "img": "/assets/icons/items/55430.webp"
           }
         ]
       },
@@ -10128,7 +10128,7 @@ export const BYC_GENERATED_DB = [
         "level": 55,
         "type": "Daga",
         "iconId": 5107,
-        "img": "https://api.dofusdb.fr/img/items/5107.png",
+        "img": "/assets/icons/items/5107.webp",
         "defaultSalePrice": 55000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10138,7 +10138,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 31497,
             "iconId": 47898,
-            "img": "https://api.dofusdb.fr/img/items/47898.png"
+            "img": "/assets/icons/items/47898.webp"
           },
           {
             "id": 13096,
@@ -10146,7 +10146,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 47696,
-            "img": "https://api.dofusdb.fr/img/items/47696.png"
+            "img": "/assets/icons/items/47696.webp"
           },
           {
             "id": 12737,
@@ -10154,7 +10154,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 5000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           },
           {
             "id": 6480,
@@ -10162,7 +10162,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 2000,
             "iconId": 15123,
-            "img": "https://api.dofusdb.fr/img/items/15123.png"
+            "img": "/assets/icons/items/15123.webp"
           }
         ]
       }
@@ -10184,7 +10184,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Marzwelo el Goblin",
       "name_fr": "Carte de Marzwel le Gobelin",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 80000
     },
     "fragments": [
@@ -10193,7 +10193,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Marzwelo 1/4",
         "name_fr": "Fragment de carte de Marzwel 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       },
       {
@@ -10201,7 +10201,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Marzwelo 2/4",
         "name_fr": "Fragment de carte de Marzwel 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14250
       },
       {
@@ -10209,7 +10209,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Marzwelo 3/4",
         "name_fr": "Fragment de carte de Marzwel 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 15750
       },
       {
@@ -10217,7 +10217,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Marzwelo 4/4",
         "name_fr": "Fragment de carte de Marzwel 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       }
     ],
@@ -10226,7 +10226,7 @@ export const BYC_GENERATED_DB = [
       "name": "Diente de Marzwelo",
       "name_fr": "Dent de Marzwel",
       "iconId": 47899,
-      "img": "https://api.dofusdb.fr/img/items/47899.png",
+      "img": "/assets/icons/items/47899.webp",
       "type": "Hueso",
       "defaultPrice": 180000
     },
@@ -10238,7 +10238,7 @@ export const BYC_GENERATED_DB = [
         "level": 62,
         "type": "Sombrero",
         "iconId": 16887,
-        "img": "https://api.dofusdb.fr/img/items/16887.png",
+        "img": "/assets/icons/items/16887.webp",
         "defaultSalePrice": 744000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10248,7 +10248,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47899,
-            "img": "https://api.dofusdb.fr/img/items/47899.png"
+            "img": "/assets/icons/items/47899.webp"
           },
           {
             "id": 9388,
@@ -10256,7 +10256,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 36013,
-            "img": "https://api.dofusdb.fr/img/items/36013.png"
+            "img": "/assets/icons/items/36013.webp"
           },
           {
             "id": 838,
@@ -10264,7 +10264,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24289,
-            "img": "https://api.dofusdb.fr/img/items/24289.png"
+            "img": "/assets/icons/items/24289.webp"
           },
           {
             "id": 12737,
@@ -10272,7 +10272,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           },
           {
             "id": 2482,
@@ -10280,7 +10280,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15942,
-            "img": "https://api.dofusdb.fr/img/items/15942.png"
+            "img": "/assets/icons/items/15942.webp"
           }
         ]
       },
@@ -10291,7 +10291,7 @@ export const BYC_GENERATED_DB = [
         "level": 64,
         "type": "Anillo",
         "iconId": 9411,
-        "img": "https://api.dofusdb.fr/img/items/9411.png",
+        "img": "/assets/icons/items/9411.webp",
         "defaultSalePrice": 768000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10301,7 +10301,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47899,
-            "img": "https://api.dofusdb.fr/img/items/47899.png"
+            "img": "/assets/icons/items/47899.webp"
           },
           {
             "id": 9388,
@@ -10309,7 +10309,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 36013,
-            "img": "https://api.dofusdb.fr/img/items/36013.png"
+            "img": "/assets/icons/items/36013.webp"
           },
           {
             "id": 838,
@@ -10317,7 +10317,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24289,
-            "img": "https://api.dofusdb.fr/img/items/24289.png"
+            "img": "/assets/icons/items/24289.webp"
           },
           {
             "id": 2540,
@@ -10325,7 +10325,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 26017,
-            "img": "https://api.dofusdb.fr/img/items/26017.png"
+            "img": "/assets/icons/items/26017.webp"
           },
           {
             "id": 2486,
@@ -10333,7 +10333,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 9,
             "defaultPrice": 10000,
             "iconId": 15944,
-            "img": "https://api.dofusdb.fr/img/items/15944.png"
+            "img": "/assets/icons/items/15944.webp"
           }
         ]
       },
@@ -10344,7 +10344,7 @@ export const BYC_GENERATED_DB = [
         "level": 66,
         "type": "Lanza",
         "iconId": 183014,
-        "img": "https://api.dofusdb.fr/img/items/183014.png",
+        "img": "/assets/icons/items/183014.webp",
         "defaultSalePrice": 792000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10354,7 +10354,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47899,
-            "img": "https://api.dofusdb.fr/img/items/47899.png"
+            "img": "/assets/icons/items/47899.webp"
           },
           {
             "id": 9388,
@@ -10362,7 +10362,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 36013,
-            "img": "https://api.dofusdb.fr/img/items/36013.png"
+            "img": "/assets/icons/items/36013.webp"
           },
           {
             "id": 838,
@@ -10370,7 +10370,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24289,
-            "img": "https://api.dofusdb.fr/img/items/24289.png"
+            "img": "/assets/icons/items/24289.webp"
           },
           {
             "id": 748,
@@ -10378,7 +10378,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40659,
-            "img": "https://api.dofusdb.fr/img/items/40659.png"
+            "img": "/assets/icons/items/40659.webp"
           },
           {
             "id": 6476,
@@ -10386,7 +10386,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 47855,
-            "img": "https://api.dofusdb.fr/img/items/47855.png"
+            "img": "/assets/icons/items/47855.webp"
           }
         ]
       }
@@ -10408,7 +10408,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Qil Bil",
       "name_fr": "Carte de Qil Bil",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 80000
     },
     "fragments": [
@@ -10417,7 +10417,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Qil Bil 1/4",
         "name_fr": "Fragment de carte de Qil Bil 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       },
       {
@@ -10425,7 +10425,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Qil Bil 2/4",
         "name_fr": "Fragment de carte de Qil Bil 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14250
       },
       {
@@ -10433,7 +10433,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Qil Bil 3/4",
         "name_fr": "Fragment de carte de Qil Bil 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 15750
       },
       {
@@ -10441,7 +10441,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Qil Bil 4/4",
         "name_fr": "Fragment de carte de Qil Bil 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12750
       }
     ],
@@ -10450,7 +10450,7 @@ export const BYC_GENERATED_DB = [
       "name": "Rueda dentada de Qil Bil",
       "name_fr": "Rouage de Qil Bil",
       "iconId": 24519,
-      "img": "https://api.dofusdb.fr/img/items/24519.png",
+      "img": "/assets/icons/items/24519.webp",
       "type": "Recurso variado",
       "defaultPrice": 210000
     },
@@ -10462,7 +10462,7 @@ export const BYC_GENERATED_DB = [
         "level": 73,
         "type": "Sombrero",
         "iconId": 16892,
-        "img": "https://api.dofusdb.fr/img/items/16892.png",
+        "img": "/assets/icons/items/16892.webp",
         "defaultSalePrice": 876000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10472,7 +10472,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24519,
-            "img": "https://api.dofusdb.fr/img/items/24519.png"
+            "img": "/assets/icons/items/24519.webp"
           },
           {
             "id": 21271,
@@ -10480,7 +10480,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54714,
-            "img": "https://api.dofusdb.fr/img/items/54714.png"
+            "img": "/assets/icons/items/54714.webp"
           },
           {
             "id": 749,
@@ -10488,7 +10488,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40487,
-            "img": "https://api.dofusdb.fr/img/items/40487.png"
+            "img": "/assets/icons/items/40487.webp"
           },
           {
             "id": 1129,
@@ -10496,7 +10496,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 111211,
-            "img": "https://api.dofusdb.fr/img/items/111211.png"
+            "img": "/assets/icons/items/111211.webp"
           },
           {
             "id": 12737,
@@ -10504,7 +10504,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           }
         ]
       },
@@ -10515,7 +10515,7 @@ export const BYC_GENERATED_DB = [
         "level": 75,
         "type": "Anillo",
         "iconId": 9413,
-        "img": "https://api.dofusdb.fr/img/items/9413.png",
+        "img": "/assets/icons/items/9413.webp",
         "defaultSalePrice": 900000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10525,7 +10525,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24519,
-            "img": "https://api.dofusdb.fr/img/items/24519.png"
+            "img": "/assets/icons/items/24519.webp"
           },
           {
             "id": 21271,
@@ -10533,7 +10533,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54714,
-            "img": "https://api.dofusdb.fr/img/items/54714.png"
+            "img": "/assets/icons/items/54714.webp"
           },
           {
             "id": 749,
@@ -10541,7 +10541,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40487,
-            "img": "https://api.dofusdb.fr/img/items/40487.png"
+            "img": "/assets/icons/items/40487.webp"
           },
           {
             "id": 843,
@@ -10549,7 +10549,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 111203,
-            "img": "https://api.dofusdb.fr/img/items/111203.png"
+            "img": "/assets/icons/items/111203.webp"
           },
           {
             "id": 21256,
@@ -10557,7 +10557,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47701,
-            "img": "https://api.dofusdb.fr/img/items/47701.png"
+            "img": "/assets/icons/items/47701.webp"
           }
         ]
       },
@@ -10568,7 +10568,7 @@ export const BYC_GENERATED_DB = [
         "level": 77,
         "type": "Daga",
         "iconId": 5109,
-        "img": "https://api.dofusdb.fr/img/items/5109.png",
+        "img": "/assets/icons/items/5109.webp",
         "defaultSalePrice": 924000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10578,7 +10578,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24519,
-            "img": "https://api.dofusdb.fr/img/items/24519.png"
+            "img": "/assets/icons/items/24519.webp"
           },
           {
             "id": 21271,
@@ -10586,7 +10586,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54714,
-            "img": "https://api.dofusdb.fr/img/items/54714.png"
+            "img": "/assets/icons/items/54714.webp"
           },
           {
             "id": 2543,
@@ -10594,7 +10594,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 26018,
-            "img": "https://api.dofusdb.fr/img/items/26018.png"
+            "img": "/assets/icons/items/26018.webp"
           },
           {
             "id": 842,
@@ -10602,7 +10602,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 111202,
-            "img": "https://api.dofusdb.fr/img/items/111202.png"
+            "img": "/assets/icons/items/111202.webp"
           },
           {
             "id": 15271,
@@ -10610,7 +10610,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           }
         ]
       }
@@ -10632,7 +10632,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Tirana la Terrible",
       "name_fr": "Carte de Tyranne la Terrible",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -10641,7 +10641,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tirana 1/4",
         "name_fr": "Fragment de carte de Tyranne 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -10649,7 +10649,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tirana 2/4",
         "name_fr": "Fragment de carte de Tyranne 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -10657,7 +10657,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tirana 3/4",
         "name_fr": "Fragment de carte de Tyranne 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -10665,7 +10665,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Tirana 4/4",
         "name_fr": "Fragment de carte de Tyranne 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       }
     ],
@@ -10674,7 +10674,7 @@ export const BYC_GENERATED_DB = [
       "name": "Garra de Tirana",
       "name_fr": "Griffe de Tyranne",
       "iconId": 47900,
-      "img": "https://api.dofusdb.fr/img/items/47900.png",
+      "img": "/assets/icons/items/47900.webp",
       "type": "Hueso",
       "defaultPrice": 35000
     },
@@ -10686,7 +10686,7 @@ export const BYC_GENERATED_DB = [
         "level": 81,
         "type": "Sombrero",
         "iconId": 16888,
-        "img": "https://api.dofusdb.fr/img/items/16888.png",
+        "img": "/assets/icons/items/16888.webp",
         "defaultSalePrice": 1236000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10696,7 +10696,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47900,
-            "img": "https://api.dofusdb.fr/img/items/47900.png"
+            "img": "/assets/icons/items/47900.webp"
           },
           {
             "id": 8495,
@@ -10704,7 +10704,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 108755,
-            "img": "https://api.dofusdb.fr/img/items/108755.png"
+            "img": "/assets/icons/items/108755.webp"
           },
           {
             "id": 1660,
@@ -10712,7 +10712,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50638,
-            "img": "https://api.dofusdb.fr/img/items/50638.png"
+            "img": "/assets/icons/items/50638.webp"
           },
           {
             "id": 1696,
@@ -10720,7 +10720,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15975,
-            "img": "https://api.dofusdb.fr/img/items/15975.png"
+            "img": "/assets/icons/items/15975.webp"
           },
           {
             "id": 1612,
@@ -10728,7 +10728,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 14,
             "defaultPrice": 10000,
             "iconId": 98232,
-            "img": "https://api.dofusdb.fr/img/items/98232.png"
+            "img": "/assets/icons/items/98232.webp"
           },
           {
             "id": 2543,
@@ -10736,7 +10736,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 26018,
-            "img": "https://api.dofusdb.fr/img/items/26018.png"
+            "img": "/assets/icons/items/26018.webp"
           }
         ]
       },
@@ -10747,7 +10747,7 @@ export const BYC_GENERATED_DB = [
         "level": 83,
         "type": "Cinturón",
         "iconId": 10366,
-        "img": "https://api.dofusdb.fr/img/items/10366.png",
+        "img": "/assets/icons/items/10366.webp",
         "defaultSalePrice": 1236000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10757,7 +10757,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47900,
-            "img": "https://api.dofusdb.fr/img/items/47900.png"
+            "img": "/assets/icons/items/47900.webp"
           },
           {
             "id": 8495,
@@ -10765,7 +10765,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 108755,
-            "img": "https://api.dofusdb.fr/img/items/108755.png"
+            "img": "/assets/icons/items/108755.webp"
           },
           {
             "id": 1660,
@@ -10773,7 +10773,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50638,
-            "img": "https://api.dofusdb.fr/img/items/50638.png"
+            "img": "/assets/icons/items/50638.webp"
           },
           {
             "id": 18371,
@@ -10781,7 +10781,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 107738,
-            "img": "https://api.dofusdb.fr/img/items/107738.png"
+            "img": "/assets/icons/items/107738.webp"
           },
           {
             "id": 16154,
@@ -10789,7 +10789,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 11,
             "defaultPrice": 10000,
             "iconId": 96670,
-            "img": "https://api.dofusdb.fr/img/items/96670.png"
+            "img": "/assets/icons/items/96670.webp"
           },
           {
             "id": 749,
@@ -10797,7 +10797,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40487,
-            "img": "https://api.dofusdb.fr/img/items/40487.png"
+            "img": "/assets/icons/items/40487.webp"
           }
         ]
       },
@@ -10808,7 +10808,7 @@ export const BYC_GENERATED_DB = [
         "level": 85,
         "type": "Anillo",
         "iconId": 9412,
-        "img": "https://api.dofusdb.fr/img/items/9412.png",
+        "img": "/assets/icons/items/9412.webp",
         "defaultSalePrice": 1236000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10818,7 +10818,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 47900,
-            "img": "https://api.dofusdb.fr/img/items/47900.png"
+            "img": "/assets/icons/items/47900.webp"
           },
           {
             "id": 8495,
@@ -10826,7 +10826,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 108755,
-            "img": "https://api.dofusdb.fr/img/items/108755.png"
+            "img": "/assets/icons/items/108755.webp"
           },
           {
             "id": 1660,
@@ -10834,7 +10834,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 50638,
-            "img": "https://api.dofusdb.fr/img/items/50638.png"
+            "img": "/assets/icons/items/50638.webp"
           },
           {
             "id": 2621,
@@ -10842,7 +10842,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15606,
-            "img": "https://api.dofusdb.fr/img/items/15606.png"
+            "img": "/assets/icons/items/15606.webp"
           },
           {
             "id": 16152,
@@ -10850,7 +10850,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 164053,
-            "img": "https://api.dofusdb.fr/img/items/164053.png"
+            "img": "/assets/icons/items/164053.webp"
           },
           {
             "id": 12737,
@@ -10858,7 +10858,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           }
         ]
       }
@@ -10880,7 +10880,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Aermyn Scalptaras",
       "name_fr": "Carte d'Aermyne Scalptaras",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -10889,7 +10889,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Aermyn 1/4",
         "name_fr": "Fragment de carte d'Aermyne 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -10897,7 +10897,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Aermyn 2/4",
         "name_fr": "Fragment de carte d'Aermyne 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -10905,7 +10905,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Aermyn 3/4",
         "name_fr": "Fragment de carte d'Aermyne 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -10913,7 +10913,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Aermyn 4/4",
         "name_fr": "Fragment de carte d'Aermyne 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       }
     ],
@@ -10922,19 +10922,19 @@ export const BYC_GENERATED_DB = [
       "name": "Joya de los Scalptaras",
       "name_fr": "Joyau des Scalptaras",
       "iconId": 24520,
-      "img": "https://api.dofusdb.fr/img/items/24520.png",
+      "img": "/assets/icons/items/24520.webp",
       "type": "Piedra preciosa",
       "defaultPrice": 40000
     },
     "equipments": [
       {
-        "id": 33572,
-        "name": "Delantal de los Scalptaras",
-        "name_fr": "Tablier des Scalptaras",
-        "level": 84,
-        "type": "Cinturón",
-        "iconId": 10367,
-        "img": "https://api.dofusdb.fr/img/items/10367.png",
+        "id": 33571,
+        "name": "Anillo de los Scalptaras",
+        "name_fr": "Bague des Scalptaras",
+        "level": 82,
+        "type": "Anillo",
+        "iconId": 9414,
+        "img": "/assets/icons/items/9414.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -10944,7 +10944,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24520,
-            "img": "https://api.dofusdb.fr/img/items/24520.png"
+            "img": "/assets/icons/items/24520.webp"
           },
           {
             "id": 8402,
@@ -10952,23 +10952,23 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 51465,
-            "img": "https://api.dofusdb.fr/img/items/51465.png"
-          },
-          {
-            "id": 8002,
-            "name": "Tela de Dok Alako",
-            "quantity": 11,
-            "defaultPrice": 1000,
-            "iconId": 55720,
-            "img": "https://api.dofusdb.fr/img/items/55720.png"
+            "img": "/assets/icons/items/51465.webp"
           },
           {
             "id": 8085,
             "name": "Pelos de koalak forestal",
-            "quantity": 13,
+            "quantity": 14,
             "defaultPrice": 1000,
             "iconId": 54004,
-            "img": "https://api.dofusdb.fr/img/items/54004.png"
+            "img": "/assets/icons/items/54004.webp"
+          },
+          {
+            "id": 8050,
+            "name": "Piel de koalak inmaduro",
+            "quantity": 12,
+            "defaultPrice": 1000,
+            "iconId": 59003,
+            "img": "/assets/icons/items/59003.webp"
           },
           {
             "id": 7904,
@@ -10976,7 +10976,68 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 35001,
-            "img": "https://api.dofusdb.fr/img/items/35001.png"
+            "img": "/assets/icons/items/35001.webp"
+          },
+          {
+            "id": 749,
+            "name": "Bakelitita",
+            "quantity": 1,
+            "defaultPrice": 1000,
+            "iconId": 40487,
+            "img": "/assets/icons/items/40487.webp"
+          }
+        ]
+      },
+      {
+        "id": 33572,
+        "name": "Delantal de los Scalptaras",
+        "name_fr": "Tablier des Scalptaras",
+        "level": 84,
+        "type": "Cinturón",
+        "iconId": 10367,
+        "img": "/assets/icons/items/10367.webp",
+        "defaultSalePrice": 150000,
+        "resourceQuantityNeeded": 1,
+        "recipeIngredients": [
+          {
+            "id": 32571,
+            "name": "Joya de los Scalptaras",
+            "quantity": 1,
+            "defaultPrice": 1000,
+            "iconId": 24520,
+            "img": "/assets/icons/items/24520.webp"
+          },
+          {
+            "id": 8402,
+            "name": "Piedra de Trankitronko",
+            "quantity": 1,
+            "defaultPrice": 1000,
+            "iconId": 51465,
+            "img": "/assets/icons/items/51465.webp"
+          },
+          {
+            "id": 8002,
+            "name": "Tela de Dok Alako",
+            "quantity": 11,
+            "defaultPrice": 1000,
+            "iconId": 55720,
+            "img": "/assets/icons/items/55720.webp"
+          },
+          {
+            "id": 8085,
+            "name": "Pelos de koalak forestal",
+            "quantity": 13,
+            "defaultPrice": 1000,
+            "iconId": 54004,
+            "img": "/assets/icons/items/54004.webp"
+          },
+          {
+            "id": 7904,
+            "name": "Flor de kalipto",
+            "quantity": 5,
+            "defaultPrice": 1000,
+            "iconId": 35001,
+            "img": "/assets/icons/items/35001.webp"
           },
           {
             "id": 2543,
@@ -10984,7 +11045,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 26018,
-            "img": "https://api.dofusdb.fr/img/items/26018.png"
+            "img": "/assets/icons/items/26018.webp"
           }
         ]
       },
@@ -10995,7 +11056,7 @@ export const BYC_GENERATED_DB = [
         "level": 86,
         "type": "Bota",
         "iconId": 11386,
-        "img": "https://api.dofusdb.fr/img/items/11386.png",
+        "img": "/assets/icons/items/11386.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11005,7 +11066,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24520,
-            "img": "https://api.dofusdb.fr/img/items/24520.png"
+            "img": "/assets/icons/items/24520.webp"
           },
           {
             "id": 8402,
@@ -11013,7 +11074,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 51465,
-            "img": "https://api.dofusdb.fr/img/items/51465.png"
+            "img": "/assets/icons/items/51465.webp"
           },
           {
             "id": 8050,
@@ -11021,7 +11082,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 1000,
             "iconId": 59003,
-            "img": "https://api.dofusdb.fr/img/items/59003.png"
+            "img": "/assets/icons/items/59003.webp"
           },
           {
             "id": 8077,
@@ -11029,7 +11090,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 13,
             "defaultPrice": 1000,
             "iconId": 15724,
-            "img": "https://api.dofusdb.fr/img/items/15724.png"
+            "img": "/assets/icons/items/15724.webp"
           },
           {
             "id": 7904,
@@ -11037,7 +11098,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 35001,
-            "img": "https://api.dofusdb.fr/img/items/35001.png"
+            "img": "/assets/icons/items/35001.webp"
           },
           {
             "id": 12737,
@@ -11045,68 +11106,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
-          }
-        ]
-      },
-      {
-        "id": 33571,
-        "name": "Anillo de los Scalptaras",
-        "name_fr": "Bague des Scalptaras",
-        "level": 82,
-        "type": "Anillo",
-        "iconId": 9414,
-        "img": "https://api.dofusdb.fr/img/items/9414.png",
-        "defaultSalePrice": 150000,
-        "resourceQuantityNeeded": 1,
-        "recipeIngredients": [
-          {
-            "id": 32571,
-            "name": "Joya de los Scalptaras",
-            "quantity": 1,
-            "defaultPrice": 1000,
-            "iconId": 24520,
-            "img": "https://api.dofusdb.fr/img/items/24520.png"
-          },
-          {
-            "id": 8402,
-            "name": "Piedra de Trankitronko",
-            "quantity": 1,
-            "defaultPrice": 1000,
-            "iconId": 51465,
-            "img": "https://api.dofusdb.fr/img/items/51465.png"
-          },
-          {
-            "id": 8085,
-            "name": "Pelos de koalak forestal",
-            "quantity": 14,
-            "defaultPrice": 1000,
-            "iconId": 54004,
-            "img": "https://api.dofusdb.fr/img/items/54004.png"
-          },
-          {
-            "id": 8050,
-            "name": "Piel de koalak inmaduro",
-            "quantity": 12,
-            "defaultPrice": 1000,
-            "iconId": 59003,
-            "img": "https://api.dofusdb.fr/img/items/59003.png"
-          },
-          {
-            "id": 7904,
-            "name": "Flor de kalipto",
-            "quantity": 5,
-            "defaultPrice": 1000,
-            "iconId": 35001,
-            "img": "https://api.dofusdb.fr/img/items/35001.png"
-          },
-          {
-            "id": 749,
-            "name": "Bakelitita",
-            "quantity": 1,
-            "defaultPrice": 1000,
-            "iconId": 40487,
-            "img": "https://api.dofusdb.fr/img/items/40487.png"
+            "img": "/assets/icons/items/15290.webp"
           }
         ]
       }
@@ -11128,7 +11128,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Musha el Maldito",
       "name_fr": "Carte de Musha l'Oni",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -11137,7 +11137,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Musha 1/4",
         "name_fr": "Fragment de carte de Musha 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -11145,7 +11145,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Musha 2/4",
         "name_fr": "Fragment de carte de Musha 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -11153,7 +11153,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Musha 3/4",
         "name_fr": "Fragment de carte de Musha 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -11161,7 +11161,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Musha 4/4",
         "name_fr": "Fragment de carte de Musha 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       }
     ],
@@ -11170,7 +11170,7 @@ export const BYC_GENERATED_DB = [
       "name": "Globo ocular de Musha",
       "name_fr": "Globe oculaire de Musha",
       "iconId": 24521,
-      "img": "https://api.dofusdb.fr/img/items/24521.png",
+      "img": "/assets/icons/items/24521.webp",
       "type": "Ojo",
       "defaultPrice": 35000
     },
@@ -11182,7 +11182,7 @@ export const BYC_GENERATED_DB = [
         "level": 83,
         "type": "Sombrero",
         "iconId": 16893,
-        "img": "https://api.dofusdb.fr/img/items/16893.png",
+        "img": "/assets/icons/items/16893.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11192,7 +11192,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24521,
-            "img": "https://api.dofusdb.fr/img/items/24521.png"
+            "img": "/assets/icons/items/24521.webp"
           },
           {
             "id": 9388,
@@ -11200,7 +11200,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 36013,
-            "img": "https://api.dofusdb.fr/img/items/36013.png"
+            "img": "/assets/icons/items/36013.webp"
           },
           {
             "id": 15271,
@@ -11208,7 +11208,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 21264,
@@ -11216,7 +11216,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 55739,
-            "img": "https://api.dofusdb.fr/img/items/55739.png"
+            "img": "/assets/icons/items/55739.webp"
           },
           {
             "id": 16215,
@@ -11224,7 +11224,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 164064,
-            "img": "https://api.dofusdb.fr/img/items/164064.png"
+            "img": "/assets/icons/items/164064.webp"
           },
           {
             "id": 16217,
@@ -11232,7 +11232,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 1000,
             "iconId": 57661,
-            "img": "https://api.dofusdb.fr/img/items/57661.png"
+            "img": "/assets/icons/items/57661.webp"
           }
         ]
       },
@@ -11243,7 +11243,7 @@ export const BYC_GENERATED_DB = [
         "level": 85,
         "type": "Capa",
         "iconId": 17681,
-        "img": "https://api.dofusdb.fr/img/items/17681.png",
+        "img": "/assets/icons/items/17681.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11253,7 +11253,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24521,
-            "img": "https://api.dofusdb.fr/img/items/24521.png"
+            "img": "/assets/icons/items/24521.webp"
           },
           {
             "id": 9388,
@@ -11261,7 +11261,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 36013,
-            "img": "https://api.dofusdb.fr/img/items/36013.png"
+            "img": "/assets/icons/items/36013.webp"
           },
           {
             "id": 2543,
@@ -11269,7 +11269,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 26018,
-            "img": "https://api.dofusdb.fr/img/items/26018.png"
+            "img": "/assets/icons/items/26018.webp"
           },
           {
             "id": 18371,
@@ -11277,7 +11277,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 107738,
-            "img": "https://api.dofusdb.fr/img/items/107738.png"
+            "img": "/assets/icons/items/107738.webp"
           },
           {
             "id": 16215,
@@ -11285,7 +11285,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 164064,
-            "img": "https://api.dofusdb.fr/img/items/164064.png"
+            "img": "/assets/icons/items/164064.webp"
           },
           {
             "id": 16219,
@@ -11293,7 +11293,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 1000,
             "iconId": 164065,
-            "img": "https://api.dofusdb.fr/img/items/164065.png"
+            "img": "/assets/icons/items/164065.webp"
           }
         ]
       },
@@ -11304,7 +11304,7 @@ export const BYC_GENERATED_DB = [
         "level": 87,
         "type": "Escudo",
         "iconId": 82572,
-        "img": "https://api.dofusdb.fr/img/items/82572.png",
+        "img": "/assets/icons/items/82572.webp",
         "defaultSalePrice": 150000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11314,7 +11314,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24521,
-            "img": "https://api.dofusdb.fr/img/items/24521.png"
+            "img": "/assets/icons/items/24521.webp"
           },
           {
             "id": 9388,
@@ -11322,7 +11322,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 1000,
             "iconId": 36013,
-            "img": "https://api.dofusdb.fr/img/items/36013.png"
+            "img": "/assets/icons/items/36013.webp"
           },
           {
             "id": 12737,
@@ -11330,7 +11330,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           },
           {
             "id": 14468,
@@ -11338,7 +11338,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 54694,
-            "img": "https://api.dofusdb.fr/img/items/54694.png"
+            "img": "/assets/icons/items/54694.webp"
           },
           {
             "id": 16215,
@@ -11346,7 +11346,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 164064,
-            "img": "https://api.dofusdb.fr/img/items/164064.png"
+            "img": "/assets/icons/items/164064.webp"
           },
           {
             "id": 16220,
@@ -11354,7 +11354,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 12,
             "defaultPrice": 1000,
             "iconId": 109611,
-            "img": "https://api.dofusdb.fr/img/items/109611.png"
+            "img": "/assets/icons/items/109611.webp"
           }
         ]
       }
@@ -11376,7 +11376,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Simbadás",
       "name_fr": "Carte de Simbadas",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -11385,7 +11385,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Simbadás 1/4",
         "name_fr": "Fragment de carte de Simbadas 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -11393,7 +11393,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Simbadás 2/4",
         "name_fr": "Fragment de carte de Simbadas 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -11401,7 +11401,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Simbadás 3/4",
         "name_fr": "Fragment de carte de Simbadas 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -11409,7 +11409,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Simbadás 4/4",
         "name_fr": "Fragment de carte de Simbadas 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       }
     ],
@@ -11418,7 +11418,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pelo de Simbadás",
       "name_fr": "Poil de Simbadas",
       "iconId": 24525,
-      "img": "https://api.dofusdb.fr/img/items/24525.png",
+      "img": "/assets/icons/items/24525.webp",
       "type": "Pelo",
       "defaultPrice": 270000
     },
@@ -11430,7 +11430,7 @@ export const BYC_GENERATED_DB = [
         "level": 92,
         "type": "Amuleto",
         "iconId": 1341,
-        "img": "https://api.dofusdb.fr/img/items/1341.png",
+        "img": "/assets/icons/items/1341.webp",
         "defaultSalePrice": 1104000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11440,7 +11440,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24525,
-            "img": "https://api.dofusdb.fr/img/items/24525.png"
+            "img": "/assets/icons/items/24525.webp"
           },
           {
             "id": 1696,
@@ -11448,7 +11448,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15975,
-            "img": "https://api.dofusdb.fr/img/items/15975.png"
+            "img": "/assets/icons/items/15975.webp"
           },
           {
             "id": 6740,
@@ -11456,7 +11456,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15978,
-            "img": "https://api.dofusdb.fr/img/items/15978.png"
+            "img": "/assets/icons/items/15978.webp"
           },
           {
             "id": 1614,
@@ -11464,7 +11464,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 14,
             "defaultPrice": 10000,
             "iconId": 15983,
-            "img": "https://api.dofusdb.fr/img/items/15983.png"
+            "img": "/assets/icons/items/15983.webp"
           },
           {
             "id": 14468,
@@ -11472,7 +11472,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 54694,
-            "img": "https://api.dofusdb.fr/img/items/54694.png"
+            "img": "/assets/icons/items/54694.webp"
           },
           {
             "id": 14635,
@@ -11480,7 +11480,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 100,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           }
         ]
       },
@@ -11491,7 +11491,7 @@ export const BYC_GENERATED_DB = [
         "level": 94,
         "type": "Escudo",
         "iconId": 82578,
-        "img": "https://api.dofusdb.fr/img/items/82578.png",
+        "img": "/assets/icons/items/82578.webp",
         "defaultSalePrice": 1128000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11501,7 +11501,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24525,
-            "img": "https://api.dofusdb.fr/img/items/24525.png"
+            "img": "/assets/icons/items/24525.webp"
           },
           {
             "id": 1696,
@@ -11509,7 +11509,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15975,
-            "img": "https://api.dofusdb.fr/img/items/15975.png"
+            "img": "/assets/icons/items/15975.webp"
           },
           {
             "id": 1682,
@@ -11517,7 +11517,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 96542,
-            "img": "https://api.dofusdb.fr/img/items/96542.png"
+            "img": "/assets/icons/items/96542.webp"
           },
           {
             "id": 6739,
@@ -11525,7 +11525,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15981,
-            "img": "https://api.dofusdb.fr/img/items/15981.png"
+            "img": "/assets/icons/items/15981.webp"
           },
           {
             "id": 18371,
@@ -11533,7 +11533,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 107738,
-            "img": "https://api.dofusdb.fr/img/items/107738.png"
+            "img": "/assets/icons/items/107738.webp"
           },
           {
             "id": 750,
@@ -11541,7 +11541,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40664,
-            "img": "https://api.dofusdb.fr/img/items/40664.png"
+            "img": "/assets/icons/items/40664.webp"
           }
         ]
       },
@@ -11552,7 +11552,7 @@ export const BYC_GENERATED_DB = [
         "level": 96,
         "type": "Anillo",
         "iconId": 9416,
-        "img": "https://api.dofusdb.fr/img/items/9416.png",
+        "img": "/assets/icons/items/9416.webp",
         "defaultSalePrice": 1152000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11562,7 +11562,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24525,
-            "img": "https://api.dofusdb.fr/img/items/24525.png"
+            "img": "/assets/icons/items/24525.webp"
           },
           {
             "id": 1696,
@@ -11570,7 +11570,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15975,
-            "img": "https://api.dofusdb.fr/img/items/15975.png"
+            "img": "/assets/icons/items/15975.webp"
           },
           {
             "id": 2281,
@@ -11578,7 +11578,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15982,
-            "img": "https://api.dofusdb.fr/img/items/15982.png"
+            "img": "/assets/icons/items/15982.webp"
           },
           {
             "id": 1671,
@@ -11586,7 +11586,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 34550,
-            "img": "https://api.dofusdb.fr/img/items/34550.png"
+            "img": "/assets/icons/items/34550.webp"
           },
           {
             "id": 2621,
@@ -11594,7 +11594,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15606,
-            "img": "https://api.dofusdb.fr/img/items/15606.png"
+            "img": "/assets/icons/items/15606.webp"
           },
           {
             "id": 12737,
@@ -11602,7 +11602,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           }
         ]
       }
@@ -11624,7 +11624,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Rok Gnorok",
       "name_fr": "Carte de Rok Gnorok",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -11633,7 +11633,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Rok Gnorok 1/4",
         "name_fr": "Fragment de carte de Rok Gnorok 1/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -11641,7 +11641,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Rok Gnorok 2/4",
         "name_fr": "Fragment de carte de Rok Gnorok 2/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -11649,7 +11649,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Rok Gnorok 3/4",
         "name_fr": "Fragment de carte de Rok Gnorok 3/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -11657,7 +11657,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Rok Gnorok 4/4",
         "name_fr": "Fragment de carte de Rok Gnorok 4/4",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       }
     ],
@@ -11666,7 +11666,7 @@ export const BYC_GENERATED_DB = [
       "name": "Diente de oro de Rok Gnorok",
       "name_fr": "Dent en or de Rok Gnorok",
       "iconId": 24522,
-      "img": "https://api.dofusdb.fr/img/items/24522.png",
+      "img": "/assets/icons/items/24522.webp",
       "type": "Hueso",
       "defaultPrice": 270000
     },
@@ -11678,7 +11678,7 @@ export const BYC_GENERATED_DB = [
         "level": 94,
         "type": "Amuleto",
         "iconId": 1339,
-        "img": "https://api.dofusdb.fr/img/items/1339.png",
+        "img": "/assets/icons/items/1339.webp",
         "defaultSalePrice": 1128000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11688,7 +11688,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24522,
-            "img": "https://api.dofusdb.fr/img/items/24522.png"
+            "img": "/assets/icons/items/24522.webp"
           },
           {
             "id": 8402,
@@ -11696,7 +11696,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51465,
-            "img": "https://api.dofusdb.fr/img/items/51465.png"
+            "img": "/assets/icons/items/51465.webp"
           },
           {
             "id": 14635,
@@ -11704,7 +11704,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 100,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 8394,
@@ -11712,7 +11712,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51464,
-            "img": "https://api.dofusdb.fr/img/items/51464.png"
+            "img": "/assets/icons/items/51464.webp"
           },
           {
             "id": 8050,
@@ -11720,7 +11720,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 14,
             "defaultPrice": 10000,
             "iconId": 59003,
-            "img": "https://api.dofusdb.fr/img/items/59003.png"
+            "img": "/assets/icons/items/59003.webp"
           },
           {
             "id": 8083,
@@ -11728,7 +11728,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 13,
             "defaultPrice": 10000,
             "iconId": 47010,
-            "img": "https://api.dofusdb.fr/img/items/47010.png"
+            "img": "/assets/icons/items/47010.webp"
           }
         ]
       },
@@ -11739,7 +11739,7 @@ export const BYC_GENERATED_DB = [
         "level": 96,
         "type": "Martillo",
         "iconId": 7751,
-        "img": "https://api.dofusdb.fr/img/items/7751.png",
+        "img": "/assets/icons/items/7751.webp",
         "defaultSalePrice": 1152000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11749,7 +11749,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24522,
-            "img": "https://api.dofusdb.fr/img/items/24522.png"
+            "img": "/assets/icons/items/24522.webp"
           },
           {
             "id": 8402,
@@ -11757,7 +11757,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51465,
-            "img": "https://api.dofusdb.fr/img/items/51465.png"
+            "img": "/assets/icons/items/51465.webp"
           },
           {
             "id": 12737,
@@ -11765,7 +11765,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15290,
-            "img": "https://api.dofusdb.fr/img/items/15290.png"
+            "img": "/assets/icons/items/15290.webp"
           },
           {
             "id": 8394,
@@ -11773,7 +11773,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51464,
-            "img": "https://api.dofusdb.fr/img/items/51464.png"
+            "img": "/assets/icons/items/51464.webp"
           },
           {
             "id": 8075,
@@ -11781,7 +11781,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15722,
-            "img": "https://api.dofusdb.fr/img/items/15722.png"
+            "img": "/assets/icons/items/15722.webp"
           },
           {
             "id": 8084,
@@ -11789,7 +11789,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 13,
             "defaultPrice": 10000,
             "iconId": 59008,
-            "img": "https://api.dofusdb.fr/img/items/59008.png"
+            "img": "/assets/icons/items/59008.webp"
           }
         ]
       },
@@ -11800,7 +11800,7 @@ export const BYC_GENERATED_DB = [
         "level": 98,
         "type": "Escudo",
         "iconId": 82573,
-        "img": "https://api.dofusdb.fr/img/items/82573.png",
+        "img": "/assets/icons/items/82573.webp",
         "defaultSalePrice": 1176000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11810,7 +11810,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24522,
-            "img": "https://api.dofusdb.fr/img/items/24522.png"
+            "img": "/assets/icons/items/24522.webp"
           },
           {
             "id": 8402,
@@ -11818,7 +11818,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51465,
-            "img": "https://api.dofusdb.fr/img/items/51465.png"
+            "img": "/assets/icons/items/51465.webp"
           },
           {
             "id": 750,
@@ -11826,7 +11826,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40664,
-            "img": "https://api.dofusdb.fr/img/items/40664.png"
+            "img": "/assets/icons/items/40664.webp"
           },
           {
             "id": 8394,
@@ -11834,7 +11834,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 51464,
-            "img": "https://api.dofusdb.fr/img/items/51464.png"
+            "img": "/assets/icons/items/51464.webp"
           },
           {
             "id": 8084,
@@ -11842,7 +11842,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 14,
             "defaultPrice": 10000,
             "iconId": 59008,
-            "img": "https://api.dofusdb.fr/img/items/59008.png"
+            "img": "/assets/icons/items/59008.webp"
           },
           {
             "id": 8083,
@@ -11850,7 +11850,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 14,
             "defaultPrice": 10000,
             "iconId": 47010,
-            "img": "https://api.dofusdb.fr/img/items/47010.png"
+            "img": "/assets/icons/items/47010.webp"
           }
         ]
       }
@@ -11872,7 +11872,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Carlita de La Guerfeld",
       "name_fr": "Carte de Carlita de l'Aguerfelde",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 200000
     },
     "fragments": [
@@ -11881,7 +11881,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Carlita 1/5",
         "name_fr": "Fragment de carte de Carlita 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -11889,7 +11889,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Carlita 2/5",
         "name_fr": "Fragment de carte de Carlita 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       },
       {
@@ -11897,7 +11897,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Carlita 3/5",
         "name_fr": "Fragment de carte de Carlita 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 31500
       },
       {
@@ -11905,7 +11905,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Carlita 4/5",
         "name_fr": "Fragment de carte de Carlita 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 25500
       },
       {
@@ -11913,7 +11913,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Carlita 5/5",
         "name_fr": "Fragment de carte de Carlita 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 28500
       }
     ],
@@ -11922,7 +11922,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pólvora de Carlita",
       "name_fr": "Poudre à canon de Carlita",
       "iconId": 24523,
-      "img": "https://api.dofusdb.fr/img/items/24523.png",
+      "img": "/assets/icons/items/24523.webp",
       "type": "Polvo",
       "defaultPrice": 50000
     },
@@ -11934,7 +11934,7 @@ export const BYC_GENERATED_DB = [
         "level": 102,
         "type": "Sombrero",
         "iconId": 16894,
-        "img": "https://api.dofusdb.fr/img/items/16894.png",
+        "img": "/assets/icons/items/16894.webp",
         "defaultSalePrice": 500000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -11944,7 +11944,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24523,
-            "img": "https://api.dofusdb.fr/img/items/24523.png"
+            "img": "/assets/icons/items/24523.webp"
           },
           {
             "id": 2806,
@@ -11952,7 +11952,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15651,
-            "img": "https://api.dofusdb.fr/img/items/15651.png"
+            "img": "/assets/icons/items/15651.webp"
           },
           {
             "id": 2581,
@@ -11960,7 +11960,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 1000,
             "iconId": 47587,
-            "img": "https://api.dofusdb.fr/img/items/47587.png"
+            "img": "/assets/icons/items/47587.webp"
           },
           {
             "id": 12738,
@@ -11968,7 +11968,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 15271,
@@ -11976,7 +11976,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 1000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 8396,
@@ -11984,7 +11984,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 15752,
-            "img": "https://api.dofusdb.fr/img/items/15752.png"
+            "img": "/assets/icons/items/15752.webp"
           },
           {
             "id": 291,
@@ -11992,7 +11992,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 1000,
             "iconId": 54008,
-            "img": "https://api.dofusdb.fr/img/items/54008.png"
+            "img": "/assets/icons/items/54008.webp"
           }
         ]
       },
@@ -12003,7 +12003,7 @@ export const BYC_GENERATED_DB = [
         "level": 104,
         "type": "Cinturón",
         "iconId": 10368,
-        "img": "https://api.dofusdb.fr/img/items/10368.png",
+        "img": "/assets/icons/items/10368.webp",
         "defaultSalePrice": 500000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12013,7 +12013,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24523,
-            "img": "https://api.dofusdb.fr/img/items/24523.png"
+            "img": "/assets/icons/items/24523.webp"
           },
           {
             "id": 2806,
@@ -12021,7 +12021,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15651,
-            "img": "https://api.dofusdb.fr/img/items/15651.png"
+            "img": "/assets/icons/items/15651.webp"
           },
           {
             "id": 2581,
@@ -12029,7 +12029,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 1000,
             "iconId": 47587,
-            "img": "https://api.dofusdb.fr/img/items/47587.png"
+            "img": "/assets/icons/items/47587.webp"
           },
           {
             "id": 750,
@@ -12037,7 +12037,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 40664,
-            "img": "https://api.dofusdb.fr/img/items/40664.png"
+            "img": "/assets/icons/items/40664.webp"
           },
           {
             "id": 33515,
@@ -12045,7 +12045,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           },
           {
             "id": 439,
@@ -12053,7 +12053,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 16,
             "defaultPrice": 1000,
             "iconId": 47106,
-            "img": "https://api.dofusdb.fr/img/items/47106.png"
+            "img": "/assets/icons/items/47106.webp"
           },
           {
             "id": 292,
@@ -12061,7 +12061,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 1000,
             "iconId": 15010,
-            "img": "https://api.dofusdb.fr/img/items/15010.png"
+            "img": "/assets/icons/items/15010.webp"
           }
         ]
       },
@@ -12072,7 +12072,7 @@ export const BYC_GENERATED_DB = [
         "level": 106,
         "type": "Martillo",
         "iconId": 183016,
-        "img": "https://api.dofusdb.fr/img/items/183016.png",
+        "img": "/assets/icons/items/183016.webp",
         "defaultSalePrice": 500000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12082,7 +12082,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 24523,
-            "img": "https://api.dofusdb.fr/img/items/24523.png"
+            "img": "/assets/icons/items/24523.webp"
           },
           {
             "id": 2806,
@@ -12090,7 +12090,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 1000,
             "iconId": 15651,
-            "img": "https://api.dofusdb.fr/img/items/15651.png"
+            "img": "/assets/icons/items/15651.webp"
           },
           {
             "id": 2581,
@@ -12098,7 +12098,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 1000,
             "iconId": 47587,
-            "img": "https://api.dofusdb.fr/img/items/47587.png"
+            "img": "/assets/icons/items/47587.webp"
           },
           {
             "id": 14635,
@@ -12106,7 +12106,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 150,
             "defaultPrice": 1000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 12744,
@@ -12114,7 +12114,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 12728,
-            "img": "https://api.dofusdb.fr/img/items/12728.png"
+            "img": "/assets/icons/items/12728.webp"
           },
           {
             "id": 2575,
@@ -12122,7 +12122,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 1000,
             "iconId": 15581,
-            "img": "https://api.dofusdb.fr/img/items/15581.png"
+            "img": "/assets/icons/items/15581.webp"
           },
           {
             "id": 2578,
@@ -12130,7 +12130,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 19,
             "defaultPrice": 1000,
             "iconId": 109584,
-            "img": "https://api.dofusdb.fr/img/items/109584.png"
+            "img": "/assets/icons/items/109584.webp"
           }
         ]
       }
@@ -12152,7 +12152,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Naganita",
       "name_fr": "Carte de Naganita",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 238494
     },
     "fragments": [
@@ -12161,7 +12161,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Naganita 1/5",
         "name_fr": "Fragment de carte de Naganita 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 83894
       },
       {
@@ -12169,7 +12169,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Naganita 2/5",
         "name_fr": "Fragment de carte de Naganita 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 33989
       },
       {
@@ -12177,7 +12177,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Naganita 3/5",
         "name_fr": "Fragment de carte de Naganita 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 22990
       },
       {
@@ -12185,7 +12185,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Naganita 4/5",
         "name_fr": "Fragment de carte de Naganita 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 44980
       },
       {
@@ -12193,7 +12193,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Naganita 5/5",
         "name_fr": "Fragment de carte de Naganita 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 3790
       }
     ],
@@ -12202,7 +12202,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pelo de Naganita",
       "name_fr": "Cheveux de Naganita",
       "iconId": 54017,
-      "img": "https://api.dofusdb.fr/img/items/54017.png",
+      "img": "/assets/icons/items/54017.webp",
       "type": "Pelo",
       "defaultPrice": 190795
     },
@@ -12214,7 +12214,7 @@ export const BYC_GENERATED_DB = [
         "level": 105,
         "type": "Capa",
         "iconId": 17679,
-        "img": "https://api.dofusdb.fr/img/items/17679.png",
+        "img": "/assets/icons/items/17679.webp",
         "defaultSalePrice": 300000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12224,7 +12224,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54017,
-            "img": "https://api.dofusdb.fr/img/items/54017.png"
+            "img": "/assets/icons/items/54017.webp"
           },
           {
             "id": 14517,
@@ -12232,7 +12232,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164026,
-            "img": "https://api.dofusdb.fr/img/items/164026.png"
+            "img": "/assets/icons/items/164026.webp"
           },
           {
             "id": 12738,
@@ -12240,15 +12240,15 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 17864,
             "name": "Ámbar de mulagua",
             "quantity": 2,
             "defaultPrice": 10000,
-            "iconId": 164094,
-            "img": "https://api.dofusdb.fr/img/items/164094.png"
+            "iconId": 50005,
+            "img": "/assets/icons/items/50005.webp"
           },
           {
             "id": 14515,
@@ -12256,7 +12256,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 47829,
-            "img": "https://api.dofusdb.fr/img/items/47829.png"
+            "img": "/assets/icons/items/47829.webp"
           },
           {
             "id": 14510,
@@ -12264,7 +12264,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 16,
             "defaultPrice": 10000,
             "iconId": 103720,
-            "img": "https://api.dofusdb.fr/img/items/103720.png"
+            "img": "/assets/icons/items/103720.webp"
           },
           {
             "id": 2645,
@@ -12272,7 +12272,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15620,
-            "img": "https://api.dofusdb.fr/img/items/15620.png"
+            "img": "/assets/icons/items/15620.webp"
           }
         ]
       },
@@ -12283,7 +12283,7 @@ export const BYC_GENERATED_DB = [
         "level": 107,
         "type": "Amuleto",
         "iconId": 1338,
-        "img": "https://api.dofusdb.fr/img/items/1338.png",
+        "img": "/assets/icons/items/1338.webp",
         "defaultSalePrice": 300000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12293,7 +12293,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54017,
-            "img": "https://api.dofusdb.fr/img/items/54017.png"
+            "img": "/assets/icons/items/54017.webp"
           },
           {
             "id": 14517,
@@ -12301,7 +12301,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164026,
-            "img": "https://api.dofusdb.fr/img/items/164026.png"
+            "img": "/assets/icons/items/164026.webp"
           },
           {
             "id": 15271,
@@ -12309,7 +12309,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 12744,
@@ -12317,7 +12317,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12728,
-            "img": "https://api.dofusdb.fr/img/items/12728.png"
+            "img": "/assets/icons/items/12728.webp"
           },
           {
             "id": 14512,
@@ -12325,7 +12325,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 10000,
             "iconId": 53658,
-            "img": "https://api.dofusdb.fr/img/items/53658.png"
+            "img": "/assets/icons/items/53658.webp"
           },
           {
             "id": 14509,
@@ -12333,7 +12333,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 106639,
-            "img": "https://api.dofusdb.fr/img/items/106639.png"
+            "img": "/assets/icons/items/106639.webp"
           },
           {
             "id": 14513,
@@ -12341,7 +12341,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 38682,
-            "img": "https://api.dofusdb.fr/img/items/38682.png"
+            "img": "/assets/icons/items/38682.webp"
           }
         ]
       },
@@ -12352,7 +12352,7 @@ export const BYC_GENERATED_DB = [
         "level": 109,
         "type": "Lanza",
         "iconId": 183015,
-        "img": "https://api.dofusdb.fr/img/items/183015.png",
+        "img": "/assets/icons/items/183015.webp",
         "defaultSalePrice": 300000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12362,7 +12362,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 54017,
-            "img": "https://api.dofusdb.fr/img/items/54017.png"
+            "img": "/assets/icons/items/54017.webp"
           },
           {
             "id": 14517,
@@ -12370,7 +12370,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 164026,
-            "img": "https://api.dofusdb.fr/img/items/164026.png"
+            "img": "/assets/icons/items/164026.webp"
           },
           {
             "id": 750,
@@ -12378,7 +12378,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40664,
-            "img": "https://api.dofusdb.fr/img/items/40664.png"
+            "img": "/assets/icons/items/40664.webp"
           },
           {
             "id": 14635,
@@ -12386,7 +12386,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 150,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 14511,
@@ -12394,7 +12394,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 15838,
-            "img": "https://api.dofusdb.fr/img/items/15838.png"
+            "img": "/assets/icons/items/15838.webp"
           },
           {
             "id": 14516,
@@ -12402,7 +12402,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 19,
             "defaultPrice": 10000,
             "iconId": 106638,
-            "img": "https://api.dofusdb.fr/img/items/106638.png"
+            "img": "/assets/icons/items/106638.webp"
           },
           {
             "id": 14514,
@@ -12410,7 +12410,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 10000,
             "iconId": 47830,
-            "img": "https://api.dofusdb.fr/img/items/47830.png"
+            "img": "/assets/icons/items/47830.webp"
           }
         ]
       }
@@ -12431,7 +12431,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Kosakepika",
       "name_fr": "Carte de Trukipik",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 419989
     },
     "fragments": [
@@ -12440,7 +12440,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kosakepika 1/5",
         "name_fr": "Fragment de carte de Trukipik 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 37994
       },
       {
@@ -12448,7 +12448,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kosakepika 2/5",
         "name_fr": "Fragment de carte de Trukipik 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 74999
       },
       {
@@ -12456,7 +12456,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kosakepika 3/5",
         "name_fr": "Fragment de carte de Trukipik 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 99991
       },
       {
@@ -12464,7 +12464,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kosakepika 4/5",
         "name_fr": "Fragment de carte de Trukipik 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 44997
       },
       {
@@ -12472,7 +12472,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Kosakepika 5/5",
         "name_fr": "Fragment de carte de Trukipik 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 6500
       }
     ],
@@ -12481,7 +12481,7 @@ export const BYC_GENERATED_DB = [
       "name": "Pincho de Kosakepika",
       "name_fr": "Pic de Trukipik",
       "iconId": 36665,
-      "img": "https://api.dofusdb.fr/img/items/36665.png",
+      "img": "/assets/icons/items/36665.webp",
       "type": "Recurso variado",
       "defaultPrice": 335991
     },
@@ -12493,7 +12493,7 @@ export const BYC_GENERATED_DB = [
         "level": 102,
         "type": "Sombrero",
         "iconId": 16895,
-        "img": "https://api.dofusdb.fr/img/items/16895.png",
+        "img": "/assets/icons/items/16895.webp",
         "defaultSalePrice": 300000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12503,7 +12503,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 36665,
-            "img": "https://api.dofusdb.fr/img/items/36665.png"
+            "img": "/assets/icons/items/36665.webp"
           },
           {
             "id": 8384,
@@ -12511,7 +12511,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55722,
-            "img": "https://api.dofusdb.fr/img/items/55722.png"
+            "img": "/assets/icons/items/55722.webp"
           },
           {
             "id": 1018,
@@ -12519,7 +12519,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15171,
-            "img": "https://api.dofusdb.fr/img/items/15171.png"
+            "img": "/assets/icons/items/15171.webp"
           },
           {
             "id": 21268,
@@ -12527,7 +12527,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47870,
-            "img": "https://api.dofusdb.fr/img/items/47870.png"
+            "img": "/assets/icons/items/47870.webp"
           },
           {
             "id": 12738,
@@ -12535,7 +12535,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 33515,
@@ -12543,7 +12543,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15295,
-            "img": "https://api.dofusdb.fr/img/items/15295.png"
+            "img": "/assets/icons/items/15295.webp"
           },
           {
             "id": 2605,
@@ -12551,7 +12551,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 10000,
             "iconId": 53662,
-            "img": "https://api.dofusdb.fr/img/items/53662.png"
+            "img": "/assets/icons/items/53662.webp"
           }
         ]
       },
@@ -12562,7 +12562,7 @@ export const BYC_GENERATED_DB = [
         "level": 104,
         "type": "Martillo",
         "iconId": 7752,
-        "img": "https://api.dofusdb.fr/img/items/7752.png",
+        "img": "/assets/icons/items/7752.webp",
         "defaultSalePrice": 300000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12572,7 +12572,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 36665,
-            "img": "https://api.dofusdb.fr/img/items/36665.png"
+            "img": "/assets/icons/items/36665.webp"
           },
           {
             "id": 8384,
@@ -12580,7 +12580,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55722,
-            "img": "https://api.dofusdb.fr/img/items/55722.png"
+            "img": "/assets/icons/items/55722.webp"
           },
           {
             "id": 1018,
@@ -12588,7 +12588,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15171,
-            "img": "https://api.dofusdb.fr/img/items/15171.png"
+            "img": "/assets/icons/items/15171.webp"
           },
           {
             "id": 2577,
@@ -12596,7 +12596,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15583,
-            "img": "https://api.dofusdb.fr/img/items/15583.png"
+            "img": "/assets/icons/items/15583.webp"
           },
           {
             "id": 750,
@@ -12604,7 +12604,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40664,
-            "img": "https://api.dofusdb.fr/img/items/40664.png"
+            "img": "/assets/icons/items/40664.webp"
           },
           {
             "id": 14635,
@@ -12612,7 +12612,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 150,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 2253,
@@ -12620,7 +12620,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 10000,
             "iconId": 35420,
-            "img": "https://api.dofusdb.fr/img/items/35420.png"
+            "img": "/assets/icons/items/35420.webp"
           }
         ]
       },
@@ -12631,7 +12631,7 @@ export const BYC_GENERATED_DB = [
         "level": 106,
         "type": "Escudo",
         "iconId": 82574,
-        "img": "https://api.dofusdb.fr/img/items/82574.png",
+        "img": "/assets/icons/items/82574.webp",
         "defaultSalePrice": 300000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12641,7 +12641,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 36665,
-            "img": "https://api.dofusdb.fr/img/items/36665.png"
+            "img": "/assets/icons/items/36665.webp"
           },
           {
             "id": 8384,
@@ -12649,7 +12649,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55722,
-            "img": "https://api.dofusdb.fr/img/items/55722.png"
+            "img": "/assets/icons/items/55722.webp"
           },
           {
             "id": 1018,
@@ -12657,7 +12657,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15171,
-            "img": "https://api.dofusdb.fr/img/items/15171.png"
+            "img": "/assets/icons/items/15171.webp"
           },
           {
             "id": 2645,
@@ -12665,7 +12665,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15620,
-            "img": "https://api.dofusdb.fr/img/items/15620.png"
+            "img": "/assets/icons/items/15620.webp"
           },
           {
             "id": 12744,
@@ -12673,7 +12673,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12728,
-            "img": "https://api.dofusdb.fr/img/items/12728.png"
+            "img": "/assets/icons/items/12728.webp"
           },
           {
             "id": 15271,
@@ -12681,7 +12681,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 2607,
@@ -12689,7 +12689,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 17,
             "defaultPrice": 10000,
             "iconId": 15600,
-            "img": "https://api.dofusdb.fr/img/items/15600.png"
+            "img": "/assets/icons/items/15600.webp"
           }
         ]
       }
@@ -12710,7 +12710,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Nenúflor Deloto",
       "name_fr": "Carte de Nenufor Tilotus",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 481000
     },
     "fragments": [
@@ -12719,7 +12719,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nenúflor 1/5",
         "name_fr": "Fragment de carte de Nenufor 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 98000
       },
       {
@@ -12727,7 +12727,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nenúflor 2/5",
         "name_fr": "Fragment de carte de Nenufor 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 64894
       },
       {
@@ -12735,7 +12735,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nenúflor 3/5",
         "name_fr": "Fragment de carte de Nenufor 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 52998
       },
       {
@@ -12743,7 +12743,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nenúflor 4/5",
         "name_fr": "Fragment de carte de Nenufor 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 8950
       },
       {
@@ -12751,7 +12751,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Nenúflor 5/5",
         "name_fr": "Fragment de carte de Nenufor 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 5162
       }
     ],
@@ -12760,7 +12760,7 @@ export const BYC_GENERATED_DB = [
       "name": "Flor de Nenúflor Deloto",
       "name_fr": "Fleur de Nenufor Tilotus",
       "iconId": 35014,
-      "img": "https://api.dofusdb.fr/img/items/35014.png",
+      "img": "/assets/icons/items/35014.webp",
       "type": "Flor",
       "defaultPrice": 384800
     },
@@ -12772,7 +12772,7 @@ export const BYC_GENERATED_DB = [
         "level": 125,
         "type": "Sombrero",
         "iconId": 16897,
-        "img": "https://api.dofusdb.fr/img/items/16897.png",
+        "img": "/assets/icons/items/16897.webp",
         "defaultSalePrice": 360000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12782,7 +12782,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 35014,
-            "img": "https://api.dofusdb.fr/img/items/35014.png"
+            "img": "/assets/icons/items/35014.webp"
           },
           {
             "id": 8798,
@@ -12790,7 +12790,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65001,
-            "img": "https://api.dofusdb.fr/img/items/65001.png"
+            "img": "/assets/icons/items/65001.webp"
           },
           {
             "id": 8486,
@@ -12798,7 +12798,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 165028,
-            "img": "https://api.dofusdb.fr/img/items/165028.png"
+            "img": "/assets/icons/items/165028.webp"
           },
           {
             "id": 16212,
@@ -12806,7 +12806,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12748,
-            "img": "https://api.dofusdb.fr/img/items/12748.png"
+            "img": "/assets/icons/items/12748.webp"
           },
           {
             "id": 12738,
@@ -12814,7 +12814,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 8801,
@@ -12822,7 +12822,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 55018,
-            "img": "https://api.dofusdb.fr/img/items/55018.png"
+            "img": "/assets/icons/items/55018.webp"
           },
           {
             "id": 8807,
@@ -12830,7 +12830,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15758,
-            "img": "https://api.dofusdb.fr/img/items/15758.png"
+            "img": "/assets/icons/items/15758.webp"
           },
           {
             "id": 13498,
@@ -12838,7 +12838,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 23,
             "defaultPrice": 10000,
             "iconId": 47698,
-            "img": "https://api.dofusdb.fr/img/items/47698.png"
+            "img": "/assets/icons/items/47698.webp"
           }
         ]
       },
@@ -12849,7 +12849,7 @@ export const BYC_GENERATED_DB = [
         "level": 127,
         "type": "Escudo",
         "iconId": 82576,
-        "img": "https://api.dofusdb.fr/img/items/82576.png",
+        "img": "/assets/icons/items/82576.webp",
         "defaultSalePrice": 360000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12859,7 +12859,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 35014,
-            "img": "https://api.dofusdb.fr/img/items/35014.png"
+            "img": "/assets/icons/items/35014.webp"
           },
           {
             "id": 8798,
@@ -12867,7 +12867,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65001,
-            "img": "https://api.dofusdb.fr/img/items/65001.png"
+            "img": "/assets/icons/items/65001.webp"
           },
           {
             "id": 840,
@@ -12875,7 +12875,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 54201,
-            "img": "https://api.dofusdb.fr/img/items/54201.png"
+            "img": "/assets/icons/items/54201.webp"
           },
           {
             "id": 16212,
@@ -12883,7 +12883,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12748,
-            "img": "https://api.dofusdb.fr/img/items/12748.png"
+            "img": "/assets/icons/items/12748.webp"
           },
           {
             "id": 14635,
@@ -12891,7 +12891,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 150,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 8801,
@@ -12899,7 +12899,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 55018,
-            "img": "https://api.dofusdb.fr/img/items/55018.png"
+            "img": "/assets/icons/items/55018.webp"
           },
           {
             "id": 8810,
@@ -12907,7 +12907,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 15760,
-            "img": "https://api.dofusdb.fr/img/items/15760.png"
+            "img": "/assets/icons/items/15760.webp"
           },
           {
             "id": 13490,
@@ -12915,7 +12915,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 24,
             "defaultPrice": 10000,
             "iconId": 15093,
-            "img": "https://api.dofusdb.fr/img/items/15093.png"
+            "img": "/assets/icons/items/15093.webp"
           }
         ]
       },
@@ -12926,7 +12926,7 @@ export const BYC_GENERATED_DB = [
         "level": 129,
         "type": "Guadaña",
         "iconId": 22017,
-        "img": "https://api.dofusdb.fr/img/items/22017.png",
+        "img": "/assets/icons/items/22017.webp",
         "defaultSalePrice": 360000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -12936,7 +12936,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 35014,
-            "img": "https://api.dofusdb.fr/img/items/35014.png"
+            "img": "/assets/icons/items/35014.webp"
           },
           {
             "id": 8798,
@@ -12944,7 +12944,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 65001,
-            "img": "https://api.dofusdb.fr/img/items/65001.png"
+            "img": "/assets/icons/items/65001.webp"
           },
           {
             "id": 11221,
@@ -12952,7 +12952,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 57213,
-            "img": "https://api.dofusdb.fr/img/items/57213.png"
+            "img": "/assets/icons/items/57213.webp"
           },
           {
             "id": 16212,
@@ -12960,7 +12960,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12748,
-            "img": "https://api.dofusdb.fr/img/items/12748.png"
+            "img": "/assets/icons/items/12748.webp"
           },
           {
             "id": 15271,
@@ -12968,7 +12968,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 8801,
@@ -12976,7 +12976,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 55018,
-            "img": "https://api.dofusdb.fr/img/items/55018.png"
+            "img": "/assets/icons/items/55018.webp"
           },
           {
             "id": 8811,
@@ -12984,7 +12984,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15761,
-            "img": "https://api.dofusdb.fr/img/items/15761.png"
+            "img": "/assets/icons/items/15761.webp"
           },
           {
             "id": 13732,
@@ -12992,7 +12992,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 25,
             "defaultPrice": 10000,
             "iconId": 15817,
-            "img": "https://api.dofusdb.fr/img/items/15817.png"
+            "img": "/assets/icons/items/15817.webp"
           }
         ]
       }
@@ -13013,7 +13013,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Noai Aludem",
       "name_fr": "Carte de Padgref Demoël",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 450000
     },
     "fragments": [
@@ -13022,7 +13022,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Noai 1/5",
         "name_fr": "Fragment de carte de Padgref 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 225893
       },
       {
@@ -13030,7 +13030,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Noai 2/5",
         "name_fr": "Fragment de carte de Padgref 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 67883
       },
       {
@@ -13038,7 +13038,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Noai 3/5",
         "name_fr": "Fragment de carte de Padgref 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 168887
       },
       {
@@ -13046,7 +13046,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Noai 4/5",
         "name_fr": "Fragment de carte de Padgref 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 12600
       },
       {
@@ -13054,7 +13054,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Noai 5/5",
         "name_fr": "Fragment de carte de Padgref 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 6468
       }
     ],
@@ -13063,7 +13063,7 @@ export const BYC_GENERATED_DB = [
       "name": "Médula de Aludem",
       "name_fr": "Moelle de Demoël",
       "iconId": 24524,
-      "img": "https://api.dofusdb.fr/img/items/24524.png",
+      "img": "/assets/icons/items/24524.webp",
       "type": "Hueso",
       "defaultPrice": 360000
     },
@@ -13075,7 +13075,7 @@ export const BYC_GENERATED_DB = [
         "level": 135,
         "type": "Cinturón",
         "iconId": 10369,
-        "img": "https://api.dofusdb.fr/img/items/10369.png",
+        "img": "/assets/icons/items/10369.webp",
         "defaultSalePrice": 390000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13085,7 +13085,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24524,
-            "img": "https://api.dofusdb.fr/img/items/24524.png"
+            "img": "/assets/icons/items/24524.webp"
           },
           {
             "id": 15065,
@@ -13093,7 +13093,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164038,
-            "img": "https://api.dofusdb.fr/img/items/164038.png"
+            "img": "/assets/icons/items/164038.webp"
           },
           {
             "id": 7386,
@@ -13101,7 +13101,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 164679,
-            "img": "https://api.dofusdb.fr/img/items/164679.png"
+            "img": "/assets/icons/items/164679.webp"
           },
           {
             "id": 12738,
@@ -13109,7 +13109,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 12733,
@@ -13117,7 +13117,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 12726,
-            "img": "https://api.dofusdb.fr/img/items/12726.png"
+            "img": "/assets/icons/items/12726.webp"
           },
           {
             "id": 2562,
@@ -13125,7 +13125,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 56572,
-            "img": "https://api.dofusdb.fr/img/items/56572.png"
+            "img": "/assets/icons/items/56572.webp"
           },
           {
             "id": 1694,
@@ -13133,7 +13133,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 57027,
-            "img": "https://api.dofusdb.fr/img/items/57027.png"
+            "img": "/assets/icons/items/57027.webp"
           },
           {
             "id": 2560,
@@ -13141,7 +13141,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15570,
-            "img": "https://api.dofusdb.fr/img/items/15570.png"
+            "img": "/assets/icons/items/15570.webp"
           }
         ]
       },
@@ -13152,7 +13152,7 @@ export const BYC_GENERATED_DB = [
         "level": 137,
         "type": "Escudo",
         "iconId": 82577,
-        "img": "https://api.dofusdb.fr/img/items/82577.png",
+        "img": "/assets/icons/items/82577.webp",
         "defaultSalePrice": 390000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13162,7 +13162,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24524,
-            "img": "https://api.dofusdb.fr/img/items/24524.png"
+            "img": "/assets/icons/items/24524.webp"
           },
           {
             "id": 15065,
@@ -13170,7 +13170,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164038,
-            "img": "https://api.dofusdb.fr/img/items/164038.png"
+            "img": "/assets/icons/items/164038.webp"
           },
           {
             "id": 8399,
@@ -13178,7 +13178,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 164657,
-            "img": "https://api.dofusdb.fr/img/items/164657.png"
+            "img": "/assets/icons/items/164657.webp"
           },
           {
             "id": 15271,
@@ -13186,7 +13186,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 6458,
@@ -13194,7 +13194,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 8322,
@@ -13202,7 +13202,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 22,
             "defaultPrice": 10000,
             "iconId": 54663,
-            "img": "https://api.dofusdb.fr/img/items/54663.png"
+            "img": "/assets/icons/items/54663.webp"
           },
           {
             "id": 18198,
@@ -13210,7 +13210,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 24,
             "defaultPrice": 10000,
             "iconId": 69149,
-            "img": "https://api.dofusdb.fr/img/items/69149.png"
+            "img": "/assets/icons/items/69149.webp"
           },
           {
             "id": 2559,
@@ -13218,7 +13218,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 19,
             "defaultPrice": 10000,
             "iconId": 15569,
-            "img": "https://api.dofusdb.fr/img/items/15569.png"
+            "img": "/assets/icons/items/15569.webp"
           }
         ]
       },
@@ -13229,7 +13229,7 @@ export const BYC_GENERATED_DB = [
         "level": 139,
         "type": "Espada",
         "iconId": 6764,
-        "img": "https://api.dofusdb.fr/img/items/6764.png",
+        "img": "/assets/icons/items/6764.webp",
         "defaultSalePrice": 390000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13239,7 +13239,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 24524,
-            "img": "https://api.dofusdb.fr/img/items/24524.png"
+            "img": "/assets/icons/items/24524.webp"
           },
           {
             "id": 15065,
@@ -13247,7 +13247,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 164038,
-            "img": "https://api.dofusdb.fr/img/items/164038.png"
+            "img": "/assets/icons/items/164038.webp"
           },
           {
             "id": 18383,
@@ -13255,7 +13255,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47856,
-            "img": "https://api.dofusdb.fr/img/items/47856.png"
+            "img": "/assets/icons/items/47856.webp"
           },
           {
             "id": 14635,
@@ -13263,7 +13263,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 300,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 6458,
@@ -13271,7 +13271,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 2560,
@@ -13279,7 +13279,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 5,
             "defaultPrice": 10000,
             "iconId": 15570,
-            "img": "https://api.dofusdb.fr/img/items/15570.png"
+            "img": "/assets/icons/items/15570.webp"
           },
           {
             "id": 2561,
@@ -13287,7 +13287,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 15571,
-            "img": "https://api.dofusdb.fr/img/items/15571.png"
+            "img": "/assets/icons/items/15571.webp"
           },
           {
             "id": 18209,
@@ -13295,7 +13295,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 25,
             "defaultPrice": 10000,
             "iconId": 60001,
-            "img": "https://api.dofusdb.fr/img/items/60001.png"
+            "img": "/assets/icons/items/60001.webp"
           }
         ]
       }
@@ -13316,7 +13316,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Gemalo",
       "name_fr": "Carte de Fojumo",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 322208
     },
     "fragments": [
@@ -13325,7 +13325,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Gemalo 1/5",
         "name_fr": "Fragment de carte de Fojumo 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 68219
       },
       {
@@ -13333,7 +13333,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Gemalo 2/5",
         "name_fr": "Fragment de carte de Fojumo 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 68647
       },
       {
@@ -13341,7 +13341,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Gemalo 3/5",
         "name_fr": "Fragment de carte de Fojumo 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 27034
       },
       {
@@ -13349,7 +13349,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Gemalo 4/5",
         "name_fr": "Fragment de carte de Fojumo 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 193978
       },
       {
@@ -13357,7 +13357,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Gemalo 5/5",
         "name_fr": "Fragment de carte de Fojumo 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 7437
       }
     ],
@@ -13366,7 +13366,7 @@ export const BYC_GENERATED_DB = [
       "name": "Lengua de Gemalo",
       "name_fr": "Langue de Fojumo",
       "iconId": 15134,
-      "img": "https://api.dofusdb.fr/img/items/15134.png",
+      "img": "/assets/icons/items/15134.webp",
       "type": "Recurso variado",
       "defaultPrice": 257766
     },
@@ -13378,7 +13378,7 @@ export const BYC_GENERATED_DB = [
         "level": 142,
         "type": "Sombrero",
         "iconId": 16898,
-        "img": "https://api.dofusdb.fr/img/items/16898.png",
+        "img": "/assets/icons/items/16898.webp",
         "defaultSalePrice": 420000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13388,7 +13388,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15134,
-            "img": "https://api.dofusdb.fr/img/items/15134.png"
+            "img": "/assets/icons/items/15134.webp"
           },
           {
             "id": 15066,
@@ -13396,7 +13396,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105647,
-            "img": "https://api.dofusdb.fr/img/items/105647.png"
+            "img": "/assets/icons/items/105647.webp"
           },
           {
             "id": 18383,
@@ -13404,7 +13404,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47856,
-            "img": "https://api.dofusdb.fr/img/items/47856.png"
+            "img": "/assets/icons/items/47856.webp"
           },
           {
             "id": 14635,
@@ -13412,7 +13412,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 400,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 12733,
@@ -13420,7 +13420,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 12726,
-            "img": "https://api.dofusdb.fr/img/items/12726.png"
+            "img": "/assets/icons/items/12726.webp"
           },
           {
             "id": 15074,
@@ -13428,7 +13428,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 164042,
-            "img": "https://api.dofusdb.fr/img/items/164042.png"
+            "img": "/assets/icons/items/164042.webp"
           },
           {
             "id": 15075,
@@ -13436,7 +13436,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 34,
             "defaultPrice": 10000,
             "iconId": 53660,
-            "img": "https://api.dofusdb.fr/img/items/53660.png"
+            "img": "/assets/icons/items/53660.webp"
           },
           {
             "id": 15068,
@@ -13444,7 +13444,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 104747,
-            "img": "https://api.dofusdb.fr/img/items/104747.png"
+            "img": "/assets/icons/items/104747.webp"
           }
         ]
       },
@@ -13455,7 +13455,7 @@ export const BYC_GENERATED_DB = [
         "level": 144,
         "type": "Bota",
         "iconId": 11387,
-        "img": "https://api.dofusdb.fr/img/items/11387.png",
+        "img": "/assets/icons/items/11387.webp",
         "defaultSalePrice": 420000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13465,7 +13465,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15134,
-            "img": "https://api.dofusdb.fr/img/items/15134.png"
+            "img": "/assets/icons/items/15134.webp"
           },
           {
             "id": 15066,
@@ -13473,7 +13473,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105647,
-            "img": "https://api.dofusdb.fr/img/items/105647.png"
+            "img": "/assets/icons/items/105647.webp"
           },
           {
             "id": 8381,
@@ -13481,7 +13481,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 65751,
-            "img": "https://api.dofusdb.fr/img/items/65751.png"
+            "img": "/assets/icons/items/65751.webp"
           },
           {
             "id": 12738,
@@ -13489,7 +13489,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15291,
-            "img": "https://api.dofusdb.fr/img/items/15291.png"
+            "img": "/assets/icons/items/15291.webp"
           },
           {
             "id": 6458,
@@ -13497,7 +13497,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 15070,
@@ -13505,7 +13505,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 164040,
-            "img": "https://api.dofusdb.fr/img/items/164040.png"
+            "img": "/assets/icons/items/164040.webp"
           },
           {
             "id": 15076,
@@ -13513,7 +13513,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 47837,
-            "img": "https://api.dofusdb.fr/img/items/47837.png"
+            "img": "/assets/icons/items/47837.webp"
           },
           {
             "id": 15071,
@@ -13521,7 +13521,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 32,
             "defaultPrice": 10000,
             "iconId": 53659,
-            "img": "https://api.dofusdb.fr/img/items/53659.png"
+            "img": "/assets/icons/items/53659.webp"
           }
         ]
       },
@@ -13532,7 +13532,7 @@ export const BYC_GENERATED_DB = [
         "level": 146,
         "type": "Espada",
         "iconId": 6763,
-        "img": "https://api.dofusdb.fr/img/items/6763.png",
+        "img": "/assets/icons/items/6763.webp",
         "defaultSalePrice": 420000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13542,7 +13542,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15134,
-            "img": "https://api.dofusdb.fr/img/items/15134.png"
+            "img": "/assets/icons/items/15134.webp"
           },
           {
             "id": 15066,
@@ -13550,7 +13550,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 105647,
-            "img": "https://api.dofusdb.fr/img/items/105647.png"
+            "img": "/assets/icons/items/105647.webp"
           },
           {
             "id": 8401,
@@ -13558,7 +13558,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 164672,
-            "img": "https://api.dofusdb.fr/img/items/164672.png"
+            "img": "/assets/icons/items/164672.webp"
           },
           {
             "id": 15271,
@@ -13566,7 +13566,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 6458,
@@ -13574,7 +13574,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40704,
-            "img": "https://api.dofusdb.fr/img/items/40704.png"
+            "img": "/assets/icons/items/40704.webp"
           },
           {
             "id": 15069,
@@ -13582,7 +13582,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 28,
             "defaultPrice": 10000,
             "iconId": 164039,
-            "img": "https://api.dofusdb.fr/img/items/164039.png"
+            "img": "/assets/icons/items/164039.webp"
           },
           {
             "id": 15073,
@@ -13590,7 +13590,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 29,
             "defaultPrice": 10000,
             "iconId": 109607,
-            "img": "https://api.dofusdb.fr/img/items/109607.png"
+            "img": "/assets/icons/items/109607.webp"
           },
           {
             "id": 15072,
@@ -13598,7 +13598,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 6,
             "defaultPrice": 10000,
             "iconId": 164041,
-            "img": "https://api.dofusdb.fr/img/items/164041.png"
+            "img": "/assets/icons/items/164041.webp"
           }
         ]
       }
@@ -13619,7 +13619,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Coldbru'Selas",
       "name_fr": "Carte du Shushu Debruk'Sayl",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 1199937
     },
     "fragments": [
@@ -13628,7 +13628,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Coldbru'Selas 1/5",
         "name_fr": "Fragment de carte du Shushu Debruk'Sayl 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 89779
       },
       {
@@ -13636,7 +13636,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Coldbru'Selas 2/5",
         "name_fr": "Fragment de carte du Shushu Debruk'Sayl 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 43898
       },
       {
@@ -13644,7 +13644,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Coldbru'Selas 3/5",
         "name_fr": "Fragment de carte du Shushu Debruk'Sayl 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 114999
       },
       {
@@ -13652,7 +13652,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Coldbru'Selas 4/5",
         "name_fr": "Fragment de carte du Shushu Debruk'Sayl 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 78999
       },
       {
@@ -13660,7 +13660,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Coldbru'Selas 5/5",
         "name_fr": "Fragment de carte du Shushu Debruk'Sayl 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 599989
       }
     ],
@@ -13669,7 +13669,7 @@ export const BYC_GENERATED_DB = [
       "name": "Sangre de Coldbru'Selas",
       "name_fr": "Sang du Shushu Debruk'Sayl",
       "iconId": 15292,
-      "img": "https://api.dofusdb.fr/img/items/15292.png",
+      "img": "/assets/icons/items/15292.webp",
       "type": "Líquido",
       "defaultPrice": 959950
     },
@@ -13681,7 +13681,7 @@ export const BYC_GENERATED_DB = [
         "level": 183,
         "type": "Capa",
         "iconId": 17683,
-        "img": "https://api.dofusdb.fr/img/items/17683.png",
+        "img": "/assets/icons/items/17683.webp",
         "defaultSalePrice": 540000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13691,7 +13691,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15292,
-            "img": "https://api.dofusdb.fr/img/items/15292.png"
+            "img": "/assets/icons/items/15292.webp"
           },
           {
             "id": 9401,
@@ -13699,7 +13699,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59009,
-            "img": "https://api.dofusdb.fr/img/items/59009.png"
+            "img": "/assets/icons/items/59009.webp"
           },
           {
             "id": 31528,
@@ -13707,7 +13707,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 56671,
-            "img": "https://api.dofusdb.fr/img/items/56671.png"
+            "img": "/assets/icons/items/56671.webp"
           },
           {
             "id": 29444,
@@ -13715,7 +13715,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           },
           {
             "id": 16459,
@@ -13723,7 +13723,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 177002,
-            "img": "https://api.dofusdb.fr/img/items/177002.png"
+            "img": "/assets/icons/items/177002.webp"
           },
           {
             "id": 13744,
@@ -13731,7 +13731,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 164007,
-            "img": "https://api.dofusdb.fr/img/items/164007.png"
+            "img": "/assets/icons/items/164007.webp"
           },
           {
             "id": 13737,
@@ -13739,7 +13739,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 7,
             "defaultPrice": 10000,
             "iconId": 164000,
-            "img": "https://api.dofusdb.fr/img/items/164000.png"
+            "img": "/assets/icons/items/164000.webp"
           },
           {
             "id": 13746,
@@ -13747,7 +13747,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 13,
             "defaultPrice": 10000,
             "iconId": 15820,
-            "img": "https://api.dofusdb.fr/img/items/15820.png"
+            "img": "/assets/icons/items/15820.webp"
           }
         ]
       },
@@ -13758,7 +13758,7 @@ export const BYC_GENERATED_DB = [
         "level": 185,
         "type": "Amuleto",
         "iconId": 1340,
-        "img": "https://api.dofusdb.fr/img/items/1340.png",
+        "img": "/assets/icons/items/1340.webp",
         "defaultSalePrice": 540000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13768,7 +13768,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15292,
-            "img": "https://api.dofusdb.fr/img/items/15292.png"
+            "img": "/assets/icons/items/15292.webp"
           },
           {
             "id": 9401,
@@ -13776,7 +13776,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59009,
-            "img": "https://api.dofusdb.fr/img/items/59009.png"
+            "img": "/assets/icons/items/59009.webp"
           },
           {
             "id": 15721,
@@ -13784,7 +13784,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 15901,
-            "img": "https://api.dofusdb.fr/img/items/15901.png"
+            "img": "/assets/icons/items/15901.webp"
           },
           {
             "id": 14635,
@@ -13792,7 +13792,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1250,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 7035,
@@ -13800,7 +13800,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40708,
-            "img": "https://api.dofusdb.fr/img/items/40708.png"
+            "img": "/assets/icons/items/40708.webp"
           },
           {
             "id": 13740,
@@ -13808,7 +13808,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 164003,
-            "img": "https://api.dofusdb.fr/img/items/164003.png"
+            "img": "/assets/icons/items/164003.webp"
           },
           {
             "id": 13747,
@@ -13816,7 +13816,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 164009,
-            "img": "https://api.dofusdb.fr/img/items/164009.png"
+            "img": "/assets/icons/items/164009.webp"
           },
           {
             "id": 13742,
@@ -13824,7 +13824,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 50,
             "defaultPrice": 10000,
             "iconId": 164005,
-            "img": "https://api.dofusdb.fr/img/items/164005.png"
+            "img": "/assets/icons/items/164005.webp"
           }
         ]
       },
@@ -13835,7 +13835,7 @@ export const BYC_GENERATED_DB = [
         "level": 187,
         "type": "Anillo",
         "iconId": 9415,
-        "img": "https://api.dofusdb.fr/img/items/9415.png",
+        "img": "/assets/icons/items/9415.webp",
         "defaultSalePrice": 540000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13845,7 +13845,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15292,
-            "img": "https://api.dofusdb.fr/img/items/15292.png"
+            "img": "/assets/icons/items/15292.webp"
           },
           {
             "id": 9401,
@@ -13853,7 +13853,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 59009,
-            "img": "https://api.dofusdb.fr/img/items/59009.png"
+            "img": "/assets/icons/items/59009.webp"
           },
           {
             "id": 7385,
@@ -13861,7 +13861,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 164740,
-            "img": "https://api.dofusdb.fr/img/items/164740.png"
+            "img": "/assets/icons/items/164740.webp"
           },
           {
             "id": 15271,
@@ -13869,7 +13869,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 7035,
@@ -13877,7 +13877,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 2,
             "defaultPrice": 10000,
             "iconId": 40708,
-            "img": "https://api.dofusdb.fr/img/items/40708.png"
+            "img": "/assets/icons/items/40708.webp"
           },
           {
             "id": 13738,
@@ -13885,7 +13885,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 164001,
-            "img": "https://api.dofusdb.fr/img/items/164001.png"
+            "img": "/assets/icons/items/164001.webp"
           },
           {
             "id": 13743,
@@ -13893,7 +13893,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 164006,
-            "img": "https://api.dofusdb.fr/img/items/164006.png"
+            "img": "/assets/icons/items/164006.webp"
           },
           {
             "id": 13736,
@@ -13901,7 +13901,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 60,
             "defaultPrice": 10000,
             "iconId": 15819,
-            "img": "https://api.dofusdb.fr/img/items/15819.png"
+            "img": "/assets/icons/items/15819.webp"
           }
         ]
       }
@@ -13922,7 +13922,7 @@ export const BYC_GENERATED_DB = [
       "name": "Mapa de Predagob",
       "name_fr": "Carte de Predagob",
       "iconId": 77041,
-      "img": "https://api.dofusdb.fr/img/items/77041.png",
+      "img": "/assets/icons/items/77041.webp",
       "defaultPrice": 850000
     },
     "fragments": [
@@ -13931,7 +13931,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Predagob 1/5",
         "name_fr": "Fragment de carte de Predagob 1/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 96900
       },
       {
@@ -13939,7 +13939,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Predagob 2/5",
         "name_fr": "Fragment de carte de Predagob 2/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 487776
       },
       {
@@ -13947,7 +13947,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Predagob 3/5",
         "name_fr": "Fragment de carte de Predagob 3/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 184996
       },
       {
@@ -13955,7 +13955,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Predagob 4/5",
         "name_fr": "Fragment de carte de Predagob 4/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 68887
       },
       {
@@ -13963,7 +13963,7 @@ export const BYC_GENERATED_DB = [
         "name": "Fragmento del mapa de Predagob 5/5",
         "name_fr": "Fragment de carte de Predagob 5/5",
         "iconId": 77042,
-        "img": "https://api.dofusdb.fr/img/items/77042.png",
+        "img": "/assets/icons/items/77042.webp",
         "defaultPrice": 14496
       }
     ],
@@ -13972,7 +13972,7 @@ export const BYC_GENERATED_DB = [
       "name": "Cabellera de Predagob",
       "name_fr": "Scalp de Predagob",
       "iconId": 15584,
-      "img": "https://api.dofusdb.fr/img/items/15584.png",
+      "img": "/assets/icons/items/15584.webp",
       "type": "Recurso variado",
       "defaultPrice": 680000
     },
@@ -13984,7 +13984,7 @@ export const BYC_GENERATED_DB = [
         "level": 190,
         "type": "Sombrero",
         "iconId": 16899,
-        "img": "https://api.dofusdb.fr/img/items/16899.png",
+        "img": "/assets/icons/items/16899.webp",
         "defaultSalePrice": 570000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -13994,7 +13994,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15584,
-            "img": "https://api.dofusdb.fr/img/items/15584.png"
+            "img": "/assets/icons/items/15584.webp"
           },
           {
             "id": 18734,
@@ -14002,7 +14002,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15961,
-            "img": "https://api.dofusdb.fr/img/items/15961.png"
+            "img": "/assets/icons/items/15961.webp"
           },
           {
             "id": 11896,
@@ -14010,7 +14010,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 109596,
-            "img": "https://api.dofusdb.fr/img/items/109596.png"
+            "img": "/assets/icons/items/109596.webp"
           },
           {
             "id": 15271,
@@ -14018,7 +14018,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 8,
             "defaultPrice": 10000,
             "iconId": 50719,
-            "img": "https://api.dofusdb.fr/img/items/50719.png"
+            "img": "/assets/icons/items/50719.webp"
           },
           {
             "id": 16460,
@@ -14026,7 +14026,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 18735,
@@ -14034,7 +14034,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15962,
-            "img": "https://api.dofusdb.fr/img/items/15962.png"
+            "img": "/assets/icons/items/15962.webp"
           },
           {
             "id": 18732,
@@ -14042,7 +14042,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 60,
             "defaultPrice": 10000,
             "iconId": 15959,
-            "img": "https://api.dofusdb.fr/img/items/15959.png"
+            "img": "/assets/icons/items/15959.webp"
           },
           {
             "id": 18729,
@@ -14050,7 +14050,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15956,
-            "img": "https://api.dofusdb.fr/img/items/15956.png"
+            "img": "/assets/icons/items/15956.webp"
           }
         ]
       },
@@ -14061,7 +14061,7 @@ export const BYC_GENERATED_DB = [
         "level": 192,
         "type": "Anillo",
         "iconId": 9417,
-        "img": "https://api.dofusdb.fr/img/items/9417.png",
+        "img": "/assets/icons/items/9417.webp",
         "defaultSalePrice": 570000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -14071,7 +14071,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15584,
-            "img": "https://api.dofusdb.fr/img/items/15584.png"
+            "img": "/assets/icons/items/15584.webp"
           },
           {
             "id": 18734,
@@ -14079,7 +14079,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15961,
-            "img": "https://api.dofusdb.fr/img/items/15961.png"
+            "img": "/assets/icons/items/15961.webp"
           },
           {
             "id": 14928,
@@ -14087,7 +14087,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 3,
             "defaultPrice": 10000,
             "iconId": 47833,
-            "img": "https://api.dofusdb.fr/img/items/47833.png"
+            "img": "/assets/icons/items/47833.webp"
           },
           {
             "id": 14635,
@@ -14095,7 +14095,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1500,
             "defaultPrice": 10000,
             "iconId": 50718,
-            "img": "https://api.dofusdb.fr/img/items/50718.png"
+            "img": "/assets/icons/items/50718.webp"
           },
           {
             "id": 12728,
@@ -14103,7 +14103,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 40710,
-            "img": "https://api.dofusdb.fr/img/items/40710.png"
+            "img": "/assets/icons/items/40710.webp"
           },
           {
             "id": 18735,
@@ -14111,7 +14111,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15962,
-            "img": "https://api.dofusdb.fr/img/items/15962.png"
+            "img": "/assets/icons/items/15962.webp"
           },
           {
             "id": 18731,
@@ -14119,7 +14119,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 54,
             "defaultPrice": 10000,
             "iconId": 15958,
-            "img": "https://api.dofusdb.fr/img/items/15958.png"
+            "img": "/assets/icons/items/15958.webp"
           },
           {
             "id": 18729,
@@ -14127,7 +14127,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 11,
             "defaultPrice": 10000,
             "iconId": 15956,
-            "img": "https://api.dofusdb.fr/img/items/15956.png"
+            "img": "/assets/icons/items/15956.webp"
           }
         ]
       },
@@ -14138,7 +14138,7 @@ export const BYC_GENERATED_DB = [
         "level": 194,
         "type": "Cinturón",
         "iconId": 10370,
-        "img": "https://api.dofusdb.fr/img/items/10370.png",
+        "img": "/assets/icons/items/10370.webp",
         "defaultSalePrice": 570000,
         "resourceQuantityNeeded": 1,
         "recipeIngredients": [
@@ -14148,7 +14148,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 15584,
-            "img": "https://api.dofusdb.fr/img/items/15584.png"
+            "img": "/assets/icons/items/15584.webp"
           },
           {
             "id": 18734,
@@ -14156,7 +14156,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 15961,
-            "img": "https://api.dofusdb.fr/img/items/15961.png"
+            "img": "/assets/icons/items/15961.webp"
           },
           {
             "id": 11932,
@@ -14164,7 +14164,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 55735,
-            "img": "https://api.dofusdb.fr/img/items/55735.png"
+            "img": "/assets/icons/items/55735.webp"
           },
           {
             "id": 29444,
@@ -14172,7 +14172,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 4,
             "defaultPrice": 10000,
             "iconId": 152001,
-            "img": "https://api.dofusdb.fr/img/items/152001.png"
+            "img": "/assets/icons/items/152001.webp"
           },
           {
             "id": 16460,
@@ -14180,7 +14180,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 1,
             "defaultPrice": 10000,
             "iconId": 177003,
-            "img": "https://api.dofusdb.fr/img/items/177003.png"
+            "img": "/assets/icons/items/177003.webp"
           },
           {
             "id": 18735,
@@ -14188,7 +14188,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 10,
             "defaultPrice": 10000,
             "iconId": 15962,
-            "img": "https://api.dofusdb.fr/img/items/15962.png"
+            "img": "/assets/icons/items/15962.webp"
           },
           {
             "id": 18733,
@@ -14196,7 +14196,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 49,
             "defaultPrice": 10000,
             "iconId": 15960,
-            "img": "https://api.dofusdb.fr/img/items/15960.png"
+            "img": "/assets/icons/items/15960.webp"
           },
           {
             "id": 18730,
@@ -14204,7 +14204,7 @@ export const BYC_GENERATED_DB = [
             "quantity": 58,
             "defaultPrice": 10000,
             "iconId": 15957,
-            "img": "https://api.dofusdb.fr/img/items/15957.png"
+            "img": "/assets/icons/items/15957.webp"
           }
         ]
       }

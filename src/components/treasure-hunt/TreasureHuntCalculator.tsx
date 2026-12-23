@@ -13,7 +13,6 @@ import { TreasureHuntRatesModal } from './TreasureHuntRatesModal';
 
 export const TreasureHuntCalculator: React.FC<TreasureHuntCalculatorProps> = ({
   onNavigateToShopping,
-  onNavigateToBank,
 }) => {
   const {
     marketPrices,
@@ -60,7 +59,7 @@ export const TreasureHuntCalculator: React.FC<TreasureHuntCalculatorProps> = ({
     return (
       <div className="w-full max-w-[1760px] mx-auto px-3 sm:px-5 lg:px-8 py-6 space-y-6">
         {toastMessage && (
-          <div className="fixed bottom-6 right-6 z-50 bg-emerald-600 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-400/30 animate-bounce">
+          <div className="fixed bottom-6 right-6 z-50 bg-emerald-600 text-white px-4 py-3 shadow-2xl flex items-center gap-3 border border-emerald-400/30 animate-bounce">
             <CheckCircle2 className="w-5 h-5" />
             <span className="font-medium text-sm">{toastMessage}</span>
           </div>
@@ -87,7 +86,6 @@ export const TreasureHuntCalculator: React.FC<TreasureHuntCalculatorProps> = ({
             void updatePrice(itemId, newPrice);
           }}
           onNavigateToShopping={onNavigateToShopping}
-          onNavigateToBank={onNavigateToBank}
           showToast={showToast}
         />
       </div>
@@ -98,7 +96,7 @@ export const TreasureHuntCalculator: React.FC<TreasureHuntCalculatorProps> = ({
     <div className="w-full max-w-[1760px] mx-auto px-3 sm:px-5 lg:px-8 py-6 space-y-6">
       {/* Toast notification */}
       {toastMessage && (
-        <div className="fixed bottom-6 right-6 z-50 bg-emerald-600 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-400/30 animate-bounce">
+        <div className="fixed bottom-6 right-6 z-50 bg-emerald-600 text-white px-4 py-3 shadow-2xl flex items-center gap-3 border border-emerald-400/30 animate-bounce">
           <CheckCircle2 className="w-5 h-5" />
           <span className="font-medium text-sm">{toastMessage}</span>
         </div>
@@ -133,7 +131,7 @@ export const TreasureHuntCalculator: React.FC<TreasureHuntCalculatorProps> = ({
 
       {/* Hunts Grid List */}
       {filteredHunts.length === 0 ? (
-        <div className="rounded-2xl bg-slate-900 border border-slate-800 p-12 text-center space-y-3">
+        <div className="bg-slate-900 border border-slate-800 p-12 text-center space-y-3">
           <AlertCircle className="w-10 h-10 text-amber-400 mx-auto opacity-70" />
           <h3 className="text-lg font-bold text-slate-200">
             No se encontraron búsquedas con los filtros actuales

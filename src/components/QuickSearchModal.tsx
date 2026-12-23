@@ -99,7 +99,7 @@ export const QuickSearchModal: React.FC<QuickSearchModalProps> = ({
     <ModalPortal>
       <div className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-20 px-4 bg-slate-950/80 backdrop-blur-sm animate-in fade-in duration-150">
       <div
-        className="w-full max-w-3xl bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[80vh]"
+ className="w-full max-w-3xl bg-slate-900 border border-slate-800 shadow-2xl overflow-hidden flex flex-col max-h-[80vh]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Search Header */}
@@ -182,10 +182,10 @@ export const QuickSearchModal: React.FC<QuickSearchModalProps> = ({
               return (
                 <div
                   key={item.id}
-                  className="p-2.5 sm:p-3 hover:bg-slate-800/50 rounded-xl transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 group"
+ className="p-2.5 sm:p-3 hover:bg-slate-800/50 transition-colors flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 group"
                 >
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className="w-11 h-11 bg-slate-950 border border-slate-800 rounded-xl p-1 shrink-0 flex items-center justify-center relative shadow-inner">
+                    <div className="w-11 h-11 bg-slate-950 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative shadow-inner">
                       <SafeImage
                         src={getItemIconUrl(item)}
                         fallbackSrc={getItemFallbackIconUrl(item)}

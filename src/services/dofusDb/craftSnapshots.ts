@@ -69,7 +69,7 @@ export function getCraftableItemsSnapshot(): CraftableItem[] {
     const presetItem = presetItemMap.get(resultId);
     const itemToUse = existingItem || presetItem;
 
-    if (itemToUse && (isCosmeticItem(itemToUse as any) || isDofusItem(itemToUse as any) || isClassItem(itemToUse as any) || isOmittedItem(itemToUse as any) || isQuestOrZeroXpCraft(itemToUse as any, recipe))) {
+    if (itemToUse && (isCosmeticItem(itemToUse) || isDofusItem(itemToUse) || isClassItem(itemToUse) || isOmittedItem(itemToUse) || isQuestOrZeroXpCraft(itemToUse, recipe))) {
       continue;
     }
 

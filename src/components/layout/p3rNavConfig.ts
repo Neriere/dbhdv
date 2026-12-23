@@ -11,7 +11,6 @@ export type ActiveTab =
   | 'recipes'
   | 'daily_crafts'
   | 'job_optimizer'
-  | 'bank'
   | 'treasure_maps'
   | 'dofusbook'
   | 'rompedora'
@@ -69,7 +68,6 @@ export const P3R_SECTIONS: P3rSection[] = [
     watermark: 'INVENTARIO',
     icon: Vault,
     subTabs: [
-      { id: 'bank', label: 'Banco' },
       { id: 'shopping', label: 'Lista de Compras' },
     ],
   },

@@ -10,11 +10,6 @@ import {
 import { useMarketPrices } from "../hooks/useMarketPrices";
 import { useBankInventory } from "../hooks/useBankInventory";
 import { BankItemDrawer } from "./bank/BankItemDrawer";
-import {
-  importSalesHistoryJSON,
-  importActiveListingsJSON,
-} from "../services/salesHistoryService";
-import { saveActiveListings } from "../services/activeListingsService";
 import craftIngredientsIds from "../data/craftIngredientsIds.json";
 import { isMountOrPet } from "../data/dofusJobs";
 
@@ -172,27 +167,12 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
     const files = Array.from(fileList);
     let bankImportCount = 0;
     let bankExcludedCount = 0;
-    let salesImportCount = 0;
-    let listingsImportCount = 0;
     const errors: string[] = [];
 
     for (const file of files) {
       try {
         const text = await file.text();
         const parsed = JSON.parse(text);
-
-        if (parsed && Array.isArray(parsed.sales)) {
-          const res = importSalesHistoryJSON(parsed);
-          salesImportCount += res.snapshot.totalSales;
-          continue;
-        }
-
-        if (parsed && (Array.isArray(parsed.listings) || parsed.mercadillos)) {
-          const res = importActiveListingsJSON(parsed);
-          saveActiveListings(parsed);
-          listingsImportCount += res.snapshot.totalLots;
-          continue;
-        }
 
         let rawList: Array<Record<string, unknown>> = [];
         if (Array.isArray(parsed)) {
@@ -263,12 +243,6 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
       const excludedMsg = bankExcludedCount > 0 ? ` (${bankExcludedCount} omitidos)` : "";
       summaryParts.push(`Banco: ${bankImportCount} recursos${excludedMsg}`);
     }
-    if (salesImportCount > 0) {
-      summaryParts.push(`Historial: ${salesImportCount} ventas`);
-    }
-    if (listingsImportCount > 0) {
-      summaryParts.push(`En venta: ${listingsImportCount} lotes`);
-    }
 
     if (summaryParts.length > 0) {
       showToast(`Importación completada: ${summaryParts.join(" | ")}`);
@@ -307,7 +281,7 @@ export const BankCraftingView: React.FC<BankCraftingViewProps> = () => {
               <span className="p3r-stat-pill-value text-emerald-400">{bankStats.totalKamasValue.toLocaleString()} K</span>
             </div>
             <label
-              title="Importar archivos JSON de banco, historial de ventas o lotes en venta"
+              title="Importar archivo JSON de inventario o banco"
               className="p3r-cmd-btn gap-1.5 px-3 py-2 cursor-pointer"
             >
               <Upload className="w-3.5 h-3.5" />

@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 ===============================================================================
-  DOFUS UNITY 3.6 -> DBHDV SUITE UNIFICADA (SNIFFER & CALIBRADOR)
+  DOFUS UNITY 3.8 -> DBHDV SUITE UNIFICADA (SNIFFER & CALIBRADOR)
 ===============================================================================
   Punto de entrada orquestador para la Suite Modular de Captura y Calibración.
 ===============================================================================
@@ -28,15 +28,11 @@ from core.config import (
     DIAGNOSTIC_LOG,
     SNIFFER_LOG,
     INVENTORY_OUTPUT,
-    SALES_OUTPUT,
-    ACTIVE_LISTINGS_OUTPUT,
     QUOTATIONS_OUTPUT,
     ITEMS_DB_FILE,
     STATIC_DICT_FILE,
     VIEWER_HTML,
     GENERATOR_SCRIPT,
-    SALES_VIEWER_HTML,
-    SALES_GENERATOR_SCRIPT,
     DEFAULT_API_URL,
     log_diagnostic,
     log_sniffer_event,
@@ -81,7 +77,6 @@ from exporters.html_viewer import (
     ensure_viewer_generator,
     generate_fallback_storage_html,
     open_storage_viewer,
-    open_sales_viewer,
 )
 
 from sniffers.market_sniffer import (
@@ -108,8 +103,6 @@ from calibrator.calibrator import (
     run_calibrator_market,
     run_calibrator_quotations,
     run_calibrator_storage,
-    inspect_packet_contents,
-    find_target_matches,
 )
 
 from sniffers.bundle_sniffer import (

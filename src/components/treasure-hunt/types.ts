@@ -1,9 +1,17 @@
 import { LegendaryHuntInfo } from '../../data/legendaryHuntsData';
 import { BycRecipeIngredient } from '../../data/bycDatabase';
 
+export type TreasureHuntSortBy =
+  | 'profit_desc'
+  | 'craft_profit_desc'
+  | 'roi_desc'
+  | 'hunt_vs_buy'
+  | 'sebuscalines_desc'
+  | 'cost_asc'
+  | 'level_desc';
+
 export interface TreasureHuntCalculatorProps {
   onNavigateToShopping?: () => void;
-  onNavigateToBank?: () => void;
 }
 
 export interface CalculatedBycEquipment {

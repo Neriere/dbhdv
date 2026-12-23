@@ -1,5 +1,6 @@
-import express from "express";
+import express, { type Request, type Response } from "express";
 import compression from "compression";
+import path from "path";
 import { initDB } from "./localDataStore";
 import { requestLogger } from "./middleware/requestLogger";
 import { errorHandler } from "./middleware/errorHandler";
@@ -10,8 +11,6 @@ import snifferRouter from "./routes/sniffer";
 import marketRouter from "./routes/market";
 import localDbRouter from "./routes/localDb";
 import dofusbookRouter from "./routes/dofusbook";
-import dofusdbProxyRouter from "./routes/dofusdbProxy";
-import dofocusRouter from "./routes/dofocus";
 
 const app = express();
 
@@ -30,6 +29,13 @@ app.use(express.json({ limit: "50mb" }));
 app.use(express.urlencoded({ limit: "50mb", extended: true }));
 app.use(requestLogger);
 
+// Local extracted item icons (1x WebP); terminate with 404 to prevent SPA index.html fallback
+const localIconsDir = path.join(process.cwd(), "local_assets", "icons");
+app.use("/assets/icons", express.static(localIconsDir, { maxAge: "365d", immutable: true }));
+app.use("/assets/icons", (_req, res) => {
+  res.status(404).end();
+});
+
 // API Route Handlers
 app.use("/api", healthRouter);
 app.use("/api", tokensRouter);
@@ -37,15 +43,13 @@ app.use("/api", snifferRouter);
 app.use("/api", marketRouter);
 app.use("/api", localDbRouter);
 app.use("/api", dofusbookRouter);
-app.use("/api", dofusdbProxyRouter);
-app.use("/api", dofocusRouter);
 
 // Centralized Error Handler
 app.use(errorHandler);
 
 export { app };
 
-export default function handler(req: any, res: any) {
+export default function handler(req: Request, res: Response) {
   if (req.url && !req.url.startsWith("/api")) {
     req.url = `/api${req.url.startsWith("/") ? "" : "/"}${req.url}`;
   }

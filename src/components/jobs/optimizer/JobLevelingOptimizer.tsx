@@ -144,7 +144,7 @@ export const JobLevelingOptimizer: React.FC<JobLevelingOptimizerProps> = ({
       {(phases.length > 0 || updatedSelectedCrafts.length > 0) && (
         <div className="space-y-3">
           {/* Selector de Vistas y Botón de Apilar Fase */}
-          <div className="flex flex-wrap items-center justify-between gap-2 p-3 bg-slate-900 border border-slate-800 rounded-xl">
+          <div className="flex flex-wrap items-center justify-between gap-2 p-3 bg-slate-900 border border-slate-800">
             <div className="flex items-center gap-2">
               <button
                 onClick={() => setViewMode('phases')}

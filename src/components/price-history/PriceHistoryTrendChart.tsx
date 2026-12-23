@@ -27,7 +27,7 @@ export const PriceHistoryTrendChart: React.FC<PriceHistoryTrendChartProps> = ({
   if (!chartPoints || chartPoints.length === 0) {
     if (currentPrice > 0) {
       return (
-        <div className="bg-slate-950/70 border border-slate-800 rounded-2xl p-4 flex items-center justify-between gap-4">
+        <div className="bg-slate-950/70 border border-slate-800 p-4 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-xs text-slate-300">
             <Sparkles className="w-4 h-4 text-amber-400 shrink-0" />
             <span>
@@ -44,7 +44,7 @@ export const PriceHistoryTrendChart: React.FC<PriceHistoryTrendChartProps> = ({
       );
     }
     return (
-      <div className="h-28 flex flex-col items-center justify-center text-slate-500 text-xs gap-1.5 border border-dashed border-slate-800 rounded-xl bg-slate-950/40">
+      <div className="h-28 flex flex-col items-center justify-center text-slate-500 text-xs gap-1.5 border border-dashed border-slate-800 bg-slate-950/40">
         <History className="w-5 h-5 text-slate-600" />
         <span>Sin registros de precio para este objeto.</span>
       </div>
@@ -58,7 +58,7 @@ export const PriceHistoryTrendChart: React.FC<PriceHistoryTrendChartProps> = ({
 
     if (!hasOldPrice) {
       return (
-        <div className="relative bg-slate-950/70 border border-slate-800 rounded-2xl p-4 overflow-hidden">
+        <div className="relative bg-slate-950/70 border border-slate-800 p-4 overflow-hidden">
           <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
             <span className="flex items-center gap-1.5 font-bold">
               <Sparkles className="w-3.5 h-3.5 text-amber-400" /> Precio de Referencia Inicial
@@ -67,9 +67,9 @@ export const PriceHistoryTrendChart: React.FC<PriceHistoryTrendChartProps> = ({
               {new Date(singlePoint.timestamp).toLocaleDateString("es-ES")}
             </span>
           </div>
-          <div className="h-20 flex items-center justify-between px-6 bg-slate-900/50 border border-slate-800/80 rounded-xl">
+          <div className="h-20 flex items-center justify-between px-6 bg-slate-900/50 border border-slate-800/80">
             <div className="flex items-center gap-3">
-              <div className="w-3 h-3 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.6)]" />
+              <div className="w-3 h-3 bg-emerald-400 border border-emerald-200" />
               <span className="text-xs text-slate-300 font-mono font-bold">
                 {singlePoint.price.toLocaleString("es-ES")} Kamas
               </span>
@@ -106,7 +106,7 @@ export const PriceHistoryTrendChart: React.FC<PriceHistoryTrendChartProps> = ({
   const gradientId = `chartGrad_${itemId}`;
 
   return (
-    <div className="relative bg-slate-950/70 border border-slate-800 rounded-2xl p-4 overflow-hidden">
+    <div className="relative bg-slate-950/70 border border-slate-800 p-4 overflow-hidden">
       <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
         <span className="flex items-center gap-1.5 font-bold">
           <Sparkles className="w-3.5 h-3.5 text-amber-400" /> Tendencia Histórica ({chartPoints.length} puntos)
@@ -195,7 +195,7 @@ export const PriceHistoryTrendChart: React.FC<PriceHistoryTrendChartProps> = ({
 
       {/* Hover info tooltip */}
       {activePointIndex !== null && coords[activePointIndex] && (
-        <div className="mt-2 text-center text-xs font-mono bg-slate-900 border border-slate-700 py-1.5 px-3 rounded-xl shadow-lg flex items-center justify-center gap-3">
+        <div className="mt-2 text-center text-xs font-mono bg-slate-900 border border-slate-700 py-1.5 px-3 shadow-lg flex items-center justify-center gap-3">
           <span className="text-slate-400">
             {new Date(coords[activePointIndex].point.timestamp).toLocaleString("es-ES")}:
           </span>

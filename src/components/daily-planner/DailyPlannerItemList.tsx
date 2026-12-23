@@ -5,7 +5,6 @@ import {
   AlertCircle,
 } from 'lucide-react';
 import { PresetCraftableItem } from '../../data/presetCraftableItems';
-import { ItemSoldStats } from '../../services/salesHistoryService';
 import { PlannedCraftItem } from './types';
 import { DailyPlannerItemCard } from './DailyPlannerItemCard';
 
@@ -28,10 +27,6 @@ interface DailyPlannerItemListProps {
   useBankResources: boolean;
   bankQtyMap: Record<number, number>;
   marketPrices: Record<number, number>;
-  activeSummary: {
-    byItemMap: Record<number, { count: number; totalQty: number; timeLabel: string }>;
-  };
-  soldStatsMap: Map<number, ItemSoldStats>;
   onSelectRecipeForCalculator: (item: PresetCraftableItem) => void;
   onSelectForCrushing?: (item: PresetCraftableItem) => void;
   onAddToCart: (item: PresetCraftableItem, units: number) => void;
@@ -56,16 +51,14 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
   useBankResources,
   bankQtyMap,
   marketPrices,
-  activeSummary,
-  soldStatsMap,
   onSelectRecipeForCalculator,
   onSelectForCrushing,
   onAddToCart,
 }) => {
   if (plannedCrafts.length === 0) {
     return (
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-12 text-center max-w-lg mx-auto space-y-4 shadow-lg">
-        <div className="w-14 h-14 bg-slate-950 border border-slate-800 rounded-2xl flex items-center justify-center text-slate-500 mx-auto">
+      <div className="bg-slate-900 border border-slate-800 p-12 text-center max-w-lg mx-auto space-y-4 shadow-lg">
+        <div className="w-14 h-14 bg-slate-950 border border-slate-800 flex items-center justify-center text-slate-500 mx-auto">
           {postedCraftsCount > 0 ? (
             <CheckCircle2 className="w-7 h-7 text-emerald-400" />
           ) : (
@@ -88,7 +81,7 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
           <button
             type="button"
             onClick={() => onApplyPresetBudget(budget + 5_000_000)}
-            className="px-3 py-1.5 bg-amber-500 text-slate-950 rounded-xl text-xs font-bold cursor-pointer hover:bg-amber-400"
+ className="px-3 py-1.5 bg-amber-500 text-slate-950 text-xs font-bold cursor-pointer hover:bg-amber-400"
           >
             +5 Mk a mis kamas
           </button>
@@ -96,7 +89,7 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
             <button
               type="button"
               onClick={onClearAllPosted}
-              className="px-3 py-1.5 bg-slate-800 text-rose-300 border border-rose-500/30 rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-700"
+ className="px-3 py-1.5 bg-slate-800 text-rose-300 border border-rose-500/30 text-xs font-bold cursor-pointer hover:bg-slate-700"
             >
               Limpiar puestos y restaurar kamas
             </button>
@@ -105,7 +98,7 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
               <button
                 type="button"
                 onClick={() => onSetMinRoiFilter(0)}
-                className="px-3 py-1.5 bg-slate-800 text-slate-300 border border-slate-700 rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-700"
+ className="px-3 py-1.5 bg-slate-800 text-slate-300 border border-slate-700 text-xs font-bold cursor-pointer hover:bg-slate-700"
               >
                 Quitar ROI mínimo
               </button>
@@ -113,7 +106,7 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
                 <button
                   type="button"
                   onClick={() => onSetRequireSalesHistory(false)}
-                  className="px-3 py-1.5 bg-slate-800 text-emerald-300 border border-emerald-500/30 rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-700"
+ className="px-3 py-1.5 bg-slate-800 text-emerald-300 border border-emerald-500/30 text-xs font-bold cursor-pointer hover:bg-slate-700"
                 >
                   Permitir sin historial de ventas
                 </button>
@@ -121,7 +114,7 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
               <button
                 type="button"
                 onClick={onOpenJobsModal}
-                className="px-3 py-1.5 bg-slate-800 text-amber-300 border border-amber-500/30 rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-700"
+ className="px-3 py-1.5 bg-slate-800 text-amber-300 border border-amber-500/30 text-xs font-bold cursor-pointer hover:bg-slate-700"
               >
                 Configurar Niveles de Oficio
               </button>
@@ -155,8 +148,6 @@ export const DailyPlannerItemList: React.FC<DailyPlannerItemListProps> = ({
             useBankResources={useBankResources}
             bankQtyMap={bankQtyMap}
             marketPrices={marketPrices}
-            activeItemInfo={activeSummary.byItemMap[craft.item.id]}
-            soldItemInfo={soldStatsMap.get(craft.item.id)}
             onSelectRecipeForCalculator={onSelectRecipeForCalculator}
             onSelectForCrushing={onSelectForCrushing}
             onAddToCart={onAddToCart}

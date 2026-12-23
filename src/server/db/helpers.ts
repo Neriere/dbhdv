@@ -43,7 +43,7 @@ export function cleanEffects(effectsList: unknown): DofusEffect[] | undefined {
 }
 
 export async function fetchJson<T>(url: string, retries = 3, backoffMs = 500): Promise<T> {
-  let lastError: any = null;
+  let lastError: unknown = null;
   for (let attempt = 0; attempt < retries; attempt++) {
     try {
       const r = await fetch(url, {

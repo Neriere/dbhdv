@@ -100,7 +100,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
       {/* Top Header Row */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-5">
         <div className="flex items-center gap-4">
-          <div className="w-16 h-16 rounded-2xl bg-slate-950 p-2 border border-slate-800 flex items-center justify-center shrink-0 shadow-lg">
+          <div className="w-16 h-16 bg-slate-950 p-2 border border-slate-800 flex items-center justify-center shrink-0 shadow-lg">
             <SafeImage
               src={getItemIconUrl(item.id)}
               fallbackSrc={getItemFallbackIconUrl(item)}
@@ -175,7 +175,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
         </div>
 
         {/* Sale Price Interactive Editor Box */}
-        <div className="bg-slate-950 border border-slate-800 rounded-2xl p-3.5 text-right w-full md:w-auto shrink-0 shadow-inner space-y-1.5">
+        <div className="bg-slate-950 border border-slate-800 p-3.5 text-right w-full md:w-auto shrink-0 shadow-inner space-y-1.5">
           <label className="block text-[11px] font-bold text-slate-400 flex items-center justify-end gap-1">
             <DollarSign className="w-3.5 h-3.5 text-emerald-400" />
             Precio Venta HDV
@@ -184,7 +184,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
             <button
               type="button"
               onClick={() => setIsVolumeDrawerOpen((prev) => !prev)}
-              className={`p-1.5 rounded-xl border transition-all shrink-0 cursor-pointer ${
+ className={`p-1.5 border transition-all shrink-0 cursor-pointer ${
                 isVolumeDrawerOpen || activeSalesAnalysis.hasData
                   ? "bg-indigo-950/60 border-indigo-500/60 text-indigo-300"
                   : "bg-slate-900 hover:bg-slate-800 border-slate-700 text-slate-400 hover:text-slate-200"
@@ -197,13 +197,13 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
               <button
                 type="button"
                 onClick={() => onOpenHistory(item)}
-                className="p-1.5 rounded-xl bg-slate-900 hover:bg-amber-500/20 border border-slate-700 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 transition-all shrink-0 cursor-pointer"
+ className="p-1.5 bg-slate-900 hover:bg-amber-500/20 border border-slate-700 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 transition-all shrink-0 cursor-pointer"
                 title="Ver historial de precios de este objeto"
               >
                 <History className="w-3.5 h-3.5" />
               </button>
             )}
-            <div className={`relative rounded-xl ${priceFlashClass}`}>
+            <div className={`relative  ${priceFlashClass}`}>
               <input
                 type="number"
                 value={salePriceDraft}
@@ -216,7 +216,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
                   }
                 }}
                 placeholder="0"
-                className="w-32 bg-slate-900 border border-slate-700 rounded-xl px-2.5 py-1 text-right text-emerald-400 font-mono font-bold text-base focus:outline-none focus:border-amber-500 transition-colors pr-6"
+ className="w-32 bg-slate-900 border border-slate-700 px-2.5 py-1 text-right text-emerald-400 font-mono font-bold text-base focus:outline-none focus:border-amber-500 transition-colors pr-6"
               />
               <span className="absolute right-2 top-1/2 -translate-y-1/2 text-[11px] font-bold text-slate-500 font-mono pointer-events-none">
                 K
@@ -231,7 +231,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
 
       {/* Sales Volume Drawer (24h / 7d / 30d) */}
       {isVolumeDrawerOpen && (
-        <div className="bg-slate-950/90 border border-indigo-500/30 rounded-xl p-3.5 sm:p-4 space-y-3 animate-fadeIn">
+        <div className="bg-slate-950/90 border border-indigo-500/30 p-3.5 sm:p-4 space-y-3 animate-fadeIn">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <BarChart2 className="w-4 h-4 text-indigo-400" />
@@ -245,7 +245,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-            <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5 flex items-center justify-between">
+            <div className="bg-slate-900 border border-slate-800 p-2.5 flex items-center justify-between">
               <div className="flex flex-col">
                 <span className="text-xs font-bold text-slate-300">Últimas 24h</span>
                 <span className="text-[11px] text-slate-500">Unidades vendidas</span>
@@ -260,7 +260,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
               />
             </div>
 
-            <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5 flex items-center justify-between">
+            <div className="bg-slate-900 border border-slate-800 p-2.5 flex items-center justify-between">
               <div className="flex flex-col">
                 <span className="text-xs font-bold text-slate-300">Últimos 7 días</span>
                 <span className="text-[11px] text-slate-500">Total semana</span>
@@ -275,7 +275,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
               />
             </div>
 
-            <div className="bg-slate-900 border border-slate-800 rounded-xl p-2.5 flex items-center justify-between">
+            <div className="bg-slate-900 border border-slate-800 p-2.5 flex items-center justify-between">
               <div className="flex flex-col">
                 <span className="text-xs font-bold text-slate-300">Últimos 30 días</span>
                 <span className="text-[11px] text-slate-500">Total mes</span>
@@ -330,7 +330,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
 
       {/* Metrics Dashboard */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
-        <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-0.5 shadow-md">
+        <div className="p-3 bg-slate-950 border border-slate-800 space-y-0.5 shadow-md">
           <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">
             Costo Crafteo
           </span>
@@ -339,7 +339,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
           </div>
         </div>
 
-        <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-0.5 shadow-md">
+        <div className="p-3 bg-slate-950 border border-slate-800 space-y-0.5 shadow-md">
           <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider block">
             Venta (-2%)
           </span>
@@ -349,7 +349,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
         </div>
 
         <div
-          className={`p-3 rounded-xl border space-y-0.5 shadow-md ${
+ className={`p-3 border space-y-0.5 shadow-md ${
             netProfit >= 0
               ? "bg-emerald-500/10 border-emerald-500/30"
               : "bg-red-500/10 border-red-500/30"
@@ -368,7 +368,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
         </div>
 
         <div
-          className={`p-3 rounded-xl border space-y-0.5 shadow-md ${
+ className={`p-3 border space-y-0.5 shadow-md ${
             profitMarginPercent >= 0
               ? "bg-amber-500/10 border-amber-500/30"
               : "bg-red-500/10 border-red-500/30"
@@ -388,7 +388,7 @@ export const RecipeSummaryCard: React.FC<RecipeSummaryCardProps> = ({
       </div>
 
       {/* Strategy Banner */}
-      <div className="p-3.5 rounded-xl bg-slate-950 border border-amber-500/30 space-y-2.5 shadow-md">
+      <div className="p-3.5 bg-slate-950 border border-amber-500/30 space-y-2.5 shadow-md">
         <div className="flex items-center justify-between">
           <span className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
             <Sparkles className="w-4 h-4 text-amber-400" />

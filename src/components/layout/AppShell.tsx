@@ -3,7 +3,6 @@ import { ActiveTab, Sidebar } from './Sidebar';
 import { TopHeader } from './TopHeader';
 import { getSectionByTab } from './p3rNavConfig';
 import {
-  getStoredBankInventory,
   getShoppingList,
 } from '../../services/dofusDbService';
 import { playP3rSfx } from '../../utils/p3rSfx';
@@ -33,7 +32,6 @@ export const AppShell: React.FC<AppShellProps> = ({
 
   const [mobileOpen, setMobileOpen] = useState(false);
   const [shoppingCount, setShoppingCount] = useState(getShoppingList().length);
-  const [bankCount, setBankCount] = useState(getStoredBankInventory().length);
 
   const activeSection = getSectionByTab(activeTab);
 
@@ -51,15 +49,12 @@ export const AppShell: React.FC<AppShellProps> = ({
   useEffect(() => {
     const hydrate = () => {
       setShoppingCount(getShoppingList().length);
-      setBankCount(getStoredBankInventory().length);
     };
     window.addEventListener('dofus_database_updated', hydrate);
     window.addEventListener('dofus_shopping_list_updated', hydrate);
-    window.addEventListener('dofus_bank_inventory_updated', hydrate);
     return () => {
       window.removeEventListener('dofus_database_updated', hydrate);
       window.removeEventListener('dofus_shopping_list_updated', hydrate);
-      window.removeEventListener('dofus_bank_inventory_updated', hydrate);
     };
   }, []);
 
@@ -80,7 +75,6 @@ export const AppShell: React.FC<AppShellProps> = ({
   }, [mobileOpen]);
 
   const badgeBySubTab: Partial<Record<ActiveTab, number>> = {
-    bank: bankCount,
     shopping: shoppingCount,
   };
 

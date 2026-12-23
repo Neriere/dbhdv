@@ -50,11 +50,6 @@ export interface PlannedCraftItem {
   originalSalePriceUnit: number;
   canCrush: boolean;
   hasRecentSales?: boolean;
-  activeInHdv?: {
-    lots: number;
-    totalQty: number;
-    timeLabel: string;
-  };
 }
 
 export interface PostedCraftItem {
@@ -125,5 +120,4 @@ export interface StoredPlannerConfig {
   showPostedDrawer: boolean;
   showMaterialsDrawer: boolean;
   useBankResources?: boolean;
-  avoidAlreadyListed?: boolean;
 }

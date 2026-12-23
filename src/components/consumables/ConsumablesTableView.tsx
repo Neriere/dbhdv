@@ -15,7 +15,7 @@ export const ConsumablesTableView: React.FC<ConsumablesTableViewProps> = ({
   return (
     <div className="space-y-4">
       {isUserJobsEnabled && (
-        <div className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-medium">
+        <div className="flex items-center gap-2 px-3.5 py-2.5 bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-medium">
           <Briefcase className="w-4 h-4 text-emerald-400 shrink-0" />
           <span>
             Filtro activo: Mostrando únicamente consumibles que tus oficios pueden recolectar y preparar.
@@ -24,7 +24,7 @@ export const ConsumablesTableView: React.FC<ConsumablesTableViewProps> = ({
       )}
 
       {/* Listado de los 83 Consumibles Verificados */}
-      <div className="bg-slate-900/70 border border-slate-800/90 rounded-2xl overflow-hidden shadow-lg">
+      <div className="bg-slate-900/70 border border-slate-800/90 overflow-hidden shadow-lg">
         <div className="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-emerald-400" />

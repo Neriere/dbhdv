@@ -50,7 +50,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
       : computedData.consolidatedIngredients;
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-6 space-y-5 shadow-xl">
+    <div className="bg-slate-900 border border-slate-800 p-4 sm:p-6 space-y-5 shadow-xl">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div>
           <h4 className="text-base font-black text-white flex items-center gap-2">
@@ -67,7 +67,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
             <button
               type="button"
               onClick={onResetObtainedMaterials}
-              className="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-all border border-slate-700 cursor-pointer"
+ className="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all border border-slate-700 cursor-pointer"
               title="Desmarcar todos los recursos obtenidos"
             >
               <RotateCcw className="w-3.5 h-3.5 text-slate-400" />
@@ -79,7 +79,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
             type="button"
             onClick={onSendToShoppingList}
             disabled={computedData.neededIngredients.length === 0}
-            className="px-4 py-2 bg-amber-500 hover:bg-amber-400 disabled:opacity-50 disabled:cursor-not-allowed text-slate-950 rounded-xl text-xs font-black flex items-center justify-center gap-2 transition-all shadow-md shadow-amber-500/20 cursor-pointer"
+ className="px-4 py-2 bg-amber-500 hover:bg-amber-400 disabled:opacity-50 disabled:cursor-not-allowed text-slate-950 text-xs font-black flex items-center justify-center gap-2 transition-all shadow-md shadow-amber-500/20 cursor-pointer"
           >
             <ShoppingCart className="w-3.5 h-3.5" />
             <span>Enviar Faltantes a Compras</span>
@@ -89,7 +89,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
 
       {/* Materials Progress & Filter Subtabs */}
       {computedData.consolidatedIngredients.length > 0 && (
-        <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5 space-y-3">
+        <div className="bg-slate-950/70 border border-slate-800 p-3.5 space-y-3">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
             <div className="flex items-center gap-2 flex-wrap">
               <span className="text-xs font-bold text-slate-400">Ver:</span>
@@ -197,7 +197,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
           )}
         </div>
       ) : displayList.length === 0 ? (
-        <div className="text-center py-10 bg-slate-950/40 rounded-xl border border-slate-800 text-slate-400 text-xs space-y-2">
+        <div className="text-center py-10 bg-slate-950/40 border border-slate-800 text-slate-400 text-xs space-y-2">
           {materialsFilter === 'needed' ? (
             <>
               <CheckCircle2 className="w-7 h-7 text-emerald-400 mx-auto" />
@@ -208,7 +208,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
             <>
               <Package className="w-7 h-7 text-slate-600 mx-auto" />
               <p className="font-semibold text-slate-400">No has marcado ningún material como obtenido aún.</p>
-              <p className="text-slate-500">Haz clic en el botón de check "✓" de los materiales que ya tengas.</p>
+              <p className="text-slate-500">Haz clic en el botón de verificación de los materiales que ya tengas.</p>
             </>
           ) : (
             <p>No hay materiales disponibles.</p>
@@ -223,7 +223,7 @@ export const DofusbookMaterialsList: React.FC<DofusbookMaterialsListProps> = ({
             return (
               <div
                 key={mat.itemId}
-                className={`border rounded-xl p-2.5 flex items-center justify-between gap-2 transition-all ${
+ className={`border p-2.5 flex items-center justify-between gap-2 transition-all ${
                   isMatObtained
                     ? 'bg-emerald-950/20 border-emerald-500/30 hover:border-emerald-500/50'
                     : 'bg-slate-950 border-slate-800 hover:border-slate-700'

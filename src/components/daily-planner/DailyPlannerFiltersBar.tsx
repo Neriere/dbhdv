@@ -5,7 +5,6 @@ import {
   Flame,
   ShieldCheck,
   Vault,
-  Tag,
   RotateCcw,
 } from 'lucide-react';
 import { DOFUS_JOBS } from '../../data/dofusJobs';
@@ -23,8 +22,6 @@ interface DailyPlannerFiltersBarProps {
   setFilterOutliers: (val: boolean) => void;
   useBankResources: boolean;
   setUseBankResources: (val: boolean) => void;
-  avoidAlreadyListed: boolean;
-  setAvoidAlreadyListed: (val: boolean) => void;
   selectedJobFilter: number | 'all';
   setSelectedJobFilter: (job: number | 'all') => void;
   minRoiFilter: number;
@@ -51,8 +48,6 @@ export const DailyPlannerFiltersBar: React.FC<DailyPlannerFiltersBarProps> = ({
   setFilterOutliers,
   useBankResources,
   setUseBankResources,
-  avoidAlreadyListed,
-  setAvoidAlreadyListed,
   selectedJobFilter,
   setSelectedJobFilter,
   minRoiFilter,
@@ -167,23 +162,6 @@ export const DailyPlannerFiltersBar: React.FC<DailyPlannerFiltersBarProps> = ({
           <span className={`font-semibold flex items-center gap-1 ${useBankResources ? 'text-amber-400' : 'text-slate-400'}`}>
             <Vault className="w-3.5 h-3.5 text-amber-400" />
             Descontar de Mi Banco al Poner
-          </span>
-        </label>
-
-        {/* Toggle Evitar ítems ya en HDV */}
-        <label
-          className="inline-flex items-center gap-1.5 cursor-pointer select-none pl-2 border-l border-slate-800"
-          title="Prioriza objetos que no tienes actualmente a la venta en mercadillo para diversificar y evitar saturar tus propios lotes"
-        >
-          <input
-            type="checkbox"
-            checked={avoidAlreadyListed}
-            onChange={(e) => setAvoidAlreadyListed(e.target.checked)}
-            className="w-3.5 h-3.5 rounded border-slate-700 bg-slate-950 text-sky-500 focus:ring-sky-400/50 cursor-pointer"
-          />
-          <span className={`font-semibold flex items-center gap-1 ${avoidAlreadyListed ? 'text-sky-400' : 'text-slate-400'}`}>
-            <Tag className="w-3.5 h-3.5 text-sky-400" />
-            Evitar ya en HDV
           </span>
         </label>
 

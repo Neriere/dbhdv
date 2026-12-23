@@ -129,7 +129,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
         {/* Header */}
         <div className="px-5 py-4 border-b border-slate-800 bg-slate-950/80 flex items-center justify-between gap-3 shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
+            <div className="w-10 h-10 bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
               <History className="w-5 h-5" />
             </div>
             <div>
@@ -150,14 +150,14 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
           <div className="flex items-center gap-2">
             <button
               onClick={() => loadData(page, filterType, searchTerm)}
-              className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-colors"
+ className="p-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-colors"
               title="Refrescar historial"
             >
               <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin text-amber-400' : ''}`} />
             </button>
             <button
               onClick={onClose}
-              className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-colors"
+ className="p-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-colors"
             >
               <X className="w-5 h-5" />
             </button>
@@ -182,7 +182,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Buscar objeto por nombre o ID..."
-              className="w-full pl-9 pr-8 py-1.5 bg-slate-950 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500/50"
+ className="w-full pl-9 pr-8 py-1.5 bg-slate-950 border border-slate-800 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500/50"
             />
             {searchTerm && (
               <button
@@ -205,7 +205,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
                 setFilterType('all');
                 setPage(1);
               }}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all shrink-0 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all shrink-0 ${
                 filterType === 'all'
                   ? 'bg-amber-500/20 border-amber-500 text-amber-300'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -218,7 +218,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
                 setFilterType('increased');
                 setPage(1);
               }}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${
                 filterType === 'increased'
                   ? 'bg-emerald-500/20 border-emerald-500 text-emerald-300'
                   : 'bg-slate-950 border-slate-800 text-emerald-400/80 hover:text-white'
@@ -232,7 +232,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
                 setFilterType('decreased');
                 setPage(1);
               }}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${
                 filterType === 'decreased'
                   ? 'bg-rose-500/20 border-rose-500 text-rose-300'
                   : 'bg-slate-950 border-slate-800 text-rose-400/80 hover:text-white'
@@ -252,7 +252,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
               <span className="text-xs font-semibold">Cargando historial de precios...</span>
             </div>
           ) : entries.length === 0 ? (
-            <div className="py-20 text-center text-slate-400 space-y-3 bg-slate-950/40 rounded-2xl border border-slate-800/80 p-8">
+            <div className="py-20 text-center text-slate-400 space-y-3 bg-slate-950/40 border border-slate-800/80 p-8">
               <History className="w-10 h-10 text-slate-600 mx-auto" />
               <h4 className="text-base font-bold text-white">Sin registros en el historial</h4>
               <p className="text-xs text-slate-500 max-w-sm mx-auto">
@@ -268,18 +268,18 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
 
                 const dummyItem = {
                   id: entry.itemId,
-                  iconId: entry.itemIconId,
+                  iconId: entry.itemIconId || entry.itemId,
                   name: { es: entry.itemName || `Objeto #${entry.itemId}` },
-                } as any;
+                };
 
                 return (
                   <div
                     key={entry.id}
-                    className="bg-slate-950 border border-slate-800/80 hover:border-slate-700 rounded-2xl p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-colors shadow-sm"
+ className="bg-slate-950 border border-slate-800/80 hover:border-slate-700 p-3 sm:p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition-colors shadow-sm"
                   >
                     {/* Item Info */}
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative">
+                      <div className="w-10 h-10 bg-slate-900 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative">
                         <img
                           src={getItemIconUrl(dummyItem)}
                           alt={entry.itemName || 'Objeto'}
@@ -373,7 +373,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
                         <button
                           disabled={isReverting}
                           onClick={() => handleRevert(entry)}
-                          className="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1.5 transition-all shrink-0 disabled:opacity-50"
+ className="px-2.5 py-1.5 bg-slate-900 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1.5 transition-all shrink-0 disabled:opacity-50"
                           title={`Revertir precio a ${entry.oldPrice.toLocaleString('es-ES')} K`}
                         >
                           {isReverting ? (
@@ -432,7 +432,7 @@ export const GlobalPriceHistoryModal: React.FC<GlobalPriceHistoryModalProps> = (
 
           <button
             onClick={onClose}
-            className="px-4 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold transition-colors"
+ className="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-white font-bold transition-colors"
           >
             Cerrar
           </button>

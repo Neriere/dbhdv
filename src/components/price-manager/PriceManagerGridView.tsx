@@ -96,15 +96,15 @@ export const PriceManagerGridView: React.FC<PriceManagerGridViewProps> = ({
         return (
           <div
             key={item.id}
-            className={`bg-slate-900 border rounded-2xl p-3.5 transition-all flex flex-col justify-between gap-3 relative shadow-md ${
+ className={`bg-slate-900 border p-3.5 transition-all flex flex-col justify-between gap-3 relative shadow-md ${
               currentPrice > 0
-                ? 'border-amber-500/40 bg-gradient-to-b from-amber-950/20 to-slate-900'
+                ? 'border-amber-500/50 bg-slate-900 border-l-4 border-l-amber-400'
                 : 'border-slate-800 hover:border-slate-700'
             }`}
           >
             {/* Top Item Row */}
             <div className="flex items-start gap-3">
-              <div className="w-11 h-11 rounded-xl bg-slate-950 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative">
+              <div className="w-11 h-11 bg-slate-950 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative">
                 {BASE_RUNES_BY_ID[item.id] ? (
                   <RuneIcon rune={BASE_RUNES_BY_ID[item.id]} size="md" />
                 ) : (
@@ -235,7 +235,7 @@ export const PriceManagerGridView: React.FC<PriceManagerGridViewProps> = ({
                     }}
                     placeholder="Precio en Kamas..."
                     title={formatUpdatedAtLabel(item.id)}
-                    className="w-full pl-3 pr-8 py-2 bg-slate-950 border border-slate-700 rounded-xl text-sm font-mono font-black text-amber-300 placeholder-slate-600 focus:outline-none focus:border-amber-400 transition-colors"
+ className="w-full pl-3 pr-8 py-2 bg-slate-950 border border-slate-700 text-sm font-mono font-black text-amber-300 placeholder-slate-600 focus:outline-none focus:border-amber-400 transition-colors"
                   />
                   <span className="absolute right-3 top-2 text-xs text-slate-400 font-bold font-mono">
                     K
@@ -256,7 +256,7 @@ export const PriceManagerGridView: React.FC<PriceManagerGridViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onAddToShoppingList(item, 1)}
-                  className={`p-2 rounded-xl border transition-all shrink-0 cursor-pointer ${
+ className={`p-2 border transition-all shrink-0 cursor-pointer ${
                     isAddedCart
                       ? 'bg-emerald-500/25 border-emerald-500/50 text-emerald-300'
                       : 'bg-slate-950 hover:bg-emerald-500/20 border-slate-800 hover:border-emerald-500/40 text-slate-400 hover:text-emerald-300'
@@ -273,7 +273,7 @@ export const PriceManagerGridView: React.FC<PriceManagerGridViewProps> = ({
                 {/* Sales Volume Button */}
                 <button
                   onClick={() => onOpenSalesVolume(item)}
-                  className="p-2 rounded-xl bg-slate-950 hover:bg-sky-500/20 border border-slate-800 hover:border-sky-500/40 text-slate-400 hover:text-sky-300 transition-all shrink-0 cursor-pointer"
+ className="p-2 bg-slate-950 hover:bg-sky-500/20 border border-slate-800 hover:border-sky-500/40 text-slate-400 hover:text-sky-300 transition-all shrink-0 cursor-pointer"
                   title="Registrar / editar volumen de ventas (24h, 7d, 30d)"
                 >
                   <Activity className="w-3.5 h-3.5" />
@@ -282,7 +282,7 @@ export const PriceManagerGridView: React.FC<PriceManagerGridViewProps> = ({
                 {/* Price History Button */}
                 <button
                   onClick={() => onOpenItemHistory(item)}
-                  className="p-2 rounded-xl bg-slate-950 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 transition-all shrink-0 cursor-pointer"
+ className="p-2 bg-slate-950 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 transition-all shrink-0 cursor-pointer"
                   title="Ver historial de cambios de este objeto"
                 >
                   <History className="w-3.5 h-3.5" />

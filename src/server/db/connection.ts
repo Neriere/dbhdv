@@ -1,11 +1,17 @@
 import "dotenv/config";
 import { EventEmitter } from "events";
-import { createClient, type Client } from "@libsql/client";
+import { createClient, type Client, type InStatement, type TransactionMode, type Transaction } from "@libsql/client";
 
 export const marketEvents = new EventEmitter();
 marketEvents.setMaxListeners(100);
 
 export function resolveDbUrl(): string {
+  if (process.env.DBHDV_TEST_DB_URL && process.env.DBHDV_TEST_DB_URL.trim()) {
+    return process.env.DBHDV_TEST_DB_URL.trim();
+  }
+  if (process.env.NODE_ENV === "test") {
+    return "file::memory:";
+  }
   const customUrl =
     process.env.TURSO_DATABASE_URL ||
     process.env.LIBSQL_URL ||
@@ -21,6 +27,9 @@ export function resolveDbUrl(): string {
 }
 
 export function resolveDbAuthToken(): string | undefined {
+  if (resolveDbUrl().startsWith("file:")) {
+    return undefined;
+  }
   const token =
     process.env.TURSO_AUTH_TOKEN ||
     process.env.LIBSQL_AUTH_TOKEN ||
@@ -35,7 +44,7 @@ function wrapWithSlowQueryLogger(client: Client): Client {
   const origExecute = client.execute.bind(client);
   const origBatch = client.batch.bind(client);
 
-  client.execute = async (stmt: any) => {
+  client.execute = async (stmt: InStatement) => {
     const start = Date.now();
     try {
       return await origExecute(stmt);
@@ -48,7 +57,7 @@ function wrapWithSlowQueryLogger(client: Client): Client {
     }
   };
 
-  client.batch = async (stmts: any[], mode?: any) => {
+  client.batch = async (stmts: InStatement[], mode?: TransactionMode) => {
     const start = Date.now();
     try {
       return await origBatch(stmts, mode);
@@ -79,8 +88,8 @@ export function createResilientDbClient(): Client {
   return {
     execute: async () => emptyResult,
     executeMultiple: async () => {},
-    batch: async (stmts: any[]) => (stmts || []).map(() => emptyResult),
-    transaction: async () => ({} as any),
+    batch: async (stmts: InStatement[]) => (stmts || []).map(() => emptyResult),
+    transaction: async () => ({} as unknown as Transaction),
     close: () => {},
     closed: false,
     protocol: "http",

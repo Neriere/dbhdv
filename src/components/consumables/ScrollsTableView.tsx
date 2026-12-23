@@ -59,7 +59,7 @@ export const ScrollsTableView: React.FC<ScrollsTableViewProps> = ({
   };
 
   return (
-    <div className="bg-slate-900/70 border border-slate-800/90 rounded-2xl overflow-hidden shadow-lg">
+    <div className="bg-slate-900/70 border border-slate-800/90 overflow-hidden shadow-lg">
       <div className="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between">
         <div className="flex items-center gap-2">
           <Coins className="w-4 h-4 text-amber-400" />
@@ -174,12 +174,12 @@ export const ScrollsTableView: React.FC<ScrollsTableViewProps> = ({
                         )}
                         {isTopRatio && (
                           <span className="text-[10px] px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold">
-                            🥇 Max K/Seb
+                            Max K/Seb
                           </span>
                         )}
                         {isTopVolume && (
                           <span className="text-[10px] px-1.5 py-0.2 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30 font-bold">
-                            ⚡ Max Salida
+                            Max Salida
                           </span>
                         )}
                       </div>
@@ -292,7 +292,7 @@ export const ScrollsTableView: React.FC<ScrollsTableViewProps> = ({
                   <td className="py-2 px-3 text-center font-mono">
                     <div
                       onClick={() => onOpenSalesVolume(scroll)}
-                      className="cursor-pointer group inline-flex flex-col items-center justify-center px-2.5 py-1 rounded-xl hover:bg-slate-800/80 transition-all border border-transparent hover:border-slate-700"
+ className="cursor-pointer group inline-flex flex-col items-center justify-center px-2.5 py-1 hover:bg-slate-800/80 transition-all border border-transparent hover:border-slate-700"
                       title="Haz clic para registrar o editar ventas en 24 horas, 7 días y 30 días"
                     >
                       <div className="flex items-center gap-1 font-mono text-xs font-semibold">

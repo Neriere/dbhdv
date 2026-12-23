@@ -15,6 +15,7 @@ import {
   AlertCircle,
   Tag,
 } from 'lucide-react';
+import { PriceProfile } from '../../types';
 import { groupPriceProfilesByCategory } from '../../utils/serverUtils';
 import {
   PriceFilterCategory,
@@ -26,7 +27,7 @@ import {
 interface PriceManagerFiltersProps {
   searchTerm: string;
   setSearchTerm: (term: string) => void;
-  priceProfiles: Array<{ id: number; name: string; category?: string }>;
+  priceProfiles: PriceProfile[];
   activePriceProfileId: number;
   onChangeProfile: (profileId: number) => void;
   viewMode: 'table' | 'grid';
@@ -73,7 +74,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Buscar recurso por nombre o ID..."
-            className="w-full pl-10 pr-10 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs font-medium text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 transition-colors shadow-inner font-sans"
+ className="w-full pl-10 pr-10 py-2 bg-slate-950 border border-slate-800 text-xs font-medium text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 transition-colors shadow-inner font-sans"
           />
           {searchTerm && (
             <button
@@ -92,10 +93,10 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
           onChange={(event) => {
             onChangeProfile(Number(event.target.value));
           }}
-          className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-xs font-bold text-slate-200 focus:outline-none focus:border-amber-500 shadow-inner cursor-pointer"
+ className="w-full px-3 py-2 bg-slate-950 border border-slate-800 text-xs font-bold text-slate-200 focus:outline-none focus:border-amber-500 shadow-inner cursor-pointer"
           title="Servidor o perfil de precios"
         >
-          {groupPriceProfilesByCategory(priceProfiles as any).map((group) => (
+          {groupPriceProfilesByCategory(priceProfiles).map((group) => (
             <optgroup
               key={group.category}
               label={`── ${group.label} ──`}
@@ -122,7 +123,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
           </span>
           <div className="flex items-center gap-3">
             {/* View Mode Toggle: Tabla / Tarjetas */}
-            <div className="flex items-center bg-slate-950 p-0.5 rounded-xl border border-slate-800">
+            <div className="flex items-center bg-slate-950 p-0.5 border border-slate-800">
               <button
                 type="button"
                 onClick={() => setViewMode('table')}
@@ -166,7 +167,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
           <div className="flex items-center gap-2 flex-wrap">
             <button
               onClick={() => setActiveScope('resources_only')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeScope === 'resources_only'
                   ? 'bg-teal-500/20 border-teal-500 text-teal-300 shadow-md font-black ring-1 ring-teal-400/50'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-teal-300 hover:border-teal-500/40'
@@ -177,7 +178,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveScope('craftable_only')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeScope === 'craftable_only'
                   ? 'bg-violet-500/20 border-violet-500 text-violet-300 shadow-md font-black ring-1 ring-violet-400/50'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-violet-300 hover:border-violet-500/40'
@@ -188,7 +189,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveScope('all_scope')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all ${
                 activeScope === 'all_scope'
                   ? 'bg-amber-500/20 border-amber-500 text-amber-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -244,7 +245,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
                   onClick={() => {
                     setActiveCategory(isActive ? 'all' : cat.id);
                   }}
-                  className={`p-2 rounded-xl border text-left text-xs font-bold transition-all flex items-center justify-between gap-1.5 ${
+ className={`p-2 border text-left text-xs font-bold transition-all flex items-center justify-between gap-1.5 ${
                     isActive
                       ? `${cat.color} border-current shadow-md bg-amber-500/20 text-amber-300 font-black`
                       : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white hover:border-slate-700'
@@ -275,7 +276,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
           <div className="flex items-center gap-2 flex-wrap">
             <button
               onClick={() => setActiveCategory('dofus')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeCategory === 'dofus'
                   ? 'bg-amber-500/25 border-amber-400 text-amber-200 shadow-md font-black ring-1 ring-amber-400/50'
                   : 'bg-slate-950 border-slate-800 text-amber-400 hover:text-amber-300 hover:border-amber-500/40'
@@ -286,7 +287,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveCategory('runes')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeCategory === 'runes'
                   ? 'bg-purple-500/20 border-purple-500 text-purple-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -297,7 +298,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveCategory('equipment')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all ${
                 activeCategory === 'equipment'
                   ? 'bg-sky-500/20 border-sky-500 text-sky-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -307,7 +308,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveCategory('craft_ingredients')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeCategory === 'craft_ingredients'
                   ? 'bg-amber-500/20 border-amber-500 text-amber-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -318,7 +319,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveCategory('monsters')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all ${
                 activeCategory === 'monsters'
                   ? 'bg-orange-500/20 border-orange-500 text-orange-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -337,7 +338,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
           <div className="flex items-center gap-2 flex-wrap">
             <button
               onClick={() => setActiveCategory('without_price')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeCategory === 'without_price'
                   ? 'bg-rose-500/20 border-rose-500 text-rose-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'
@@ -348,7 +349,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveCategory('has_price')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all flex items-center gap-1.5 ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all flex items-center gap-1.5 ${
                 activeCategory === 'has_price'
                   ? 'bg-emerald-500/20 border-emerald-500 text-emerald-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-emerald-400 hover:text-white'
@@ -359,7 +360,7 @@ export const PriceManagerFilters: React.FC<PriceManagerFiltersProps> = ({
             </button>
             <button
               onClick={() => setActiveCategory('all')}
-              className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all ${
                 activeCategory === 'all'
                   ? 'bg-amber-500/20 border-amber-500 text-amber-300 shadow-sm font-black'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-white'

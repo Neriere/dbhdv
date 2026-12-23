@@ -25,6 +25,7 @@ export interface DofusItemType {
   id: number;
   name: DofusText;
   superCategoryId?: number;
+  superTypeId?: number;
   categoryId?: number;
 }
 
@@ -33,6 +34,7 @@ export interface DofusItem {
   name: DofusText;
   description?: DofusText;
   typeId: number;
+  superTypeId?: number;
   type?: DofusItemType;
   level: number;
   iconId: number;
@@ -48,6 +50,27 @@ export interface DofusItem {
   craftFeasibleCriterion?: string;
   exchangeable?: boolean;
   isSaleable?: boolean;
+  itemSetId?: number;
+  recyclingNuggets?: number;
+  realWeight?: number;
+  dropMonsters?: string[];
+  dropMonstersCount?: number;
+}
+
+export interface DofusItemSetBonusEffect {
+  effectId: number;
+  characteristic: number;
+  from: number;
+  to: number;
+}
+
+export interface DofusItemSetSummary {
+  id: number;
+  nameEs: string;
+  nameFr: string;
+  itemIds: number[];
+  bonusTiersCount: number;
+  bonusEffectsByPieces?: Record<string, DofusItemSetBonusEffect[]>;
 }
 
 export interface DofusRecipeIngredient {
@@ -129,6 +152,9 @@ export interface SyncStatus {
   currentStep?: string;
   totalSteps?: number;
   currentStepIndex?: number;
+  gameVersion?: string;
+  patchBuildDate?: string;
+  patchSource?: string;
 }
 
 export type ServerCategory =
@@ -360,12 +386,17 @@ export interface ItemSalesVolume {
   sales24h?: number;
   sales7d?: number;
   sales30d?: number;
+  sales360d?: number;
   price24h?: number;
   price7d?: number;
   price30d?: number;
+  price360d?: number;
   median24h?: number;
   median7d?: number;
   median30d?: number;
+  median360d?: number;
+  quotation360dDaysObserved?: number;
+  is360dLowConfidence?: boolean;
   avgDailySales?: number;
   estimatedDaysToSell?: number;
   suggestedPrice?: number;

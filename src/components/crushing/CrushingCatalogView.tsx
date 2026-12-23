@@ -107,7 +107,7 @@ export const CrushingCatalogView: React.FC<CrushingCatalogViewProps> = ({
 
       {/* User Jobs Global Filter Notice */}
       {isUserJobsEnabled && (
-        <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-xs shadow-sm animate-fade-in">
+        <div className="flex items-center justify-between gap-3 px-4 py-2.5 bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 text-xs shadow-sm animate-fade-in">
           <div className="flex items-center gap-2.5 min-w-0">
             <div className="w-6 h-6 rounded-lg bg-emerald-500/20 flex items-center justify-center shrink-0">
               <Briefcase className="w-3.5 h-3.5 text-emerald-400" />
@@ -134,7 +134,7 @@ export const CrushingCatalogView: React.FC<CrushingCatalogViewProps> = ({
 
       {/* Catalog Grid Cards */}
       {paginatedCatalogItems.length === 0 ? (
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-12 text-center space-y-3">
+        <div className="bg-slate-900 border border-slate-800 p-12 text-center space-y-3">
           <Sparkles className="w-12 h-12 text-slate-600 mx-auto" />
           <h3 className="text-lg font-bold text-white">No se encontraron equipables</h3>
           <p className="text-sm text-slate-400 max-w-md mx-auto">
@@ -142,7 +142,7 @@ export const CrushingCatalogView: React.FC<CrushingCatalogViewProps> = ({
           </p>
           <button
             onClick={onClearAllFilters}
-            className="px-5 py-2.5 bg-purple-600 text-white font-black rounded-xl text-sm hover:bg-purple-500 transition-colors inline-block shadow-lg"
+ className="px-5 py-2.5 bg-purple-600 text-white font-black text-sm hover:bg-purple-500 transition-colors inline-block shadow-lg"
           >
             Limpiar Filtros
           </button>
@@ -165,7 +165,7 @@ export const CrushingCatalogView: React.FC<CrushingCatalogViewProps> = ({
           <button
             disabled={currentPage === 1}
             onClick={() => setCurrentPage((p) => Math.max(1, p - 1))}
-            className="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all flex items-center gap-1"
+ className="px-3.5 py-2 text-xs sm:text-sm font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all flex items-center gap-1"
           >
             <ChevronLeft className="w-4 h-4" /> Anterior
           </button>
@@ -189,7 +189,7 @@ export const CrushingCatalogView: React.FC<CrushingCatalogViewProps> = ({
                     )}
                     <button
                       onClick={() => setCurrentPage(pageNum)}
-                      className={`w-9 h-9 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+ className={`w-9 h-9 text-xs sm:text-sm font-bold transition-all ${
                         currentPage === pageNum
                           ? 'bg-amber-500 text-slate-950 font-black shadow'
                           : 'bg-slate-900 text-slate-300 hover:text-white border border-slate-800'
@@ -205,7 +205,7 @@ export const CrushingCatalogView: React.FC<CrushingCatalogViewProps> = ({
           <button
             disabled={currentPage === totalPages}
             onClick={() => setCurrentPage((p) => Math.min(totalPages, p + 1))}
-            className="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all flex items-center gap-1"
+ className="px-3.5 py-2 text-xs sm:text-sm font-bold bg-slate-900 border border-slate-800 text-slate-300 hover:text-white disabled:opacity-40 disabled:pointer-events-none transition-all flex items-center gap-1"
           >
             Siguiente <ChevronRight className="w-4 h-4" />
           </button>

@@ -10,6 +10,7 @@ import {
 } from '../../services/dofusDbService';
 import { CrushingResult } from '../../data/dofusRuneWeights';
 import { CrushingStrategyHero } from './CrushingStrategyHero';
+import { CrushingNuggetsBar } from './CrushingNuggetsBar';
 import { RecipeSidebar, RecipeIngredientDetail } from './RecipeSidebar';
 import { CrushingRunesTable } from './CrushingRunesTable';
 
@@ -121,10 +122,10 @@ export const CrushingDetailView: React.FC<CrushingDetailViewProps> = ({
               setDetailSearchQuery(e.target.value);
               setIsDetailSearchOpen(true);
             }}
-            className="w-full bg-slate-950 border border-slate-800 rounded-xl pl-9 pr-8 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-amber-500"
+ className="w-full bg-slate-950 border border-slate-800 pl-9 pr-8 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-amber-500"
           />
           {isDetailSearchOpen && (
-            <div className="absolute top-full left-0 right-0 mt-1 bg-slate-950 border border-slate-800 rounded-xl shadow-2xl overflow-hidden max-h-60 overflow-y-auto z-50 divide-y divide-slate-800/60">
+            <div className="absolute top-full left-0 right-0 mt-1 bg-slate-950 border border-slate-800 shadow-2xl overflow-hidden max-h-60 overflow-y-auto z-50 divide-y divide-slate-800/60">
               {detailSearchResults.map((it) => (
                 <div
                   key={it.id}
@@ -174,6 +175,16 @@ export const CrushingDetailView: React.FC<CrushingDetailViewProps> = ({
         onResetStatsPreset={onResetStatsPreset}
         onSelectRecipeForCalculator={onSelectRecipeForCalculator}
         onOpenCoeffManager={onOpenDofocusModal}
+      />
+
+      <CrushingNuggetsBar
+        selectedItem={selectedItem}
+        marketPrices={marketPrices}
+        craftCost={crushingSimulation.craftCost}
+        bestRuneNetValue={Math.max(
+          crushingSimulation.normalNetProfit,
+          crushingSimulation.bestFocusOption?.netProfit ?? -Infinity,
+        )}
       />
 
       {/* Main Content Layout: Left Compact Recipe | Right Main Runes Focus Table */}

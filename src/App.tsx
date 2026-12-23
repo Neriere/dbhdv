@@ -50,11 +50,6 @@ const PriceManager = lazy(() =>
     default: m.PriceManager,
   }))
 );
-const BankCraftingView = lazy(() =>
-  import('./components/BankCraftingView').then((m) => ({
-    default: m.BankCraftingView,
-  }))
-);
 const TreasureHuntCalculator = lazy(() =>
   import('./components/TreasureHuntCalculator').then((m) => ({
     default: m.TreasureHuntCalculator,
@@ -83,16 +78,7 @@ const AppFooter = (
     <div className="max-w-full px-4 sm:px-6 flex items-center justify-between gap-3">
       <span className="text-slate-500 font-mono text-[11px]">DBHDV v2.2 · Dofus 3.8</span>
       <p className="hidden sm:block text-slate-500">
-        Catálogo vía{' '}
-        <a
-          href="https://api.dofusdb.fr"
-          target="_blank"
-          rel="noreferrer"
-          className="text-slate-400 hover:text-amber-400 transition-colors underline"
-        >
-          DofusDB
-        </a>{' '}
-        &middot; Persistencia SQL Local / Turso
+        Catálogo cliente local Dofus 3.8 &middot; Persistencia SQL Local / Turso
       </p>
     </div>
   </footer>
@@ -156,18 +142,9 @@ export default function App() {
             />
           )}
 
-          {activeTab === 'bank' && (
-            <BankCraftingView
-              onSelectRecipeForCalculator={handleSelectRecipeForCalculator}
-              onSelectForCrushing={handleSelectForCrushing}
-              onNavigateToShopping={() => handleSetActiveTab('shopping')}
-            />
-          )}
-
           {activeTab === 'treasure_maps' && (
             <TreasureHuntCalculator
               onNavigateToShopping={() => handleSetActiveTab('shopping')}
-              onNavigateToBank={() => handleSetActiveTab('bank')}
             />
           )}
 
@@ -208,9 +185,7 @@ export default function App() {
 
           {activeTab === 'consumables' && <ConsumablesCharacteristicView />}
 
-          {activeTab === 'importer' && (
-            <DofusImporter onSyncComplete={() => handleSetActiveTab('recipes')} />
-          )}
+          {activeTab === 'importer' && <DofusImporter />}
         </Suspense>
       </div>
     </AppShell>

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 exporters/html_viewer.py
-Generación y apertura de visores HTML locales para almacén e historial de ventas.
+Generación y apertura del visor HTML local para almacén unificado.
 """
 import os
 import sys
@@ -16,10 +16,7 @@ from core.config import (
     VIEWER_DIR,
     VIEWER_HTML,
     GENERATOR_SCRIPT,
-    SALES_VIEWER_HTML,
-    SALES_GENERATOR_SCRIPT,
     INVENTORY_OUTPUT,
-    SALES_OUTPUT,
     log_sniffer_event,
 )
 
@@ -364,52 +361,5 @@ def open_storage_viewer(data_dict=None):
             print(f"  [OK] Dashboard de almacén generado y abierto en tu navegador: {fallback_file}")
         except Exception as e2:
             print(f"  [Error]: {e2}")
-    input("\nPresiona Enter para continuar...")
-
-def open_sales_viewer(data_dict=None):
-    if not data_dict and os.path.exists(SALES_OUTPUT):
-        try:
-            with open(SALES_OUTPUT, "r", encoding="utf-8") as f:
-                data_dict = json.load(f)
-        except Exception:
-            pass
-
-    if not data_dict and not os.path.exists(SALES_OUTPUT):
-        print("\n  [Aviso] Aún no se ha capturado el historial de ventas.")
-        print("  -> Ejecuta la opción [3] del menú ('Sniffer Historial de Ventas')")
-        print("     y abre la pestaña 'HISTORIAL' en Dofus Unity para capturar las ventas.")
-        input("\nPresiona Enter para continuar...")
-        return
-
-    print("\n[Visor] Procesando historial de ventas y abriendo dashboard interactivo...")
-    try:
-        if not os.path.exists(SALES_GENERATOR_SCRIPT):
-            ensure_viewer_generator(SALES_GENERATOR_SCRIPT, "generar_visor_historial.py")
-
-        if os.path.exists(SALES_GENERATOR_SCRIPT):
-            import importlib.util
-            spec = importlib.util.spec_from_file_location("generar_visor_historial", SALES_GENERATOR_SCRIPT)
-            mod = importlib.util.module_from_spec(spec)
-            spec.loader.exec_module(mod)
-            if hasattr(mod, "process_and_open_viewer"):
-                sig = inspect.signature(mod.process_and_open_viewer)
-                if "auto_open" in sig.parameters:
-                    res_path = mod.process_and_open_viewer(data_dict, auto_open=False)
-                    target_file = res_path if (res_path and os.path.exists(res_path)) else SALES_VIEWER_HTML
-                    launch_html_file(target_file)
-                else:
-                    res_path = mod.process_and_open_viewer(data_dict)
-                    target_file = res_path if (res_path and os.path.exists(res_path)) else SALES_VIEWER_HTML
-                print(f"  [OK] Dashboard de historial abierto en tu navegador: {target_file}")
-                input("\nPresiona Enter para continuar...")
-                return
-
-        if os.path.exists(SALES_VIEWER_HTML):
-            launch_html_file(SALES_VIEWER_HTML)
-            print(f"  [OK] Visor de ventas abierto en tu navegador: {SALES_VIEWER_HTML}")
-        else:
-            print(f"  [Aviso] No se encontró el archivo del visor en {SALES_VIEWER_HTML}.")
-    except Exception as e:
-        print(f"  [Error abriendo visor de historial]: {e}")
     input("\nPresiona Enter para continuar...")
 

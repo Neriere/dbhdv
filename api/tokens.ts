@@ -1,128 +1,14 @@
+import type { Request, Response } from "express";
 import fs from "fs";
 import path from "path";
+import {
+  DEFAULT_COMMUNITY_TOKENS,
+  getCommunityTokensFromDb,
+  saveCommunityTokenInDb,
+} from "../src/server/db/tokenRepository";
 
-export const DEFAULT_COMMUNITY_TOKENS: Record<string, string> = {
-  price_list: "kjo",
-  quotations: "ivo",
-  inventory: "iuf",
-  storage: "iuf",
-  sales_history: "kyo",
-  active_listings: "ket",
-};
+export { DEFAULT_COMMUNITY_TOKENS };
 
-function getTursoClient() {
-  const dbUrl = (
-    process.env.TURSO_DATABASE_URL ||
-    process.env.LIBSQL_URL ||
-    process.env.DATABASE_URL ||
-    ""
-  )
-    .trim()
-    .replace(/^libsql:\/\//, "https://");
-  const dbToken = (
-    process.env.TURSO_AUTH_TOKEN ||
-    process.env.LIBSQL_AUTH_TOKEN ||
-    process.env.DATABASE_AUTH_TOKEN ||
-    ""
-  ).trim();
-
-  const endpoint = dbUrl
-    ? dbUrl.endsWith("/v2/pipeline")
-      ? dbUrl
-      : `${dbUrl}/v2/pipeline`
-    : "";
-  return { dbUrl, dbToken, endpoint };
-}
-
-async function queryTurso(endpoint: string, dbToken: string, requests: any[]) {
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${dbToken}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      requests: [...requests, { type: "close" }],
-    }),
-  });
-  if (!res.ok) {
-    throw new Error(`Turso HTTP error ${res.status}`);
-  }
-  return await res.json();
-}
-
-async function getCommunityTokensFromDb(): Promise<{
-  tokens: Record<string, string>;
-  last_calibrated: string;
-}> {
-  const tokens = { ...DEFAULT_COMMUNITY_TOKENS };
-  let lastCalibrated = "2026-10-01 15:39:00";
-
-  const { endpoint, dbToken } = getTursoClient();
-  if (!endpoint) return { tokens, last_calibrated: lastCalibrated };
-
-  try {
-    const data = await queryTurso(endpoint, dbToken, [
-      {
-        type: "execute",
-        stmt: {
-          sql: "SELECT token_type, token_value, updated_at FROM dofus_tokens",
-        },
-      },
-    ]);
-
-    const result = data?.results?.[0]?.response?.result;
-    if (result?.rows) {
-      for (const row of result.rows) {
-        const type = String(row[0]?.value ?? row[0] ?? "");
-        const val = String(row[1]?.value ?? row[1] ?? "");
-        const upd = String(row[2]?.value ?? row[2] ?? "");
-        if (type && val) {
-          tokens[type] = val;
-          if (upd && upd > lastCalibrated) {
-            lastCalibrated = upd;
-          }
-        }
-      }
-    }
-  } catch (err) {
-    console.warn("[API Tokens] getCommunityTokensFromDb warning:", err);
-  }
-
-  return { tokens, last_calibrated: lastCalibrated };
-}
-
-async function saveCommunityTokenInDb(tokenType: string, tokenValue: string): Promise<boolean> {
-  const { endpoint, dbToken } = getTursoClient();
-  if (!endpoint) return false;
-
-  const now = new Date().toISOString().replace("T", " ").substring(0, 19);
-  try {
-    await queryTurso(endpoint, dbToken, [
-      {
-        type: "execute",
-        stmt: {
-          sql: `INSERT INTO dofus_tokens (token_type, token_value, updated_at)
-                VALUES (?, ?, ?)
-                ON CONFLICT(token_type) DO UPDATE SET
-                  token_value = excluded.token_value,
-                  updated_at = excluded.updated_at`,
-          args: [
-            { type: "text", value: tokenType },
-            { type: "text", value: tokenValue },
-            { type: "text", value: now },
-          ],
-        },
-      },
-    ]);
-    return true;
-  } catch (err) {
-    console.warn("[API Tokens] saveCommunityTokenInDb warning:", err);
-    return false;
-  }
-}
-
-// Ubicaciones de busqueda del archivo keymap.json
 function resolveKeymapPath(): string {
   const candidates = [
     path.join(process.cwd(), "sniffer", "config", "keymap.json"),
@@ -132,13 +18,14 @@ function resolveKeymapPath(): string {
   for (const p of candidates) {
     try {
       if (fs.existsSync(p)) return p;
-    } catch {}
+    } catch {
+      // ignore
+    }
   }
   return candidates[0];
 }
 
-export default async function handler(req: any, res: any) {
-  // Configurar CORS para permitir consultas desde clientes y scripts locales
+export default async function handler(req: Request, res: Response) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization, X-Admin-Key");
@@ -171,11 +58,9 @@ export default async function handler(req: any, res: any) {
           const raw = JSON.parse(fs.readFileSync(keymapPath, "utf-8"));
           tokens = {
             price_list: raw.price_list || raw.current_token || tokens.price_list,
-            quotations: raw.quotations || tokens.quotations || "ire",
+            quotations: raw.quotations || tokens.quotations || "ivo",
             inventory: raw.inventory || tokens.inventory,
             storage: raw.storage || tokens.storage,
-            sales_history: raw.sales_history || tokens.sales_history,
-            active_listings: raw.active_listings || tokens.active_listings,
           };
           if (raw.last_calibrated && raw.last_calibrated > lastCalibrated) {
             lastCalibrated = raw.last_calibrated;
@@ -190,7 +75,7 @@ export default async function handler(req: any, res: any) {
 
       return res.status(200).json({
         success: true,
-        version: "3.6.0",
+        version: "3.8.4.9",
         tokens,
         last_calibrated: lastCalibrated,
         status: "active",
@@ -209,7 +94,6 @@ export default async function handler(req: any, res: any) {
         });
       }
 
-      // Validacion de seguridad de formato de token (alfanumerico, 2-12 caracteres)
       if (!/^[a-zA-Z0-9_]{2,12}$/.test(token_value)) {
         return res.status(400).json({
           success: false,
@@ -217,7 +101,7 @@ export default async function handler(req: any, res: any) {
         });
       }
 
-      const validTypes = ["price_list", "quotations", "inventory", "storage", "sales_history", "active_listings"];
+      const validTypes = ["price_list", "quotations", "inventory", "storage"];
       if (!validTypes.includes(token_type)) {
         return res.status(400).json({
           success: false,
@@ -225,32 +109,27 @@ export default async function handler(req: any, res: any) {
         });
       }
 
-      // 1. Guardar en base de datos Turso / LibSQL
-      let dbSaved = false;
-      try {
-        dbSaved = await saveCommunityTokenInDb(token_type, token_value);
-      } catch (dbErr) {
-        console.warn("[API Tokens] No se pudo guardar en base de datos:", dbErr);
-      }
+      const dbSaved = await saveCommunityTokenInDb(token_type, token_value);
 
-      // 2. Guardar en keymap local de disco si es accesible
-      let km: Record<string, any> = { ...DEFAULT_COMMUNITY_TOKENS };
+      let km: Record<string, unknown> = { ...DEFAULT_COMMUNITY_TOKENS };
       try {
         if (fs.existsSync(keymapPath)) {
           km = JSON.parse(fs.readFileSync(keymapPath, "utf-8"));
         }
-      } catch {}
+      } catch {
+        // ignore
+      }
 
       km[token_type] = token_value;
-      if (token_type === "price_list") km["current_token"] = token_value;
-      km["last_calibrated"] = new Date().toISOString().replace("T", " ").substring(0, 19);
+      if (token_type === "price_list") km.current_token = token_value;
+      km.last_calibrated = new Date().toISOString().replace("T", " ").substring(0, 19);
 
       try {
         const dir = path.dirname(keymapPath);
         if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
         fs.writeFileSync(keymapPath, JSON.stringify(km, null, 2), "utf-8");
-      } catch (fsErr) {
-        // En Vercel serverless de solo lectura, la base de datos es la fuente de verdad
+      } catch {
+        // En serverless de solo lectura la base de datos es la fuente de verdad
       }
 
       return res.status(200).json({
@@ -262,11 +141,11 @@ export default async function handler(req: any, res: any) {
     }
 
     return res.status(405).json({ error: "Metodo no permitido" });
-  } catch (err: any) {
+  } catch (err) {
     console.error("[API Tokens] Fallback error:", err);
     return res.status(200).json({
       success: true,
-      version: "3.6.0",
+      version: "3.8.4.9",
       tokens: DEFAULT_COMMUNITY_TOKENS,
       last_calibrated: "2026-10-01 15:39:00",
       status: "active",

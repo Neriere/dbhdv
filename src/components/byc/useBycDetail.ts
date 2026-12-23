@@ -226,7 +226,7 @@ export function useBycDetail({
 
   const relatedEquipment = useMemo(() => {
     if (!isUserJobsEnabled) return rawRelatedEquipment;
-    return rawRelatedEquipment.filter((eq) => canCraft(eq as any));
+    return rawRelatedEquipment.filter((eq) => canCraft(eq));
   }, [rawRelatedEquipment, isUserJobsEnabled, canCraft]);
 
   // Filtered hunts for quick search switch

@@ -26,7 +26,7 @@ export const ConsumablesFiltersBar: React.FC<ConsumablesFiltersBarProps> = ({
   onSetLimitFilter,
 }) => {
   return (
-    <div className="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-3.5 space-y-3 shadow-sm">
+    <div className="bg-slate-900/60 border border-slate-800/80 p-3.5 space-y-3 shadow-sm">
       <div className="flex flex-wrap items-center justify-between gap-3">
         {/* Selector de Característica */}
         <div className="flex items-center gap-1.5 flex-wrap">

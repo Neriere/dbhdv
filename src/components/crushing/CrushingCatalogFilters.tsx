@@ -20,6 +20,8 @@ import {
   Heart,
 } from 'lucide-react';
 import { BASE_RUNES_BY_ID } from '../../data/dofusRuneWeights';
+import { getLocalItemIconUrl } from '../../utils/iconUrl';
+import { SafeImage } from '../SafeImage';
 import {
   DateFilterOption,
   SortOption,
@@ -104,18 +106,14 @@ const renderStatGlyph = (type: string, color: string) => {
 const renderStatButtonIcon = (stat: StatFilterDef) => {
   const rune = stat.runeId ? BASE_RUNES_BY_ID[stat.runeId] : null;
   const iconId = rune?.iconId || stat.iconId || stat.runeId;
-  const primaryUrl = iconId ? `https://api.dofusdb.fr/img/items/${iconId}.png` : null;
+  const primaryUrl = iconId ? getLocalItemIconUrl(iconId) : null;
 
   if (primaryUrl) {
     return (
-      <img
+      <SafeImage
         src={primaryUrl}
         alt={stat.name}
         className="w-4 h-4 object-contain shrink-0"
-        loading="lazy"
-        onError={(e) => {
-          (e.currentTarget as HTMLElement).style.display = 'none';
-        }}
       />
     );
   }

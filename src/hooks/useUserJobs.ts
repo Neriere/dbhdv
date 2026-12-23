@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import {
   UserJobSettings,
+  UserJobCheckItem,
   getUserJobSettings,
   setUserJobLevel,
   setAllUserJobLevels,
@@ -15,9 +16,10 @@ export function useUserJobs() {
   const [settings, setSettings] = useState<UserJobSettings>(() => getUserJobSettings());
 
   useEffect(() => {
-    const handleUpdate = (e: any) => {
-      if (e?.detail) {
-        setSettings({ ...e.detail });
+    const handleUpdate = (e: Event) => {
+      const detail = (e as CustomEvent<UserJobSettings>).detail;
+      if (detail) {
+        setSettings({ ...detail });
       } else {
         setSettings(getUserJobSettings());
       }
@@ -41,17 +43,17 @@ export function useUserJobs() {
   }, []);
 
   const canCraft = useCallback(
-    (item: any) => canUserCraftItem(item, settings),
+    (item: UserJobCheckItem | null | undefined) => canUserCraftItem(item, settings),
     [settings]
   );
 
   const canMage = useCallback(
-    (item: any) => canUserMageItem(item, settings),
+    (item: UserJobCheckItem | null | undefined) => canUserMageItem(item, settings),
     [settings]
   );
 
   const canCraftOrMage = useCallback(
-    (item: any) => canUserCraftOrMageItem(item, settings),
+    (item: UserJobCheckItem | null | undefined) => canUserCraftOrMageItem(item, settings),
     [settings]
   );
 

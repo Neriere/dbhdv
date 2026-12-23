@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { BaseRuneDefinition } from '../data/dofusRuneWeights';
+import { getLocalItemIconUrl, getRemoteDofusDbIconUrl } from '../utils/iconUrl';
 
 interface RuneIconProps {
   rune: BaseRuneDefinition;
@@ -46,13 +47,16 @@ export const RuneIcon: React.FC<RuneIconProps> = ({
   const [srcIndex, setSrcIndex] = useState(0);
   const [allFailed, setAllFailed] = useState(false);
 
-  // Clean DofusDB image sources
-  const fallbackUrls = [
-    `https://api.dofusdb.fr/img/items/${rune.iconId}.png`,
-    `https://api.dofusdb.fr/img/items/${rune.id}.png`,
-    `https://dofusdb.fr/icons/${rune.iconId}.png`,
-    `https://dofusdb.fr/icons/${rune.id}.png`,
-  ];
+  const fallbackUrls = Array.from(
+    new Set([
+      getLocalItemIconUrl(rune.iconId),
+      getLocalItemIconUrl(rune.id),
+      getRemoteDofusDbIconUrl(rune.iconId),
+      getRemoteDofusDbIconUrl(rune.id),
+      `https://dofusdb.fr/icons/${rune.iconId}.png`,
+      `https://dofusdb.fr/icons/${rune.id}.png`,
+    ]),
+  );
 
   useEffect(() => {
     setSrcIndex(0);
@@ -72,7 +76,7 @@ export const RuneIcon: React.FC<RuneIconProps> = ({
 
   return (
     <div
-      className={`relative inline-flex items-center justify-center rounded-xl select-none shrink-0 overflow-hidden font-bold transition-all shadow-sm ${sizeConfig.container} ${className}`}
+ className={`relative inline-flex items-center justify-center select-none shrink-0 overflow-hidden font-bold transition-all shadow-sm ${sizeConfig.container} ${className}`}
       style={{
         backgroundColor: `${runeColor}15`,
         border: `1.5px solid ${runeColor}40`,

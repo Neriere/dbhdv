@@ -77,7 +77,7 @@ export const ShoppingListBatchPanel: React.FC<ShoppingListBatchPanelProps> = ({
         {items.map((entry) => (
           <div
             key={entry.itemId}
-            className="bg-slate-900 border border-slate-800 p-2.5 rounded-xl hover:border-slate-700 transition-all flex flex-col gap-2 shadow-sm"
+ className="bg-slate-900 border border-slate-800 p-2.5 hover:border-slate-700 transition-all flex flex-col gap-2 shadow-sm"
           >
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2.5 min-w-0">
@@ -208,7 +208,7 @@ export const ShoppingListBatchPanel: React.FC<ShoppingListBatchPanelProps> = ({
       </div>
 
       {/* Budget Summary Card */}
-      <div className="bg-slate-900 border border-slate-800 p-4 rounded-2xl space-y-2.5 shadow-md text-xs">
+      <div className="bg-slate-900 border border-slate-800 p-4 space-y-2.5 shadow-md text-xs">
         <div className="font-bold text-slate-400 uppercase tracking-wider text-[11px]">
           Resumen Presupuestario
         </div>

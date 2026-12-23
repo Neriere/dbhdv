@@ -130,7 +130,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between gap-3 border-b border-slate-800 pb-3">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-2xl bg-slate-950 p-1 border border-slate-800 flex items-center justify-center shrink-0">
+            <div className="w-12 h-12 bg-slate-950 p-1 border border-slate-800 flex items-center justify-center shrink-0">
               <img
                 src={getItemIconUrl(item)}
                 alt={getItemName(item)}
@@ -164,7 +164,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                   onClose();
                   onOpenHistory(item);
                 }}
-                className="p-2 rounded-xl bg-slate-950 hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-slate-800 hover:border-amber-500/40 transition-all cursor-pointer shadow-sm"
+ className="p-2 bg-slate-950 hover:bg-amber-500/20 text-slate-400 hover:text-amber-300 border border-slate-800 hover:border-amber-500/40 transition-all cursor-pointer shadow-sm"
                 title="Ver historial de precios registrado"
               >
                 <History className="w-4 h-4" />
@@ -174,7 +174,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
             <button
               type="button"
               onClick={onClose}
-              className="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
+ className="p-1.5 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -184,7 +184,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
         {/* Form Body */}
         <div className="space-y-4 text-xs">
           {/* HDV Sale Price Input */}
-          <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-3.5 space-y-2">
+          <div className="bg-slate-950/80 border border-slate-800 p-3.5 space-y-2">
             <label className="block text-slate-300 font-bold flex items-center justify-between">
               <span className="flex items-center gap-1.5">
                 <Coins className="w-4 h-4 text-amber-400" />
@@ -202,7 +202,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                 value={salePriceInput}
                 onChange={(e) => setSalePriceInput(e.target.value)}
                 placeholder="ej. 150000"
-                className="w-full bg-slate-900 border border-slate-700/80 rounded-xl px-3 py-2 text-base font-mono font-bold text-amber-300 focus:outline-none focus:border-amber-500"
+ className="w-full bg-slate-900 border border-slate-700/80 px-3 py-2 text-base font-mono font-bold text-amber-300 focus:outline-none focus:border-amber-500"
               />
               <span className="absolute right-3 top-2.5 font-bold text-slate-500 text-xs">K</span>
             </div>
@@ -213,7 +213,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
           </div>
 
           {/* Daily Sales / Velocity Input */}
-          <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-3.5 space-y-2">
+          <div className="bg-slate-950/80 border border-slate-800 p-3.5 space-y-2">
             <div className="flex items-center justify-between">
               <label className="text-slate-300 font-bold flex items-center gap-1.5">
                 <Activity className="w-4 h-4 text-sky-400" />
@@ -238,7 +238,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                     value={dailySalesInput}
                     onChange={(e) => setDailySalesInput(e.target.value)}
                     placeholder="ej. 1 (o 0.5 para 1 cada 2 días, 2 para 2 al día)"
-                    className="w-full bg-slate-900 border border-slate-700/80 rounded-xl px-3 py-2 text-sm font-mono font-bold text-sky-300 focus:outline-none focus:border-sky-500"
+ className="w-full bg-slate-900 border border-slate-700/80 px-3 py-2 text-sm font-mono font-bold text-sky-300 focus:outline-none focus:border-sky-500"
                   />
                   <span className="absolute right-3 top-2.5 font-bold text-slate-500 text-xs">u / día</span>
                 </div>
@@ -267,7 +267,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
             ) : (
               <div className="space-y-2">
                 <div className="grid grid-cols-3 gap-2 font-mono">
-                  <div className="bg-slate-900 border border-slate-800 rounded-xl p-2">
+                  <div className="bg-slate-900 border border-slate-800 p-2">
                     <span className="text-[10px] text-slate-400 block mb-1">Últimas 24h</span>
                     <input
                       type="number"
@@ -278,7 +278,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                       className="w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-1 text-center font-bold text-sky-300"
                     />
                   </div>
-                  <div className="bg-slate-900 border border-slate-800 rounded-xl p-2">
+                  <div className="bg-slate-900 border border-slate-800 p-2">
                     <span className="text-[10px] text-slate-400 block mb-1">Últimos 7 días</span>
                     <input
                       type="number"
@@ -289,7 +289,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                       className="w-full bg-slate-950 border border-slate-700 rounded-lg px-2 py-1 text-center font-bold text-sky-300"
                     />
                   </div>
-                  <div className="bg-slate-900 border border-slate-800 rounded-xl p-2">
+                  <div className="bg-slate-900 border border-slate-800 p-2">
                     <span className="text-[10px] text-slate-400 block mb-1">Últimos 30 días</span>
                     <input
                       type="number"
@@ -311,7 +311,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
           </div>
 
           {/* Market Study Result Preview Card */}
-          <div className="bg-gradient-to-br from-slate-950 to-slate-900 border border-slate-800 rounded-2xl p-3.5 space-y-2">
+          <div className="bg-slate-950 border border-slate-800 p-3.5 space-y-2">
             <div className="flex items-center justify-between">
               <span className="font-bold text-white uppercase tracking-wider text-[11px] flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5 text-amber-400" />
@@ -325,7 +325,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
             </div>
 
             <div className="grid grid-cols-3 gap-2 font-mono text-center">
-              <div className="bg-slate-900/90 p-2 rounded-xl border border-slate-800">
+              <div className="bg-slate-900/90 p-2 border border-slate-800">
                 <span className="text-[10px] text-slate-400 block font-sans">Ganancia Neta</span>
                 <span
                   className={`text-sm font-black ${
@@ -338,7 +338,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                 </span>
               </div>
 
-              <div className="bg-slate-900/90 p-2 rounded-xl border border-slate-800">
+              <div className="bg-slate-900/90 p-2 border border-slate-800">
                 <span className="text-[10px] text-slate-400 block font-sans">Rentabilidad ROI</span>
                 <span
                   className={`text-sm font-black ${
@@ -349,7 +349,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
                 </span>
               </div>
 
-              <div className="bg-slate-900/90 p-2 rounded-xl border border-slate-800">
+              <div className="bg-slate-900/90 p-2 border border-slate-800">
                 <span className="text-[10px] text-amber-400 block font-sans font-bold">
                   Flujo Diario (K/día)
                 </span>
@@ -381,7 +381,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer"
+ className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold text-xs transition-colors cursor-pointer"
           >
             Cancelar
           </button>
@@ -389,7 +389,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
           <button
             type="button"
             onClick={handleSave}
-            className="px-5 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-black text-xs shadow-lg shadow-amber-500/20 flex items-center gap-2 transition-all cursor-pointer"
+            className="px-5 py-2 bg-amber-500 hover:bg-amber-400 border border-amber-300/60 text-slate-950 font-black text-xs shadow-lg shadow-amber-500/20 flex items-center gap-2 transition-all cursor-pointer"
           >
             {saveSuccess ? (
               <>

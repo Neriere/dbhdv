@@ -1,5 +1,5 @@
 import { database } from "../connection";
-import { parseJsonValue, fetchJson } from "../helpers";
+import { parseJsonValue } from "../helpers";
 import { isOmittedItem } from "../../../data/dofusJobs";
 import {
   UNITY_SERVER_PROFILES,
@@ -27,11 +27,8 @@ import {
   seedDatabaseFromBundle,
 } from "./items";
 import {
-  getPricesAndUpdatedAtMaps,
   overwritePrices,
 } from "./market";
-
-const DOFUS_API_BASE = "https://api.dofusdb.fr";
 
 const DEFAULT_SYNC_SETTINGS: SyncSettings = {
   enabled: true,
@@ -83,10 +80,24 @@ let runningImportPromise: Promise<BootstrapData> | null = null;
 
 export async function getSyncStatus(): Promise<SyncStatus> {
   const status = await getMetaValue<SyncStatus>("sync_status");
+  const patchMeta = await getMetaValue<{
+    version?: string;
+    buildDate?: string;
+    source?: string;
+  }>("game_patch_version");
   const current = status ?? getDefaultSyncStatus();
   if (current.isLoading && !runningImportPromise) {
     current.isLoading = false;
     current.progressPercent = 100;
+  }
+  if (!current.gameVersion && patchMeta?.version) {
+    current.gameVersion = patchMeta.version;
+  }
+  if (!current.patchBuildDate && patchMeta?.buildDate) {
+    current.patchBuildDate = patchMeta.buildDate;
+  }
+  if (!current.patchSource && patchMeta?.source) {
+    current.patchSource = patchMeta.source;
   }
   return current;
 }
@@ -140,13 +151,14 @@ export async function buildBootstrapData(): Promise<BootstrapData> {
     { sql: "SELECT value_json FROM meta WHERE key = 'sync_status'", args: [] },
     { sql: "SELECT value_json FROM meta WHERE key = 'sync_settings'", args: [] },
     { sql: "SELECT id, name, slug, category, category_label, is_default FROM price_profiles ORDER BY id ASC", args: [] },
-    { sql: "SELECT item_id, coefficient, updated_at, is_manual, manual_updated_at FROM profile_coefficients WHERE profile_id = ?", args: [activeProfileId] },
-    { sql: "SELECT item_id, sales_24h, sales_7d, sales_30d, avg_daily_sales, suggested_price, price_strategy, updated_at FROM profile_sales_volume WHERE profile_id = ?", args: [activeProfileId] },
+    { sql: "SELECT item_id, coefficient, updated_at, source_updated_at, is_manual, manual_updated_at FROM profile_coefficients WHERE profile_id = ?", args: [activeProfileId] },
+    { sql: "SELECT item_id, sales_24h, sales_7d, sales_30d, sales_360d, price_24h, price_30d, price_360d, quotation_360d_days_observed, avg_daily_sales, suggested_price, price_strategy, updated_at FROM profile_sales_volume WHERE profile_id = ?", args: [activeProfileId] },
+    { sql: "SELECT value_json FROM meta WHERE key = 'game_patch_version'", args: [] },
   ], "read");
 
   const items: DofusItem[] = batchResults[0].rows
     .map((row) => parseJsonValue<DofusItem>(row.payload_json as string))
-    .filter((item) => item && item.id > 0 && !isOmittedItem(item as any));
+    .filter((item) => item && item.id > 0 && !isOmittedItem(item));
 
   const recipes: Record<number, DofusRecipe> = {};
   for (const row of batchResults[1].rows) {
@@ -166,6 +178,20 @@ export async function buildBootstrapData(): Promise<BootstrapData> {
   const syncStatus: SyncStatus = syncStatusRow
     ? parseJsonValue<SyncStatus>(syncStatusRow.value_json as string)
     : getDefaultSyncStatus();
+
+  const patchMetaRow = batchResults[8]?.rows?.[0];
+  const patchMeta = patchMetaRow
+    ? parseJsonValue<{ version?: string; buildDate?: string; source?: string }>(patchMetaRow.value_json as string)
+    : null;
+  if (!syncStatus.gameVersion && patchMeta?.version) {
+    syncStatus.gameVersion = patchMeta.version;
+  }
+  if (!syncStatus.patchBuildDate && patchMeta?.buildDate) {
+    syncStatus.patchBuildDate = patchMeta.buildDate;
+  }
+  if (!syncStatus.patchSource && patchMeta?.source) {
+    syncStatus.patchSource = patchMeta.source;
+  }
 
   const syncSettingsRow = batchResults[4].rows[0];
   const syncSettings: SyncSettings = syncSettingsRow
@@ -211,7 +237,8 @@ export async function buildBootstrapData(): Promise<BootstrapData> {
     for (const row of batchResults[6].rows) {
       const id = row.item_id as number;
       coefficients[id] = row.coefficient as number;
-      coefficientUpdatedAt[id] = row.updated_at as number;
+      const srcTs = Number(row.source_updated_at) || 0;
+      coefficientUpdatedAt[id] = srcTs > 0 ? srcTs : Number(row.updated_at);
       if (Number(row.is_manual) === 1 && row.manual_updated_at) {
         manualEdits[id] = Number(row.manual_updated_at);
       }
@@ -222,13 +249,24 @@ export async function buildBootstrapData(): Promise<BootstrapData> {
   if (batchResults[7]?.rows) {
     for (const row of batchResults[7].rows) {
       const id = row.item_id as number;
+      const sales360d = row.sales_360d != null ? Number(row.sales_360d) : undefined;
+      const price360d = row.price_360d != null ? Number(row.price_360d) : undefined;
+      const daysObserved =
+        row.quotation_360d_days_observed != null ? Number(row.quotation_360d_days_observed) : undefined;
+      const has360d = sales360d !== undefined || price360d !== undefined;
       salesVolume[id] = {
         sales24h: row.sales_24h != null ? Number(row.sales_24h) : undefined,
         sales7d: row.sales_7d != null ? Number(row.sales_7d) : undefined,
         sales30d: row.sales_30d != null ? Number(row.sales_30d) : undefined,
+        sales360d,
+        price24h: row.price_24h != null ? Number(row.price_24h) : undefined,
+        price30d: row.price_30d != null ? Number(row.price_30d) : undefined,
+        price360d,
+        quotation360dDaysObserved: daysObserved,
+        is360dLowConfidence: has360d ? daysObserved == null || daysObserved < 180 : undefined,
         avgDailySales: row.avg_daily_sales != null ? Number(row.avg_daily_sales) : undefined,
         suggestedPrice: row.suggested_price != null ? Number(row.suggested_price) : undefined,
-        priceStrategy: (row.price_strategy as any) || undefined,
+        priceStrategy: (row.price_strategy as ItemSalesVolume["priceStrategy"]) || undefined,
         updatedAt: Number(row.updated_at) || Date.now(),
       };
     }
@@ -299,241 +337,17 @@ export async function updateAutomaticSyncSettings(settings: SyncSettings) {
 }
 
 export async function maybeStartAutomaticSync(): Promise<void> {
-  if (runningImportPromise) return;
-  const syncStatus = await getSyncStatus();
-  const syncSettings = await getSyncSettings();
-  const intervalMs = syncSettings.intervalDays * 24 * 60 * 60 * 1000;
-  if (
-    !syncSettings.enabled ||
-    (syncStatus.lastSyncTimestamp &&
-      Date.now() - syncStatus.lastSyncTimestamp < intervalMs)
-  )
-    return;
-  void importAllDofusData().catch(console.error);
+  // Sincronizacion automatica contra api.dofusdb.fr desactivada:
+  // los parches se actualizan desde el cliente local con `npm run sync:patch`.
 }
 
-export async function importAllDofusData() {
-  if (!runningImportPromise)
-    runningImportPromise = importAllDofusDataInternal().finally(() => {
+export async function importAllDofusData(): Promise<BootstrapData> {
+  if (!runningImportPromise) {
+    runningImportPromise = seedDatabaseFromBundle(true).finally(() => {
       runningImportPromise = null;
     });
-  return runningImportPromise;
-}
-
-async function importAllDofusDataInternal(): Promise<BootstrapData> {
-  const previousStatus = await getSyncStatus();
-  const status: SyncStatus = {
-    ...getDefaultSyncStatus(),
-    lastSyncTimestamp: previousStatus.lastSyncTimestamp,
-    isLoading: true,
-    progressMessage: "Conectando con DofusDB...",
-    progressPercent: 2,
-    currentStep: "Iniciando importación",
-    totalSteps: 3,
-    currentStepIndex: 1,
-  };
-  await setSyncStatus(status);
-
-  try {
-    const itemsMap = new Map<number, DofusItem>();
-    const recipesMap = new Map<number, DofusRecipe>();
-
-    const itemLimit = 50;
-    const itemConcurrency = 12;
-    let itemTotal = 50;
-    let itemSkip = 0;
-
-    try {
-      const probe = await fetchJson<{ total?: number; data?: Record<string, unknown>[] }>(
-        `${DOFUS_API_BASE}/items?$limit=1&lang=es`
-      );
-      if (typeof probe.total === "number" && probe.total > 0) {
-        itemTotal = probe.total;
-      }
-    } catch {}
-
-    while (itemSkip < itemTotal) {
-      const fetchPromises = [];
-      for (let c = 0; c < itemConcurrency && itemSkip + c * itemLimit < itemTotal; c++) {
-        const currentSkip = itemSkip + c * itemLimit;
-        const params = new URLSearchParams({
-          $limit: String(itemLimit),
-          $skip: String(currentSkip),
-          lang: "es",
-        });
-        fetchPromises.push(
-          fetchJson<{ total?: number; data?: Record<string, unknown>[] }>(
-            `${DOFUS_API_BASE}/items?${params.toString()}`
-          ).catch(() => ({ total: itemTotal, data: [] }))
-        );
-      }
-
-      const chunkResults = await Promise.all(fetchPromises);
-      let itemsInBatch = 0;
-
-      for (const body of chunkResults) {
-        const items = body.data ?? [];
-        if (typeof body.total === "number" && body.total > itemTotal) {
-          itemTotal = body.total;
-        }
-        itemsInBatch += items.length;
-
-        for (const rawItem of items) {
-          const normalizedItem = normalizeSpanishItem(rawItem);
-          if (!normalizedItem.id) continue;
-
-          if (isOmittedItem(normalizedItem as any)) {
-            status.cosmeticsOmittedCount += 1;
-            continue;
-          }
-
-          itemsMap.set(normalizedItem.id, normalizedItem);
-
-          const rawRecipe =
-            (rawItem.recipe as Record<string, unknown> | undefined) ??
-            (rawItem.craft as Record<string, unknown> | undefined);
-          if (rawRecipe) {
-            const normalizedRecipe = normalizeRecipe({
-              ...rawRecipe,
-              resultId: normalizedItem.id,
-            });
-            if (normalizedRecipe) {
-              recipesMap.set(normalizedItem.id, normalizedRecipe);
-            }
-          }
-        }
-      }
-
-      itemSkip += itemConcurrency * itemLimit;
-      const progressPercent = Math.min(
-        75,
-        Math.round((itemSkip / Math.max(1, itemTotal)) * 75),
-      );
-      status.totalImported = itemsMap.size;
-      status.progressPercent = progressPercent;
-      status.progressMessage = `Descargados ${itemsMap.size.toLocaleString()} objetos (${progressPercent}%)...`;
-      await setSyncStatus(status);
-
-      if (itemsInBatch === 0) break;
-    }
-
-    const recipeLimit = 50;
-    const recipeConcurrency = 8;
-    let recipeTotal = 50;
-    let recipeSkip = 0;
-
-    try {
-      const probeRecipe = await fetchJson<{ total?: number }>(
-        `${DOFUS_API_BASE}/recipes?$limit=1`
-      );
-      if (typeof probeRecipe.total === "number" && probeRecipe.total > 0) {
-        recipeTotal = probeRecipe.total;
-      }
-    } catch {}
-
-    while (recipeSkip < recipeTotal) {
-      const fetchPromises = [];
-      for (let c = 0; c < recipeConcurrency && recipeSkip + c * recipeLimit < recipeTotal; c++) {
-        const currentSkip = recipeSkip + c * recipeLimit;
-        const params = new URLSearchParams({
-          $limit: String(recipeLimit),
-          $skip: String(currentSkip),
-        });
-        fetchPromises.push(
-          fetchJson<{ total?: number; data?: Record<string, unknown>[] }>(
-            `${DOFUS_API_BASE}/recipes?${params.toString()}`
-          ).catch(() => ({ total: recipeTotal, data: [] }))
-        );
-      }
-
-      const chunkResults = await Promise.all(fetchPromises);
-      let recipesInBatch = 0;
-
-      for (const body of chunkResults) {
-        const recipes = body.data ?? [];
-        if (typeof body.total === "number" && body.total > recipeTotal) {
-          recipeTotal = body.total;
-        }
-        recipesInBatch += recipes.length;
-
-        for (const rawRecipe of recipes) {
-          const normalized = normalizeRecipe(rawRecipe);
-          if (normalized) {
-            recipesMap.set(normalized.resultId, normalized);
-          }
-        }
-      }
-
-      recipeSkip += recipeConcurrency * recipeLimit;
-      const recipeProgress = Math.min(
-        15,
-        Math.round((recipeSkip / Math.max(1, recipeTotal)) * 15),
-      );
-      status.recipesCount = recipesMap.size;
-      status.progressPercent = 75 + recipeProgress;
-      status.progressMessage = `Descargadas ${recipesMap.size.toLocaleString()} recetas (${status.progressPercent}%)...`;
-      await setSyncStatus(status);
-
-      if (recipesInBatch === 0) break;
-    }
-
-    status.currentStep = "Guardando en Turso DB";
-    status.currentStepIndex = 3;
-    status.progressPercent = 90;
-    status.progressMessage = "Guardando dataset completo en Turso...";
-    await setSyncStatus(status);
-
-    const allItems = Array.from(itemsMap.values());
-    const allRecipes = Array.from(recipesMap.values());
-
-    await database.execute("DELETE FROM items");
-    await database.execute("DELETE FROM item_stats");
-    await database.execute("DELETE FROM recipes");
-    await database.execute("DELETE FROM recipe_ingredients");
-
-    await upsertItems(allItems);
-    await upsertRecipes(allRecipes);
-
-    let equipablesCount = 0;
-    let consumablesCount = 0;
-    let resourcesCount = 0;
-
-    for (const item of allItems) {
-      const superCategoryId = item.type?.superCategoryId ?? 0;
-      const typeId = item.typeId || item.type?.id || 0;
-      if (
-        superCategoryId === 1 ||
-        [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 17, 81].includes(typeId)
-      ) {
-        equipablesCount += 1;
-      } else if ([33, 37, 38, 42, 43, 68, 69, 104, 219].includes(typeId)) {
-        consumablesCount += 1;
-      } else {
-        resourcesCount += 1;
-      }
-    }
-
-    status.lastSyncTimestamp = Date.now();
-    status.totalImported = allItems.length;
-    status.recipesCount = allRecipes.length;
-    status.equipablesCount = equipablesCount;
-    status.consumablesCount = consumablesCount;
-    status.resourcesCount = resourcesCount;
-    status.isLoading = false;
-    status.progressMessage = `Importación completa: ${allItems.length.toLocaleString()} objetos y ${allRecipes.length.toLocaleString()} recetas sincronizadas.`;
-    status.progressPercent = 100;
-    status.currentStep = "Completado";
-    status.currentStepIndex = 3;
-    await setSyncStatus(status);
-
-    invalidateServerBootstrapCache();
-    return await buildBootstrapData();
-  } catch (err) {
-    status.isLoading = false;
-    status.progressMessage = `Error en importación: ${err instanceof Error ? err.message : String(err)}`;
-    await setSyncStatus(status);
-    throw err;
   }
+  return runningImportPromise;
 }
 
 export async function exportFullDatabaseJSON() {
@@ -553,28 +367,31 @@ export async function exportFullDatabaseJSON() {
   };
 }
 
-export async function importFullDatabaseJSON(data: any) {
+export async function importFullDatabaseJSON(data: unknown) {
   invalidateServerBootstrapCache();
   if (!data || typeof data !== "object") {
     throw new Error("Datos de importación inválidos");
   }
+  const payload = data as Record<string, unknown>;
 
-  if (Array.isArray(data.items) && data.items.length > 0) {
-    const validItems = data.items.map((i: any) => normalizeSpanishItem(i)).filter((i: any) => i.id > 0);
+  if (Array.isArray(payload.items) && payload.items.length > 0) {
+    const validItems = payload.items
+      .map((i) => normalizeSpanishItem(i as Record<string, unknown>))
+      .filter((i) => i.id > 0);
     if (validItems.length > 0) {
       await upsertItems(validItems);
     }
   }
 
-  if (data.recipes) {
+  if (payload.recipes) {
     const recipesToUpsert: DofusRecipe[] = [];
-    if (Array.isArray(data.recipes)) {
-      for (const r of data.recipes) {
-        const norm = normalizeRecipe(r);
+    if (Array.isArray(payload.recipes)) {
+      for (const r of payload.recipes) {
+        const norm = normalizeRecipe(r as Record<string, unknown>);
         if (norm) recipesToUpsert.push(norm);
       }
-    } else if (typeof data.recipes === "object") {
-      for (const r of Object.values(data.recipes)) {
+    } else if (typeof payload.recipes === "object") {
+      for (const r of Object.values(payload.recipes as Record<string, unknown>)) {
         const norm = normalizeRecipe(r as Record<string, unknown>);
         if (norm) recipesToUpsert.push(norm);
       }
@@ -584,11 +401,12 @@ export async function importFullDatabaseJSON(data: any) {
     }
   }
 
-  const pricesMap = data.prices && typeof data.prices === "object" && !Array.isArray(data.prices)
-    ? data.prices
-    : typeof data === "object" && !Array.isArray(data) && !data.version && !data.items
-    ? data
-    : null;
+  const pricesMap =
+    payload.prices && typeof payload.prices === "object" && !Array.isArray(payload.prices)
+      ? (payload.prices as Record<string, unknown>)
+      : typeof data === "object" && !Array.isArray(data) && !payload.version && !payload.items
+        ? payload
+        : null;
 
   if (pricesMap) {
     const activeProfileId = await getActivePriceProfileId();

@@ -49,7 +49,7 @@ export const DofusbookSetCalculator: React.FC<DofusbookSetCalculatorProps> = (pr
               <button
                 type="button"
                 onClick={() => calc.setActiveTabSection('comparison')}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all cursor-pointer ${
+ className={`px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 transition-all cursor-pointer ${
                   calc.activeTabSection === 'comparison'
                     ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
                     : 'bg-slate-900 text-slate-400 hover:text-slate-200 border border-slate-800'
@@ -62,7 +62,7 @@ export const DofusbookSetCalculator: React.FC<DofusbookSetCalculatorProps> = (pr
               <button
                 type="button"
                 onClick={() => calc.setActiveTabSection('materials')}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 transition-all cursor-pointer ${
+ className={`px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-2 transition-all cursor-pointer ${
                   calc.activeTabSection === 'materials'
                     ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
                     : 'bg-slate-900 text-slate-400 hover:text-slate-200 border border-slate-800'

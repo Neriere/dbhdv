@@ -26,12 +26,12 @@ router.post("/dofusbook/analyze", async (req, res) => {
     });
 
     res.json(analysis);
-  } catch (err: any) {
+  } catch (err: unknown) {
     console.error("[Dofusbook Analyze Error]:", err);
     res
       .status(500)
       .json({
-        error: err.message || "Error analizando el build de Dofusbook.",
+        error: err instanceof Error ? err.message : "Error analizando el build de Dofusbook.",
       });
   }
 });
@@ -56,12 +56,12 @@ router.get("/dofusbook/analyze", async (req, res) => {
     });
 
     res.json(analysis);
-  } catch (err: any) {
+  } catch (err: unknown) {
     console.error("[Dofusbook Analyze Error]:", err);
     res
       .status(500)
       .json({
-        error: err.message || "Error analizando el build de Dofusbook.",
+        error: err instanceof Error ? err.message : "Error analizando el build de Dofusbook.",
       });
   }
 });

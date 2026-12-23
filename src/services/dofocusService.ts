@@ -80,6 +80,7 @@ export interface DofocusCoefficientEntry {
   itemId: number;
   coefficient: number;
   dateUpdated?: string;
+  exactDate?: string | number;
 }
 
 export interface DofocusServerCoefficientsResponse {
@@ -102,29 +103,21 @@ export interface DofocusSyncResult {
 }
 
 export async function getDofocusServers(): Promise<DofocusServer[]> {
-  try {
-    const res = await fetch("/api/dofocus/servers");
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    return Array.isArray(data) ? data : [{ _id: "draconiros", name: "Draconiros" }];
-  } catch (err) {
-    console.error("Failed to fetch DoFocus servers:", err);
-    return [
-      { _id: "draconiros", name: "Draconiros" },
-      { _id: "dakal", name: "Dakal" },
-      { _id: "mikhal", name: "Mikhal" },
-      { _id: "kourial", name: "Kourial" },
-      { _id: "brial", name: "Brial" },
-      { _id: "rafal", name: "Rafal" },
-      { _id: "salar", name: "Salar" },
-      { _id: "talkasha", name: "TalKasha" },
-      { _id: "hellmina", name: "HellMina" },
-      { _id: "imagiro", name: "Imagiro" },
-      { _id: "orukam", name: "Orukam" },
-      { _id: "tylezia", name: "Tylezia" },
-      { _id: "ombre", name: "Ombre" },
-    ];
-  }
+  return [
+    { _id: "draconiros", name: "Draconiros" },
+    { _id: "dakal", name: "Dakal" },
+    { _id: "mikhal", name: "Mikhal" },
+    { _id: "kourial", name: "Kourial" },
+    { _id: "brial", name: "Brial" },
+    { _id: "rafal", name: "Rafal" },
+    { _id: "salar", name: "Salar" },
+    { _id: "talkasha", name: "TalKasha" },
+    { _id: "hellmina", name: "HellMina" },
+    { _id: "imagiro", name: "Imagiro" },
+    { _id: "orukam", name: "Orukam" },
+    { _id: "tylezia", name: "Tylezia" },
+    { _id: "ombre", name: "Ombre" },
+  ];
 }
 
 export interface DofocusSyncOptions {
@@ -136,13 +129,13 @@ export interface DofocusSyncOptions {
  * Protege ediciones manuales más recientes y compara timestamps.
  */
 export function importCoefficientsFromJson(
-  rawInput: string | any[],
+  rawInput: string | unknown[] | Record<string, unknown>,
   serverNameOrSlug = "Draconiros"
 ): DofocusSyncResult {
   const dofocusName = normalizeServerToDoFocusName(serverNameOrSlug);
   const serverSlug = normalizeServerToSlug(serverNameOrSlug);
 
-  let parsedData: any = rawInput;
+  let parsedData: unknown = rawInput;
   if (typeof rawInput === "string") {
     try {
       parsedData = JSON.parse(rawInput);
@@ -151,27 +144,30 @@ export function importCoefficientsFromJson(
     }
   }
 
-  let itemsList: any[] = [];
+  let itemsList: unknown[] = [];
   if (Array.isArray(parsedData)) {
     itemsList = parsedData;
   } else if (parsedData && typeof parsedData === "object") {
-    if (Array.isArray(parsedData.coefficients)) {
-      itemsList = parsedData.coefficients;
-    } else if (Array.isArray(parsedData.data)) {
-      itemsList = parsedData.data;
-    } else if (Array.isArray(parsedData.items)) {
-      itemsList = parsedData.items;
+    const parsedObj = parsedData as Record<string, unknown>;
+    if (Array.isArray(parsedObj.coefficients)) {
+      itemsList = parsedObj.coefficients;
+    } else if (Array.isArray(parsedObj.data)) {
+      itemsList = parsedObj.data;
+    } else if (Array.isArray(parsedObj.items)) {
+      itemsList = parsedObj.items;
     } else {
-      itemsList = Object.entries(parsedData)
+      itemsList = Object.entries(parsedObj)
         .map(([k, v]) => {
           const itemId = Number(k);
           if (isNaN(itemId) || itemId <= 0) return null;
           if (typeof v === "number") return { itemId, coefficient: v };
           if (v && typeof v === "object") {
+            const obj = v as Record<string, unknown>;
             return {
               itemId,
-              coefficient: Number((v as any).coefficient ?? (v as any).coeff ?? 0),
-              dateUpdated: (v as any).dateUpdated ?? (v as any).updatedAt,
+              coefficient: Number(obj.coefficient ?? obj.coeff ?? 0),
+              exactDate: obj.exactDate ?? obj.sourceUpdatedAt,
+              dateUpdated: obj.dateUpdated ?? obj.updatedAt,
             };
           }
           return null;
@@ -180,14 +176,23 @@ export function importCoefficientsFromJson(
     }
   }
 
-  const validEntries: Array<{ itemId: number; coefficient: number; dateUpdated?: string | number }> = [];
-  for (const row of itemsList) {
-    if (!row || typeof row !== "object") continue;
+  const validEntries: Array<{
+    itemId: number;
+    coefficient: number;
+    dateUpdated?: string | number;
+    exactDate?: string | number;
+  }> = [];
+  for (const rawRow of itemsList) {
+    if (!rawRow || typeof rawRow !== "object") continue;
+    const row = rawRow as Record<string, unknown>;
     const itemId = Number(row.itemId ?? row.item_id ?? row.id);
     const coeff = Number(row.coefficient ?? row.coeff ?? row.value);
-    const dateUpdated = row.dateUpdated ?? row.updatedAt ?? row.date ?? row.timestamp;
+    const rawExact = row.exactDate ?? row.sourceUpdatedAt;
+    const exactDate = typeof rawExact === "string" || typeof rawExact === "number" ? rawExact : undefined;
+    const rawDate = exactDate ?? row.dateUpdated ?? row.updatedAt ?? row.date ?? row.timestamp;
+    const dateUpdated = typeof rawDate === "string" || typeof rawDate === "number" ? rawDate : undefined;
     if (!isNaN(itemId) && itemId > 0 && !isNaN(coeff) && coeff >= 0) {
-      validEntries.push({ itemId, coefficient: coeff, dateUpdated });
+      validEntries.push({ itemId, coefficient: coeff, dateUpdated, exactDate });
     }
   }
 

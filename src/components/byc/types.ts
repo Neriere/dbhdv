@@ -13,7 +13,6 @@ export interface BycDetailPageProps {
   onUpdateSandRosePrice?: (price: number) => void;
   onPriceChange: (itemId: number, newPrice: number) => void;
   onNavigateToShopping?: () => void;
-  onNavigateToBank?: () => void;
   showToast: (msg: string) => void;
 }
 

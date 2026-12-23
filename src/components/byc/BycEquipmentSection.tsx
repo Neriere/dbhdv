@@ -64,7 +64,7 @@ export const BycEquipmentSection: React.FC<BycEquipmentSectionProps> = ({
   formatKamas,
 }) => {
   return (
-    <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl space-y-4">
+    <div className="bg-slate-900/90 border border-slate-800 p-4 sm:p-5 shadow-xl space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-800">
         <div>
           <div className="flex items-center gap-2">
@@ -86,7 +86,7 @@ export const BycEquipmentSection: React.FC<BycEquipmentSectionProps> = ({
       </div>
 
       {isUserJobsEnabled && (
-        <div className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-purple-500/10 border border-purple-500/25 text-purple-300 text-xs font-medium">
+        <div className="flex items-center gap-2 px-3.5 py-2.5 bg-purple-500/10 border border-purple-500/25 text-purple-300 text-xs font-medium">
           <Briefcase className="w-4 h-4 text-purple-400 shrink-0" />
           <span>
             Filtro activo: Mostrando únicamente equipables que tus oficios pueden

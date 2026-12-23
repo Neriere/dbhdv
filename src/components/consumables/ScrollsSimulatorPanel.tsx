@@ -23,7 +23,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
   simulationResults,
 }) => {
   return (
-    <div className="bg-slate-900/60 border border-slate-800 rounded-2xl overflow-hidden shadow-sm">
+    <div className="bg-slate-900/60 border border-slate-800 overflow-hidden shadow-sm">
       <button
         onClick={onToggleSimulator}
         className="w-full px-5 py-3.5 flex items-center justify-between text-left hover:bg-slate-800/40 transition-colors"
@@ -58,7 +58,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
 
       {isSimulatorOpen && (
         <div className="p-5 border-t border-slate-800 bg-slate-950/60 space-y-4 animate-fadeIn">
-          <div className="flex flex-wrap items-center gap-4 bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+          <div className="flex flex-wrap items-center gap-4 bg-slate-900/80 p-3.5 border border-slate-800">
             <div className="flex-1 min-w-[200px]">
               <label className="text-xs font-bold text-slate-300 block mb-1">
                 Sebuscalines disponibles a canjear:
@@ -95,7 +95,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
                       : 'text-slate-400 hover:text-slate-200'
                   }`}
                 >
-                  🛡️ Diversificado (Antidevaluación)
+                  Diversificado (Antidevaluación)
                 </button>
                 <button
                   onClick={() => onChangeSimulationMode('max_profit')}
@@ -105,7 +105,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
                       : 'text-slate-400 hover:text-slate-200'
                   }`}
                 >
-                  ⚡ Máxima Rentabilidad Pura
+                  Máxima Rentabilidad Pura
                 </button>
               </div>
             </div>
@@ -114,7 +114,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
           {simulationResults && simulationResults.plan.length > 0 ? (
             <div className="space-y-3">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <div className="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
+                <div className="bg-slate-900/80 p-3 border border-slate-800">
                   <div className="text-xs text-slate-400">
                     Total Kamas Estimadas:
                   </div>
@@ -122,7 +122,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
                     {simulationResults.totalKamas.toLocaleString()} K
                   </div>
                 </div>
-                <div className="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
+                <div className="bg-slate-900/80 p-3 border border-slate-800">
                   <div className="text-xs text-slate-400">
                     Sebuscalines Utilizados:
                   </div>
@@ -131,7 +131,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
                     {availableSebuscalines.toLocaleString()}
                   </div>
                 </div>
-                <div className="bg-slate-900/80 p-3 rounded-xl border border-slate-800">
+                <div className="bg-slate-900/80 p-3 border border-slate-800">
                   <div className="text-xs text-slate-400">
                     Rendimiento Promedio Canje:
                   </div>
@@ -141,7 +141,7 @@ export const ScrollsSimulatorPanel: React.FC<ScrollsSimulatorPanelProps> = ({
                 </div>
               </div>
 
-              <div className="overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/40">
+              <div className="overflow-x-auto border border-slate-800 bg-slate-900/40">
                 <table className="w-full text-left text-xs">
                   <thead className="bg-slate-900/90 text-slate-400 border-b border-slate-800 font-semibold uppercase text-[10px]">
                     <tr>

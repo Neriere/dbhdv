@@ -45,7 +45,7 @@ export async function executeBootstrapFetch(): Promise<BootstrapResponse> {
   if (!isRealBrowser) {
     try {
       const seed = await getDofusDbSeedDataAsync();
-      const finalRecipes: Record<number, any> = {};
+      const finalRecipes: Record<number, DofusRecipe> = {};
       for (const r of seed.recipes || []) {
         if (r.resultId) finalRecipes[r.resultId] = r;
       }

@@ -5,8 +5,6 @@ export const DEFAULT_COMMUNITY_TOKENS: Record<string, string> = {
   quotations: "ivo",
   inventory: "iuf",
   storage: "iuf",
-  sales_history: "kyo",
-  active_listings: "ket",
 };
 
 export async function getCommunityTokensFromDb(): Promise<{

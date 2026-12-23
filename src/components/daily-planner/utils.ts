@@ -28,29 +28,31 @@ export function getItemMarketCategory(item: {
   id?: number;
   jobId?: number;
   typeId?: number;
-  type?: { id?: number; superCategoryId?: number; name?: any };
-  name?: any;
+  superCategoryId?: number;
+  itemCategory?: string;
+  type?: { id?: number; superCategoryId?: number; name?: string | { es?: string; fr?: string; en?: string } };
+  name?: string | { es?: string; fr?: string; en?: string };
 }): MarketCategory | null {
   const jobId = item.jobId || 0;
   const typeId = Number(item.typeId || item.type?.id || 0);
-  const superCatId = Number((item as any).superCategoryId || item.type?.superCategoryId || 0);
+  const superCatId = Number(item.superCategoryId || item.type?.superCategoryId || 0);
 
   const rawName = (
-    typeof item.name === 'object'
-      ? (item.name?.es || item.name?.fr || item.name?.en || '')
+    typeof item.name === 'object' && item.name
+      ? (item.name.es || item.name.fr || item.name.en || '')
       : String(item.name || '')
   ).toLowerCase();
 
   const rawTypeName = (
-    typeof item.type?.name === 'object'
-      ? (item.type?.name?.es || item.type?.name?.fr || '')
+    typeof item.type?.name === 'object' && item.type.name
+      ? (item.type.name.es || item.type.name.fr || '')
       : String(item.type?.name || '')
   ).toLowerCase();
 
   // 1. Excluir Forjamagia / Runas (tienen su propio mercadillo de runas, no van en HDV Recursos)
   if (
     typeId === 78 ||
-    (item as any).itemCategory === 'rune' ||
+    item.itemCategory === 'rune' ||
     rawTypeName.includes('runa') ||
     rawTypeName.includes('rune') ||
     rawName.startsWith('runa ') ||

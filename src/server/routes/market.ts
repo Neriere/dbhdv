@@ -1,5 +1,6 @@
 import { Router, type Response } from "express";
 import { verifySnifferAuth } from "../middleware/auth";
+import type { SalesVolumeInput } from "../db/queries/marketSalesVolume";
 import {
   getProfileIdByServerNameOrSlug,
   bulkSetItemSalesVolume,
@@ -39,11 +40,11 @@ router.post(["/market/update", "/market-prices/ingest"], async (req, res) => {
       const cleanServer = typeof payload.server === "string" ? payload.server.slice(0, 60) : "";
       const { profileId, profileName } = await getProfileIdByServerNameOrSlug(cleanServer);
       const entries = Object.entries(rawSalesVolume);
-      const volumesToSave: Record<number, any> = {};
+      const volumesToSave: Record<number, SalesVolumeInput> = {};
       for (const [idStr, sv] of entries) {
         const sId = Number(idStr);
         if (sId > 0 && sv && typeof sv === "object") {
-          volumesToSave[sId] = sv;
+          volumesToSave[sId] = sv as SalesVolumeInput;
         }
       }
 
@@ -61,10 +62,10 @@ router.post(["/market/update", "/market-prices/ingest"], async (req, res) => {
 
     const result = await processAndIngestMarketPrice(payload);
     res.json(result);
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Market Sniffer API Error]:", error);
     res.status(500).json({
-      error: error.message || "Error al procesar el precio del mercadillo",
+      error: error instanceof Error ? error.message : "Error al procesar el precio del mercadillo",
     });
   }
 });
@@ -93,11 +94,11 @@ router.post("/market/batch-update", async (req, res) => {
 
     const result = await processAndIngestMarketPricesBatch(items);
     res.json(result);
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Market Sniffer Batch API Error]:", error);
     res.status(500).json({
       error:
-        error.message || "Error al procesar el lote de precios del mercadillo",
+        error instanceof Error ? error.message : "Error al procesar el lote de precios del mercadillo",
     });
   }
 });
@@ -116,7 +117,7 @@ router.get("/market/items-dictionary", async (req, res) => {
       const dict = await getItemsDictionary();
       res.json(dict);
     }
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Items Dictionary API Error]:", error);
     res.setHeader("Access-Control-Allow-Origin", "*");
     res.status(200).json({});
@@ -131,7 +132,7 @@ router.get("/market/download-items-db", async (_req, res) => {
     res.setHeader("Cache-Control", "public, max-age=600, s-maxage=1800");
     const catalog = await getItemsCatalog();
     res.send(JSON.stringify(catalog, null, 2));
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Download Items DB Error]:", error);
     res.setHeader("Access-Control-Allow-Origin", "*");
     res.status(200).json({});
@@ -165,10 +166,10 @@ router.get("/market/latest-prices", async (req, res) => {
       profile_id: targetProfileId,
       ...result,
     });
-  } catch (error: any) {
+  } catch (error: unknown) {
     console.error("[Market Latest Prices API Error]:", error);
     res.status(500).json({
-      error: error.message || "Error al obtener precios recientes",
+      error: error instanceof Error ? error.message : "Error al obtener precios recientes",
     });
   }
 });

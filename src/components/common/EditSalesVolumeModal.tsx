@@ -129,11 +129,11 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
         <div className="flex items-center justify-between gap-3 border-b border-slate-800 pb-4">
           <div className="flex items-center gap-3">
             {itemIconUrl ? (
-              <div className="w-12 h-12 rounded-2xl bg-slate-950 p-1 border border-slate-800 flex items-center justify-center shrink-0 shadow-inner">
+              <div className="w-12 h-12 bg-slate-950 p-1 border border-slate-800 flex items-center justify-center shrink-0 shadow-inner">
                 <img src={itemIconUrl} alt={itemName} className="w-10 h-10 object-contain" />
               </div>
             ) : (
-              <div className="w-12 h-12 rounded-2xl bg-slate-950 p-2.5 border border-slate-800 flex items-center justify-center shrink-0 text-cyan-400">
+              <div className="w-12 h-12 bg-slate-950 p-2.5 border border-slate-800 flex items-center justify-center shrink-0 text-cyan-400">
                 <Activity className="w-6 h-6" />
               </div>
             )}
@@ -160,14 +160,14 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
+ className="p-1.5 text-slate-400 hover:text-white hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
         {/* Current Market Price Banner */}
-        <div className="bg-slate-950/60 border border-slate-800/80 rounded-2xl px-4 py-2.5 flex items-center justify-between text-xs">
+        <div className="bg-slate-950/60 border border-slate-800/80 px-4 py-2.5 flex items-center justify-between text-xs">
           <span className="text-slate-400 flex items-center gap-1.5">
             <Coins className="w-4 h-4 text-amber-400" />
             Precio en mercadillo:
@@ -191,7 +191,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
 
           <div className="grid grid-cols-3 gap-2.5">
             {/* 24h Input */}
-            <div className="bg-slate-950/90 border border-slate-800 focus-within:border-cyan-500/80 rounded-2xl p-3 transition-colors flex flex-col justify-between">
+            <div className="bg-slate-950/90 border border-slate-800 focus-within:border-cyan-500/80 p-3 transition-colors flex flex-col justify-between">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-xs font-bold text-cyan-300 flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5 text-cyan-400" />
@@ -207,7 +207,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
                 onChange={(e) => setV24hInput(e.target.value)}
                 placeholder="0"
                 autoFocus
-                className="w-full bg-slate-900 border border-slate-700/80 rounded-xl px-2.5 py-1.5 text-center font-mono font-bold text-cyan-300 text-base focus:outline-none focus:border-cyan-400"
+ className="w-full bg-slate-900 border border-slate-700/80 px-2.5 py-1.5 text-center font-mono font-bold text-cyan-300 text-base focus:outline-none focus:border-cyan-400"
               />
               <span className="text-[10px] text-slate-500 text-center mt-1">
                 Ponderación 50%
@@ -215,7 +215,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
             </div>
 
             {/* 7d Input */}
-            <div className="bg-slate-950/90 border border-slate-800 focus-within:border-sky-500/80 rounded-2xl p-3 transition-colors flex flex-col justify-between">
+            <div className="bg-slate-950/90 border border-slate-800 focus-within:border-sky-500/80 p-3 transition-colors flex flex-col justify-between">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-xs font-bold text-sky-300 flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5 text-sky-400" />
@@ -230,7 +230,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
                 value={v7dInput}
                 onChange={(e) => setV7dInput(e.target.value)}
                 placeholder="0"
-                className="w-full bg-slate-900 border border-slate-700/80 rounded-xl px-2.5 py-1.5 text-center font-mono font-bold text-sky-300 text-base focus:outline-none focus:border-sky-400"
+ className="w-full bg-slate-900 border border-slate-700/80 px-2.5 py-1.5 text-center font-mono font-bold text-sky-300 text-base focus:outline-none focus:border-sky-400"
               />
               <span className="text-[10px] text-slate-500 text-center mt-1">
                 Ponderación 35%
@@ -238,7 +238,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
             </div>
 
             {/* 30d Input */}
-            <div className="bg-slate-950/90 border border-slate-800 focus-within:border-indigo-500/80 rounded-2xl p-3 transition-colors flex flex-col justify-between">
+            <div className="bg-slate-950/90 border border-slate-800 focus-within:border-indigo-500/80 p-3 transition-colors flex flex-col justify-between">
               <div className="flex items-center justify-between mb-1">
                 <span className="text-xs font-bold text-indigo-300 flex items-center gap-1">
                   <Flame className="w-3.5 h-3.5 text-indigo-400" />
@@ -253,7 +253,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
                 value={v30dInput}
                 onChange={(e) => setV30dInput(e.target.value)}
                 placeholder="0"
-                className="w-full bg-slate-900 border border-slate-700/80 rounded-xl px-2.5 py-1.5 text-center font-mono font-bold text-indigo-300 text-base focus:outline-none focus:border-indigo-400"
+ className="w-full bg-slate-900 border border-slate-700/80 px-2.5 py-1.5 text-center font-mono font-bold text-indigo-300 text-base focus:outline-none focus:border-indigo-400"
               />
               <span className="text-[10px] text-slate-500 text-center mt-1">
                 Ponderación 15%
@@ -263,7 +263,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
         </div>
 
         {/* Real-time Analytics Preview */}
-        <div className="bg-slate-950/80 border border-slate-800 rounded-2xl p-3.5 space-y-3">
+        <div className="bg-slate-950/80 border border-slate-800 p-3.5 space-y-3">
           <div className="flex items-center justify-between text-xs">
             <span className="text-slate-400 flex items-center gap-1.5 font-semibold">
               <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
@@ -288,7 +288,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
 
           <div className="grid grid-cols-2 gap-2 text-xs font-mono">
             {/* Ritmo diario */}
-            <div className="bg-slate-900/90 rounded-xl p-2.5 border border-slate-800/80">
+            <div className="bg-slate-900/90 p-2.5 border border-slate-800/80">
               <div className="text-[10px] text-slate-500 uppercase tracking-wider">Ritmo de Salida</div>
               <div className="text-base font-black text-emerald-400 mt-0.5">
                 {effectiveDaily > 0 ? `~${effectiveDaily.toFixed(1)} u / día` : "0 u / día"}
@@ -299,7 +299,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
             </div>
 
             {/* Facturación diaria */}
-            <div className="bg-slate-900/90 rounded-xl p-2.5 border border-slate-800/80">
+            <div className="bg-slate-900/90 p-2.5 border border-slate-800/80">
               <div className="text-[10px] text-slate-500 uppercase tracking-wider">Facturación / Profit Est.</div>
               <div className="text-base font-black text-amber-300 mt-0.5">
                 {estDailyKamas > 0 ? `${estDailyKamas.toLocaleString()} K` : "—"}
@@ -341,7 +341,7 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
           <button
             type="button"
             onClick={handleClear}
-            className="px-3 py-2 rounded-xl bg-slate-950 hover:bg-red-950/40 border border-slate-800 hover:border-red-900/50 text-slate-400 hover:text-red-300 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+ className="px-3 py-2 bg-slate-950 hover:bg-red-950/40 border border-slate-800 hover:border-red-900/50 text-slate-400 hover:text-red-300 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
             title="Borrar datos de ventas para este ítem"
           >
             <RotateCcw className="w-3.5 h-3.5" />
@@ -352,14 +352,14 @@ export const EditSalesVolumeModal: React.FC<EditSalesVolumeModalProps> = ({
             <button
               type="button"
               onClick={onClose}
-              className="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition-colors cursor-pointer"
+ className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition-colors cursor-pointer"
             >
               Cancelar
             </button>
             <button
               type="button"
               onClick={handleSave}
-              className="px-5 py-2 rounded-xl bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg shadow-sky-500/20 transition-all cursor-pointer"
+              className="px-5 py-2 bg-sky-500 hover:bg-sky-400 border border-sky-300/60 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg shadow-sky-500/20 transition-all cursor-pointer"
             >
               {isSaved ? (
                 <>

@@ -7,7 +7,7 @@ import { MarketPriceMap } from '../types';
  */
 export function useLivePriceFlash(itemIds: number | number[] | undefined | null) {
   const [isFlashing, setIsFlashing] = useState(false);
-  const timeoutRef = useRef<any>(null);
+  const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     if (!itemIds) return;
@@ -50,7 +50,7 @@ export function useLivePriceFlash(itemIds: number | number[] | undefined | null)
   return {
     isFlashing,
     flashClass: isFlashing
-      ? 'bg-emerald-500/20 ring-1 ring-emerald-500/60 shadow-[0_0_12px_rgba(16,185,129,0.3)] transition-all duration-300'
+      ? 'bg-emerald-500/20 ring-1 ring-emerald-500/60 border-emerald-400 transition-all duration-300'
       : 'transition-all duration-700',
   };
 }

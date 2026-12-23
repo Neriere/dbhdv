@@ -1,295 +1,40 @@
+import type { InValue } from "@libsql/client";
 import { database } from "../connection";
-import { parseJsonValue, getLocalizedText, cleanEffects, fetchJson } from "../helpers";
+import { parseJsonValue, fetchJson } from "../helpers";
 import { isOmittedItem } from "../../../data/dofusJobs";
 import { DOFUS_BASE_RUNES, extractItemStats } from "../../../data/dofusRuneWeights";
 import { CRAFTABLE_RUNES } from "../../../data/craftableRunesData";
 import { ALL_DOFUS_RUNES } from "../../../data/dofusAllRunesDict";
-import { PRESET_CRAFTABLE_ITEMS } from "../../../data/presetCraftableItems";
-import { getDofusDbSeedData } from "../../../data/dofusDbSeedData";
 import { buildItemsDictionary } from "../../../data/itemsDictionaryData";
 import { DOFUS_EQUIPMENT_TYPE_IDS } from "../priceCalculator";
-import { ensureDefaultPriceProfile } from "../serverProfiles";
-import type { DofusItem, DofusRecipe, SyncStatus } from "../../../types";
-import type { BootstrapData } from "../types";
+import type { DofusItem, DofusRecipe } from "../../../types";
+import { invalidateServerBootstrapCache } from "./sync";
 import {
-  invalidateServerBootstrapCache,
-  buildBootstrapData,
-  setSyncStatus,
-  getDefaultSyncStatus,
-} from "./sync";
+  SERVER_KNOWN_ITEMS,
+  normalizeSpanishItem,
+  normalizeRecipe,
+  getStaticItemById,
+} from "./itemNormalization";
 
 const DOFUS_API_BASE = "https://api.dofusdb.fr";
 
-const SERVER_KNOWN_ITEMS: Record<number, Partial<DofusItem>> = {
-  17994: {
-    id: 17994,
-    level: 200,
-    typeId: 41,
-    iconId: 179940,
-    name: { es: "Lapa", fr: "Bernique", en: "Limpet" },
-    type: { id: 41, superCategoryId: 9, name: { es: "Pescado", fr: "Poisson", en: "Fish" } },
-  },
-};
+export {
+  normalizeSpanishItem,
+  normalizeRecipe,
+  getStaticItemById,
+} from "./itemNormalization";
 
-export function normalizeSpanishItem(rawInput: Record<string, unknown>): DofusItem {
-  if (!rawInput) {
-    return {
-      id: 0,
-      level: 1,
-      typeId: 0,
-      iconId: 0,
-      name: { es: "Desconocido", fr: "Inconnu", en: "Unknown" },
-      type: { id: 0, superCategoryId: 0, name: { es: "Desconocido", fr: "Inconnu", en: "Unknown" } },
-      hasRecipe: false,
-    };
-  }
-
-  let rawItem = rawInput;
-  if (Array.isArray(rawInput.data) && rawInput.data.length > 0) {
-    rawItem = rawInput.data[0] as Record<string, unknown>;
-  } else if (rawInput.item && typeof rawInput.item === "object") {
-    rawItem = rawInput.item as Record<string, unknown>;
-  }
-
-  const extractedId = Number(
-    rawItem.ankama_id ??
-      rawItem.ankamaId ??
-      rawItem.id ??
-      rawItem.m_id ??
-      rawItem._id ??
-      0,
-  );
-
-  const known = SERVER_KNOWN_ITEMS[extractedId];
-
-  const rawName = rawItem.name ?? rawItem.title;
-  let spanishName = getLocalizedText(rawName, "");
-  if (!spanishName || spanishName.startsWith("Objeto #")) {
-    if (known && typeof known.name === "object" && known.name?.es) {
-      spanishName = known.name.es;
-    } else {
-      spanishName = `Objeto #${extractedId}`;
-    }
-  }
-
-  const rawType = (rawItem.type ?? {}) as Record<string, unknown>;
-  const typeId = Number(
-    rawItem.typeId ?? rawItem.type_id ?? rawType.id ?? rawType.ankamaId ?? known?.typeId ?? 0,
-  );
-  let typeName = getLocalizedText(
-    rawType.name ?? rawItem.typeName ?? rawItem.type_name ?? "",
-    "",
-  );
-  if (!typeName && known?.type?.name && typeof known.type.name === "object" && known.type.name.es) {
-    typeName = known.type.name.es;
-  }
-  const superCategoryId = Number(
-    rawType.superCategoryId ?? rawType.super_category_id ?? known?.type?.superCategoryId ?? 0,
-  );
-
-  const superTypeId = Number(
-    rawItem.superTypeId ??
-      rawItem.super_type_id ??
-      rawType.superTypeId ??
-      rawType.super_type_id ??
-      (rawType.superType as any)?.id ??
-      0,
-  );
-
-  const iconId = Number(rawItem.iconId ?? rawItem.icon_id ?? known?.iconId ?? 0);
-
-  const possibleEffects = cleanEffects(rawItem.possibleEffects);
-  const effects = cleanEffects(rawItem.effects);
-
-  const rawCraftRatio =
-    typeof rawItem.craftXpRatio === "number"
-      ? rawItem.craftXpRatio
-      : typeof (rawItem as any).craft_xp_ratio === "number"
-        ? (rawItem as any).craft_xp_ratio
-        : typeof rawType.craftXpRatio === "number"
-          ? rawType.craftXpRatio
-          : undefined;
-
-  const normalizedCraftXpRatio =
-    rawCraftRatio !== undefined && rawCraftRatio >= 0
-      ? rawCraftRatio > 10
-        ? rawCraftRatio / 100
-        : rawCraftRatio
-      : undefined;
-
-  const cleanItem: DofusItem = {
-    id: extractedId,
-    level: Number(rawItem.level ?? known?.level ?? 1),
-    typeId,
-    iconId,
-    superTypeId: superTypeId || undefined,
-    exchangeable: rawItem.exchangeable !== false,
-    usable: Boolean(rawItem.usable),
-    name: {
-      es: spanishName,
-      fr: getLocalizedText(
-        rawName && typeof rawName === "object"
-          ? (rawName as Record<string, unknown>).fr
-          : known?.name && typeof known.name === "object" ? known.name.fr : "",
-        spanishName,
-      ),
-      en: getLocalizedText(
-        rawName && typeof rawName === "object"
-          ? (rawName as Record<string, unknown>).en
-          : known?.name && typeof known.name === "object" ? known.name.en : "",
-        spanishName,
-      ),
-    },
-    type: {
-      id: typeId,
-      superCategoryId,
-      superTypeId: superTypeId || undefined,
-      name: { es: typeName, fr: typeName, en: typeName },
-    },
-    hasRecipe: Boolean(rawItem.hasRecipe || (rawItem as any).recipe || (rawItem as any).craft),
-    isIngredient: Boolean((rawItem as any).isIngredient),
-    price: typeof rawItem.price === "number" ? rawItem.price : undefined,
-    ...(normalizedCraftXpRatio !== undefined ? { craftXpRatio: normalizedCraftXpRatio } : {}),
-    ...(typeof rawItem.craftConditionalCriterion === "string" && rawItem.craftConditionalCriterion
-      ? { craftConditionalCriterion: rawItem.craftConditionalCriterion }
-      : typeof (rawItem as any).craft_conditional_criterion === "string" && (rawItem as any).craft_conditional_criterion
-        ? { craftConditionalCriterion: (rawItem as any).craft_conditional_criterion }
-        : {}),
-    ...(typeof rawItem.craftVisibleCriterion === "string" && rawItem.craftVisibleCriterion
-      ? { craftVisibleCriterion: rawItem.craftVisibleCriterion }
-      : {}),
-    ...(typeof rawItem.craftFeasibleCriterion === "string" && rawItem.craftFeasibleCriterion
-      ? { craftFeasibleCriterion: rawItem.craftFeasibleCriterion }
-      : {}),
-    ...(possibleEffects ? { possibleEffects } : {}),
-    ...(effects ? { effects } : {}),
-  } as DofusItem;
-
-  return cleanItem;
-}
-
-export function normalizeRecipe(
-  rawRecipe: Record<string, unknown>,
-): DofusRecipe | null {
-  const resultId = Number(
-    rawRecipe.resultId ?? rawRecipe.result_id ?? rawRecipe.id ?? 0,
-  );
-  if (!resultId) return null;
-  const ingredientIds: number[] = [];
-  const quantities: number[] = [];
-
-  if (
-    Array.isArray(rawRecipe.ingredientIds) &&
-    Array.isArray(rawRecipe.quantities)
-  ) {
-    for (let index = 0; index < rawRecipe.ingredientIds.length; index += 1) {
-      const ingredientId = Number(rawRecipe.ingredientIds[index]);
-      if (!ingredientId) continue;
-      ingredientIds.push(ingredientId);
-      quantities.push(Number(rawRecipe.quantities[index]) || 1);
-    }
-  } else if (Array.isArray(rawRecipe.ingredients)) {
-    for (const ingredient of rawRecipe.ingredients) {
-      if (!ingredient || typeof ingredient !== "object") continue;
-      const normalizedIngredient = ingredient as Record<string, unknown>;
-      const ingredientId = Number(
-        normalizedIngredient.id ??
-          normalizedIngredient.item_id ??
-          normalizedIngredient.itemId ??
-          normalizedIngredient.ankama_id ??
-          0,
-      );
-      if (!ingredientId) continue;
-      ingredientIds.push(ingredientId);
-      quantities.push(
-        Number(
-          normalizedIngredient.quantity ??
-            normalizedIngredient.qty ??
-            normalizedIngredient.amount ??
-            1,
-        ) || 1,
-      );
-    }
-  }
-
-  if (ingredientIds.length === 0) return null;
-  const extractedJobId = Number(
-    rawRecipe.jobId ??
-      rawRecipe.job_id ??
-      (rawRecipe.job as Record<string, unknown> | undefined)?.id ??
-      0,
-  );
-  const craftXpRatio = typeof rawRecipe.craftXpRatio === "number"
-    ? rawRecipe.craftXpRatio
-    : typeof (rawRecipe.result as any)?.craftXpRatio === "number"
-      ? (rawRecipe.result as any).craftXpRatio
-      : undefined;
-  const craftConditionalCriterion = typeof rawRecipe.craftConditionalCriterion === "string"
-    ? rawRecipe.craftConditionalCriterion
-    : typeof (rawRecipe.result as any)?.craftConditionalCriterion === "string"
-      ? (rawRecipe.result as any).craftConditionalCriterion
-      : undefined;
-
-  return {
-    id: Number(rawRecipe.id) || resultId,
-    resultId,
-    ingredientIds,
-    quantities,
-    jobId: extractedJobId > 0 ? extractedJobId : undefined,
-    ...(craftXpRatio !== undefined ? { craftXpRatio } : {}),
-    ...(craftConditionalCriterion ? { craftConditionalCriterion } : {}),
-  };
-}
-
-export function getStaticItemById(itemId: number): DofusItem | null {
-  if (!itemId || itemId <= 0) return null;
-
-  const baseRune = DOFUS_BASE_RUNES.find((r) => r.id === itemId);
-  if (baseRune) {
-    return {
-      id: baseRune.id,
-      level: 1,
-      typeId: 78,
-      iconId: baseRune.iconId || 78000,
-      name: {
-        es: baseRune.name,
-        fr: baseRune.nameFr || baseRune.name,
-        en: baseRune.nameEn || baseRune.name,
-      },
-      type: { id: 78, superCategoryId: 0, name: { es: "Runa", fr: "Rune", en: "Rune" } },
-      hasRecipe: false,
-    };
-  }
-
-  const craftable = CRAFTABLE_RUNES.find((r) => r.id === itemId);
-  if (craftable) {
-    return {
-      id: craftable.id,
-      level: craftable.level || 1,
-      typeId: 78,
-      iconId: craftable.iconId || 78000,
-      name: {
-        es: craftable.name.es,
-        fr: craftable.name.fr,
-        en: craftable.name.en,
-      },
-      type: { id: 78, superCategoryId: 0, name: { es: "Runa", fr: "Rune", en: "Rune" } },
-      hasRecipe: true,
-    };
-  }
-
-  const preset = PRESET_CRAFTABLE_ITEMS.find((p) => p.id === itemId);
-  if (preset) {
-    return preset as DofusItem;
-  }
-
-  const known = SERVER_KNOWN_ITEMS[itemId];
-  if (known && known.name?.es) {
-    return normalizeSpanishItem(known as any);
-  }
-
-  return null;
-}
+export {
+  seedStepInit,
+  seedStepItems,
+  seedStepRecipes,
+  seedStepFinalize,
+  importChunkInit,
+  importChunkItems,
+  importChunkRecipes,
+  importChunkFinalize,
+  seedDatabaseFromBundle,
+} from "./itemSeeding";
 
 export async function ensureRunesInDatabase(): Promise<void> {
   try {
@@ -349,11 +94,23 @@ export async function ensureRunesInDatabase(): Promise<void> {
       }
     }
 
-    if (allRuneItems.length > 0) {
-      await upsertItems(allRuneItems);
+    const existingRuneIdsRes = await database.execute("SELECT id FROM items WHERE type_id = 78");
+    const existingRuneIds = new Set<number>(
+      existingRuneIdsRes.rows.map((r) => Number(r.id)).filter((id) => id > 0),
+    );
+    const missingRuneItems = allRuneItems.filter((item) => !existingRuneIds.has(item.id));
+
+    const existingRecipeIdsRes = await database.execute("SELECT result_id FROM recipes");
+    const existingRecipeIds = new Set<number>(
+      existingRecipeIdsRes.rows.map((r) => Number(r.result_id)).filter((id) => id > 0),
+    );
+    const missingRuneRecipes = allRuneRecipes.filter((rec) => !existingRecipeIds.has(rec.resultId));
+
+    if (missingRuneItems.length > 0) {
+      await upsertItems(missingRuneItems);
     }
-    if (allRuneRecipes.length > 0) {
-      await upsertRecipes(allRuneRecipes);
+    if (missingRuneRecipes.length > 0) {
+      await upsertRecipes(missingRuneRecipes);
     }
   } catch (err) {
     console.warn("[Database] Error ensuring runes in database:", err);
@@ -361,7 +118,7 @@ export async function ensureRunesInDatabase(): Promise<void> {
 }
 
 export async function syncItemStats(items: DofusItem[]): Promise<void> {
-  const statements: Array<{ sql: string; args: any[] }> = [];
+  const statements: Array<{ sql: string; args: InValue[] }> = [];
   const now = Date.now();
   const crushableItems = items.filter(
     (item) =>
@@ -386,8 +143,8 @@ export async function syncItemStats(items: DofusItem[]): Promise<void> {
           item.id,
           st.rune.id,
           idx,
-          Number((st.effect as any)?.characteristic ?? st.rune.characteristicId ?? 0),
-          Number((st.effect as any)?.effectId ?? st.rune.effectIds[0] ?? 0),
+          Number(st.effect?.characteristic ?? st.rune.characteristicId ?? 0),
+          Number(st.effect?.effectId ?? st.rune.effectIds[0] ?? 0),
           st.rune.name,
           st.rune.unitWeight,
           st.statMin,
@@ -430,7 +187,7 @@ export async function upsertItems(items: DofusItem[]): Promise<void> {
 }
 
 export async function replaceAllItems(items: DofusItem[]): Promise<void> {
-  const filtered = items.filter((item) => item && item.id > 0 && !isOmittedItem(item as any));
+  const filtered = items.filter((item) => item && item.id > 0 && !isOmittedItem(item));
   await database.execute("DELETE FROM items");
   await database.execute("DELETE FROM item_stats");
   await upsertItems(filtered);
@@ -546,7 +303,7 @@ export async function getOrFetchItemById(itemId: number) {
   }
 
   if (SERVER_KNOWN_ITEMS[itemId]) {
-    const known = normalizeSpanishItem(SERVER_KNOWN_ITEMS[itemId] as any);
+    const known = normalizeSpanishItem(SERVER_KNOWN_ITEMS[itemId] as unknown as Record<string, unknown>);
     await upsertItems([known]);
     return known;
   }
@@ -577,7 +334,6 @@ export async function getOrFetchRecipeByResultId(resultId: number) {
       return null;
     }
   } catch {
-    // Ignore if table or column missing
   }
 
   try {
@@ -629,7 +385,7 @@ export async function getAllItems(): Promise<DofusItem[]> {
   );
   return result.rows
     .map((row) => parseJsonValue<DofusItem>(row.payload_json as string))
-    .filter((item) => item && item.id > 0 && !isOmittedItem(item as any));
+    .filter((item) => item && item.id > 0 && !isOmittedItem(item));
 }
 
 export async function getAllRecipes(): Promise<Record<number, DofusRecipe>> {
@@ -657,8 +413,7 @@ export async function getItemsDictionary(): Promise<Record<string, string>> {
         }
       }
     }
-  } catch (err) {
-    // Safe fallback if DB is not initialized
+  } catch {
   }
   return dict;
 }
@@ -680,8 +435,7 @@ export async function getItemsCatalog(): Promise<{
         }
       }
     }
-  } catch (err) {
-    // Safe fallback
+  } catch {
   }
   return {
     items: dict,
@@ -692,275 +446,33 @@ export async function getItemsCatalog(): Promise<{
 export async function searchAndStoreItems(searchTerm: string) {
   const term = searchTerm.trim();
   if (!term || term.length < 2) return await getAllItems();
-  const params = new URLSearchParams({ $limit: "40", lang: "es" });
-  if (!Number.isNaN(Number(term))) params.append("id", term);
-  else params.append("name[$like]", term);
-  const res = await fetchJson<{ data?: Record<string, unknown>[] }>(
-    `${DOFUS_API_BASE}/items?${params.toString()}`,
-  );
-  const items = (res.data ?? [])
-    .map(normalizeSpanishItem)
-    .filter((i) => i.id && !isOmittedItem(i));
-  if (items.length > 0) await upsertItems(items);
-  return await getAllItems();
+  const numericId = Number(term);
+  if (!Number.isNaN(numericId) && numericId > 0) {
+    const res = await database.execute({
+      sql: "SELECT payload_json FROM items WHERE id = ?",
+      args: [numericId],
+    });
+    return res.rows
+      .map((row) => parseJsonValue<DofusItem>(row.payload_json as string))
+      .filter((i) => i && i.id > 0 && !isOmittedItem(i));
+  }
+  const res = await database.execute({
+    sql: "SELECT payload_json FROM items WHERE LOWER(name_es) LIKE LOWER(?) ORDER BY name_es COLLATE NOCASE ASC LIMIT 40",
+    args: [`%${term}%`],
+  });
+  return res.rows
+    .map((row) => parseJsonValue<DofusItem>(row.payload_json as string))
+    .filter((i) => i && i.id > 0 && !isOmittedItem(i));
 }
 
 export async function fetchAndStoreCategoryItems(typeIds: number[]) {
   if (typeIds.length === 0) return await getAllItems();
-  const params = new URLSearchParams({ $limit: "100", lang: "es" });
-  for (const tid of typeIds) params.append("typeId[$in]", String(tid));
-  const res = await fetchJson<{ data?: Record<string, unknown>[] }>(
-    `${DOFUS_API_BASE}/items?${params.toString()}`,
-  );
-  const items = (res.data ?? [])
-    .map(normalizeSpanishItem)
-    .filter((i) => i.id && !isOmittedItem(i));
-  if (items.length > 0) await upsertItems(items);
-  return await getAllItems();
-}
-
-export async function seedStepInit(): Promise<{ totalItems: number; totalRecipes: number; itemChunks: number; recipeChunks: number }> {
-  invalidateServerBootstrapCache();
-  const seedData = getDofusDbSeedData();
-  const totalItems = seedData.items?.length || 0;
-  const totalRecipes = seedData.recipes?.length || 0;
-  const chunkSize = 400;
-
-  await database.execute("DELETE FROM items");
-  await database.execute("DELETE FROM item_stats");
-  await database.execute("DELETE FROM recipes");
-  await database.execute("DELETE FROM recipe_ingredients");
-
-  const status: SyncStatus = {
-    ...getDefaultSyncStatus(),
-    isLoading: true,
-    progressPercent: 5,
-    currentStep: "Iniciando siembra de base de datos en Turso...",
-    progressMessage: `Preparando carga de ${totalItems.toLocaleString()} objetos y ${totalRecipes.toLocaleString()} recetas...`,
-    totalSteps: 4,
-    currentStepIndex: 1,
-  };
-  await setSyncStatus(status);
-
-  return {
-    totalItems,
-    totalRecipes,
-    itemChunks: Math.ceil(totalItems / chunkSize),
-    recipeChunks: Math.ceil(totalRecipes / chunkSize),
-  };
-}
-
-export async function seedStepItems(chunkIndex: number, chunkSize = 400): Promise<{ chunkIndex: number; processed: number; totalItems: number }> {
-  const seedData = getDofusDbSeedData();
-  const allItems = (seedData.items || []).filter((i) => !isOmittedItem(i as any));
-  const start = chunkIndex * chunkSize;
-  const chunk = allItems.slice(start, start + chunkSize);
-
-  if (chunk.length > 0) {
-    await upsertItems(chunk);
-  }
-
-  return {
-    chunkIndex,
-    processed: Math.min(start + chunk.length, allItems.length),
-    totalItems: allItems.length,
-  };
-}
-
-export async function seedStepRecipes(chunkIndex: number, chunkSize = 400): Promise<{ chunkIndex: number; processed: number; totalRecipes: number }> {
-  const seedData = getDofusDbSeedData();
-  const allRecipes = seedData.recipes || [];
-  const start = chunkIndex * chunkSize;
-  const chunk = allRecipes.slice(start, start + chunkSize);
-
-  if (chunk.length > 0) {
-    await upsertRecipes(chunk);
-  }
-
-  return {
-    chunkIndex,
-    processed: Math.min(start + chunk.length, allRecipes.length),
-    totalRecipes: allRecipes.length,
-  };
-}
-
-export async function seedStepFinalize(): Promise<BootstrapData> {
-  const seedData = getDofusDbSeedData();
-  const items = seedData.items || [];
-  const recipes = seedData.recipes || [];
-
-  let equipablesCount = 0;
-  let consumablesCount = 0;
-  let resourcesCount = 0;
-
-  for (const item of items) {
-    const superCategoryId = item.type?.superCategoryId ?? 0;
-    const typeId = item.typeId || item.type?.id || 0;
-
-    if (
-      superCategoryId === 1 ||
-      [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 17, 81].includes(typeId)
-    ) {
-      equipablesCount += 1;
-    } else if ([33, 37, 38, 42, 43, 68, 69, 104, 219].includes(typeId)) {
-      consumablesCount += 1;
-    } else {
-      resourcesCount += 1;
-    }
-  }
-
-  await database.execute("UPDATE items SET has_recipe = 1 WHERE id IN (SELECT result_id FROM recipes)");
-
-  const status: SyncStatus = {
-    lastSyncTimestamp: seedData.exportedAt || Date.now(),
-    totalImported: items.length,
-    recipesCount: recipes.length,
-    equipablesCount,
-    consumablesCount,
-    resourcesCount,
-    cosmeticsOmittedCount: 11986,
-    isLoading: false,
-    progressMessage: `Base de datos en Turso poblada con éxito (${items.length.toLocaleString()} objetos y ${recipes.length.toLocaleString()} recetas).`,
-    progressPercent: 100,
-    currentStep: "Completado",
-    totalSteps: 4,
-    currentStepIndex: 4,
-  };
-
-  await setSyncStatus(status);
-  await ensureDefaultPriceProfile();
-  invalidateServerBootstrapCache();
-
-  return await buildBootstrapData();
-}
-
-export async function importChunkInit(): Promise<void> {
-  invalidateServerBootstrapCache();
-  await database.execute("DELETE FROM items");
-  await database.execute("DELETE FROM item_stats");
-  await database.execute("DELETE FROM recipes");
-  await database.execute("DELETE FROM recipe_ingredients");
-  const status: SyncStatus = {
-    ...getDefaultSyncStatus(),
-    isLoading: true,
-    progressPercent: 5,
-    currentStep: "Iniciando importación desde DofusDB...",
-    progressMessage: "Limpiando base previa en Turso...",
-  };
-  await setSyncStatus(status);
-}
-
-export async function importChunkItems(items: DofusItem[]): Promise<{ count: number }> {
-  if (items && items.length > 0) {
-    const validItems = items
-      .map((i) => normalizeSpanishItem(i as any))
-      .filter((i) => i.id > 0 && !isOmittedItem(i as any));
-    if (validItems.length > 0) {
-      await upsertItems(validItems);
-    }
-    return { count: validItems.length };
-  }
-  return { count: 0 };
-}
-
-export async function importChunkRecipes(recipes: DofusRecipe[]): Promise<{ count: number }> {
-  if (recipes && recipes.length > 0) {
-    const validRecipes: DofusRecipe[] = [];
-    for (const r of recipes) {
-      const norm = normalizeRecipe(r as any);
-      if (norm) validRecipes.push(norm);
-    }
-    if (validRecipes.length > 0) {
-      await upsertRecipes(validRecipes);
-    }
-  }
-  return { count: recipes?.length || 0 };
-}
-
-export async function importChunkFinalize(): Promise<BootstrapData> {
-  await database.execute("UPDATE items SET has_recipe = 1 WHERE id IN (SELECT result_id FROM recipes)");
-  
-  const countItemsRes = await database.execute("SELECT COUNT(*) as cnt FROM items");
-  const countRecipesRes = await database.execute("SELECT COUNT(*) as cnt FROM recipes");
-  const totalItems = Number(countItemsRes.rows[0]?.cnt ?? 0);
-  const totalRecipes = Number(countRecipesRes.rows[0]?.cnt ?? 0);
-
-  const status: SyncStatus = {
-    lastSyncTimestamp: Date.now(),
-    totalImported: totalItems,
-    recipesCount: totalRecipes,
-    equipablesCount: 0,
-    consumablesCount: 0,
-    resourcesCount: 0,
-    cosmeticsOmittedCount: 0,
-    isLoading: false,
-    progressMessage: `Importación en vivo finalizada con éxito (${totalItems.toLocaleString()} objetos y ${totalRecipes.toLocaleString()} recetas).`,
-    progressPercent: 100,
-    currentStep: "Completado",
-  };
-  await setSyncStatus(status);
-  await ensureDefaultPriceProfile();
-  invalidateServerBootstrapCache();
-  return await buildBootstrapData();
-}
-
-export async function seedDatabaseFromBundle(force = false): Promise<BootstrapData> {
-  const countRes = await database.execute("SELECT COUNT(*) as cnt FROM items");
-  const itemsCount = Number(countRes.rows[0]?.cnt ?? 0);
-  if (itemsCount > 100 && !force) {
-    return buildBootstrapData();
-  }
-
-  console.log("[Database] Seeding database from bundled Dofus dataset...");
-  const seedData = getDofusDbSeedData();
-
-  if (seedData && Array.isArray(seedData.items) && seedData.items.length > 0) {
-    const items = seedData.items;
-    const recipes = Array.isArray(seedData.recipes) ? seedData.recipes : [];
-
-    await replaceAllItems(items);
-    await replaceAllRecipes(recipes);
-
-    let equipablesCount = 0;
-    let consumablesCount = 0;
-    let resourcesCount = 0;
-
-    for (const item of items) {
-      const superCategoryId = item.type?.superCategoryId ?? 0;
-      const typeId = item.typeId || item.type?.id || 0;
-
-      if (
-        superCategoryId === 1 ||
-        [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 17, 81].includes(typeId)
-      ) {
-        equipablesCount += 1;
-      } else if ([33, 37, 38, 42, 43, 68, 69, 104, 219].includes(typeId)) {
-        consumablesCount += 1;
-      } else {
-        resourcesCount += 1;
-      }
-    }
-
-    const status: SyncStatus = {
-      lastSyncTimestamp: seedData.exportedAt || Date.now(),
-      totalImported: items.length,
-      recipesCount: recipes.length,
-      equipablesCount,
-      consumablesCount,
-      resourcesCount,
-      cosmeticsOmittedCount: 11986,
-      isLoading: false,
-      progressMessage: `Base de datos sincronizada con éxito (${items.length.toLocaleString()} objetos y ${recipes.length.toLocaleString()} recetas).`,
-      progressPercent: 100,
-      currentStep: "Completado",
-      totalSteps: 3,
-      currentStepIndex: 3,
-    };
-    await setSyncStatus(status);
-    await ensureDefaultPriceProfile();
-    invalidateServerBootstrapCache();
-    console.log(`[Database] Seeding complete: ${items.length} items, ${recipes.length} recipes persisted.`);
-  }
-
-  return buildBootstrapData();
+  const placeholders = typeIds.map(() => "?").join(",");
+  const res = await database.execute({
+    sql: `SELECT payload_json FROM items WHERE type_id IN (${placeholders}) ORDER BY name_es COLLATE NOCASE ASC LIMIT 500`,
+    args: typeIds,
+  });
+  return res.rows
+    .map((row) => parseJsonValue<DofusItem>(row.payload_json as string))
+    .filter((i) => i && i.id > 0 && !isOmittedItem(i));
 }

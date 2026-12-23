@@ -11,6 +11,7 @@ import { SUPPLEMENTARY_ITEMS_DICT } from "../../../data/supplementaryItemsDict";
 import { STATIC_ITEMS_DICT } from "../../../data/staticItemsDict";
 import type {
   DofusItem,
+  ItemSalesVolume,
   MarketPriceMap,
   PriceUpdatedAtMap,
   SalesVolumeMap,
@@ -416,10 +417,13 @@ export async function getLatestMarketPricesDelta(
       }),
       database
         .execute({
-          sql: "SELECT item_id, sales_24h, sales_7d, sales_30d, avg_daily_sales, suggested_price, price_strategy, updated_at FROM profile_sales_volume WHERE profile_id = ? AND updated_at >= ? ORDER BY updated_at ASC",
+          sql: `SELECT item_id, sales_24h, sales_7d, sales_30d, sales_360d,
+                       price_24h, price_30d, price_360d, quotation_360d_days_observed,
+                       avg_daily_sales, suggested_price, price_strategy, updated_at
+                FROM profile_sales_volume WHERE profile_id = ? AND updated_at >= ? ORDER BY updated_at ASC`,
           args: [profileId, safeSince],
         })
-        .catch(() => ({ rows: [] as any[] })),
+        .catch(() => ({ rows: [] as Array<Record<string, unknown>> })),
     ]);
 
     const prices: MarketPriceMap = {};
@@ -435,13 +439,24 @@ export async function getLatestMarketPricesDelta(
     for (const row of volumeResult.rows) {
       const itemId = Number(row.item_id);
       if (itemId > 0) {
+        const sales360d = row.sales_360d != null ? Number(row.sales_360d) : undefined;
+        const price360d = row.price_360d != null ? Number(row.price_360d) : undefined;
+        const daysObserved =
+          row.quotation_360d_days_observed != null ? Number(row.quotation_360d_days_observed) : undefined;
+        const has360d = sales360d !== undefined || price360d !== undefined;
         salesVolume[itemId] = {
           sales24h: row.sales_24h != null ? Number(row.sales_24h) : undefined,
           sales7d: row.sales_7d != null ? Number(row.sales_7d) : undefined,
           sales30d: row.sales_30d != null ? Number(row.sales_30d) : undefined,
+          sales360d,
+          price24h: row.price_24h != null ? Number(row.price_24h) : undefined,
+          price30d: row.price_30d != null ? Number(row.price_30d) : undefined,
+          price360d,
+          quotation360dDaysObserved: daysObserved,
+          is360dLowConfidence: has360d ? daysObserved == null || daysObserved < 180 : undefined,
           avgDailySales: row.avg_daily_sales != null ? Number(row.avg_daily_sales) : undefined,
           suggestedPrice: row.suggested_price != null ? Number(row.suggested_price) : undefined,
-          priceStrategy: (row.price_strategy as any) || undefined,
+          priceStrategy: (row.price_strategy as ItemSalesVolume["priceStrategy"]) || undefined,
           updatedAt: Number(row.updated_at) || Date.now(),
         };
       }

@@ -12,7 +12,7 @@ export const ConsumablesLevelingComparison: React.FC<
   ConsumablesLevelingComparisonProps
 > = ({ statToLevelUp, onSetStatToLevelUp, statProgressionAnalysis }) => {
   return (
-    <div className="bg-slate-900/70 border border-slate-800/90 rounded-2xl p-5 shadow-lg space-y-4">
+    <div className="bg-slate-900/70 border border-slate-800/90 p-5 shadow-lg space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-3">
         <div className="flex items-center gap-2">
           <Shield className="w-5 h-5 text-emerald-400" />
@@ -57,7 +57,7 @@ export const ConsumablesLevelingComparison: React.FC<
       {statProgressionAnalysis && (
         <div className="grid grid-cols-1 md:grid-cols-4 gap-3 font-mono">
           {/* Tramo 0-25 */}
-          <div className="bg-slate-950/70 p-3.5 rounded-xl border border-slate-800 space-y-2">
+          <div className="bg-slate-950/70 p-3.5 border border-slate-800 space-y-2">
             <div className="flex items-center justify-between text-xs">
               <span className="font-bold text-amber-400 font-sans">
                 Tramo 0 a 25
@@ -95,7 +95,7 @@ export const ConsumablesLevelingComparison: React.FC<
           </div>
 
           {/* Tramo 25-50 */}
-          <div className="bg-slate-950/70 p-3.5 rounded-xl border border-slate-800 space-y-2">
+          <div className="bg-slate-950/70 p-3.5 border border-slate-800 space-y-2">
             <div className="flex items-center justify-between text-xs">
               <span className="font-bold text-amber-400 font-sans">
                 Tramo 25 a 50
@@ -133,7 +133,7 @@ export const ConsumablesLevelingComparison: React.FC<
           </div>
 
           {/* Tramo 50-80 */}
-          <div className="bg-slate-950/70 p-3.5 rounded-xl border border-slate-800 space-y-2">
+          <div className="bg-slate-950/70 p-3.5 border border-slate-800 space-y-2">
             <div className="flex items-center justify-between text-xs">
               <span className="font-bold text-amber-400 font-sans">
                 Tramo 50 a 80
@@ -171,7 +171,7 @@ export const ConsumablesLevelingComparison: React.FC<
           </div>
 
           {/* Tramo 80-100 */}
-          <div className="bg-slate-950/70 p-3.5 rounded-xl border border-slate-800 space-y-2">
+          <div className="bg-slate-950/70 p-3.5 border border-slate-800 space-y-2">
             <div className="flex items-center justify-between text-xs">
               <span className="font-bold text-amber-400 font-sans">
                 Tramo 80 a 100

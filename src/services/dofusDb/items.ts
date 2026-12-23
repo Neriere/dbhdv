@@ -11,6 +11,11 @@ import {
   TYPE_NAME_MAP,
 } from "./constants";
 import {
+  extractIconIdFromUrl,
+  getLocalItemIconUrl,
+  getRemoteDofusDbIconUrl,
+} from "../../utils/iconUrl";
+import {
   getItemsCache,
   getIsDbInitialized,
   LOCAL_DB_API_BASE,
@@ -165,12 +170,12 @@ export function getItemIconUrl(item: unknown): string {
         name.includes("map fragment") ||
         known.typeId === 175
       ) {
-        return "https://api.dofusdb.fr/img/items/77042.png";
+        return getLocalItemIconUrl(77042);
       }
       if (name.startsWith("mapa de") || name.startsWith("mapa del") || known.typeId === 174) {
-        return "https://api.dofusdb.fr/img/items/77041.png";
+        return getLocalItemIconUrl(77041);
       }
-      return `https://api.dofusdb.fr/img/items/${known.iconId}.png`;
+      return getLocalItemIconUrl(known.iconId);
     }
 
     const found = items.find((i) => i.id === item);
@@ -183,20 +188,20 @@ export function getItemIconUrl(item: unknown): string {
         name.includes("map fragment") ||
         typeId === 175
       ) {
-        return "https://api.dofusdb.fr/img/items/77042.png";
+        return getLocalItemIconUrl(77042);
       }
       if (name.startsWith("mapa de") || name.startsWith("mapa del") || name.startsWith("tarjeta de") || (typeId === 174 && !name.includes("tabla"))) {
-        return "https://api.dofusdb.fr/img/items/77041.png";
+        return getLocalItemIconUrl(77041);
       }
-      const iconId = found.iconId || (found as any).icon_id || item;
-      return `https://api.dofusdb.fr/img/items/${iconId}.png`;
+      const iconId = found.iconId || (found as DofusItem & { icon_id?: number }).icon_id || item;
+      return getLocalItemIconUrl(iconId);
     }
 
-    return `https://api.dofusdb.fr/img/items/${item}.png`;
+    return getLocalItemIconUrl(item);
   }
 
   if (!item || typeof item !== "object") {
-    return "https://api.dofusdb.fr/img/items/0.png";
+    return getLocalItemIconUrl(0);
   }
 
   const typed = item as {
@@ -220,7 +225,7 @@ export function getItemIconUrl(item: unknown): string {
     nameStr.includes("map fragment") ||
     (itemTypeId === 175 && !nameStr.includes("tabla"))
   ) {
-    return "https://api.dofusdb.fr/img/items/77042.png";
+    return getLocalItemIconUrl(77042);
   }
   if (
     nameStr.startsWith("mapa de") ||
@@ -230,11 +235,17 @@ export function getItemIconUrl(item: unknown): string {
     nameStr.startsWith("carte d'") ||
     (itemTypeId === 174 && !nameStr.includes("tabla"))
   ) {
-    return "https://api.dofusdb.fr/img/items/77041.png";
+    return getLocalItemIconUrl(77041);
   }
 
-  if (typeof typed.img === "string" && typed.img.startsWith("http")) {
-    return typed.img;
+  if (typeof typed.img === "string" && typed.img) {
+    const extracted = extractIconIdFromUrl(typed.img);
+    if (extracted) {
+      return getLocalItemIconUrl(extracted);
+    }
+    if (typed.img.startsWith("http") || typed.img.startsWith("/")) {
+      return typed.img;
+    }
   }
 
   let iconId = typed.iconId || typed.icon_id;
@@ -245,7 +256,7 @@ export function getItemIconUrl(item: unknown): string {
   if (!iconId && typed.id && items.length > 0) {
     const found = items.find((i) => i.id === typed.id);
     if (found) {
-      iconId = found.iconId || (found as any).icon_id;
+      iconId = found.iconId || (found as DofusItem & { icon_id?: number }).icon_id;
     }
   }
 
@@ -253,13 +264,13 @@ export function getItemIconUrl(item: unknown): string {
     iconId = typed.id || 0;
   }
 
-  return `https://api.dofusdb.fr/img/items/${iconId}.png`;
+  return getLocalItemIconUrl(iconId);
 }
 
 export function getItemFallbackIconUrl(item: unknown): string {
   const items = getItemsCache();
   if (!item || typeof item !== "object") {
-    return "https://api.dofusdb.fr/img/items/0.png";
+    return getRemoteDofusDbIconUrl(0);
   }
 
   const typed = item as {
@@ -271,13 +282,13 @@ export function getItemFallbackIconUrl(item: unknown): string {
   const nameStr =
     typeof typed.name === "string" ? typed.name : typed.name?.es || "";
   if (nameStr.toLowerCase().startsWith("fragmento de mapa")) {
-    return `https://api.dofusdb.fr/img/items/15309.png`;
+    return getRemoteDofusDbIconUrl(15309);
   }
   if (
     nameStr.toLowerCase().startsWith("mapa de ") ||
     nameStr.toLowerCase().startsWith("mapa del ")
   ) {
-    return `https://api.dofusdb.fr/img/items/15308.png`;
+    return getRemoteDofusDbIconUrl(15308);
   }
 
   let iconId = typed.iconId || typed.icon_id;
@@ -288,12 +299,12 @@ export function getItemFallbackIconUrl(item: unknown): string {
   if (!iconId && typed.id && items.length > 0) {
     const found = items.find((i) => i.id === typed.id);
     if (found) {
-      iconId = found.iconId || (found as any).icon_id;
+      iconId = found.iconId || (found as DofusItem & { icon_id?: number }).icon_id;
     }
   }
 
   const finalId = typed.id || iconId || 0;
-  return `https://api.dofusdb.fr/img/items/${finalId}.png`;
+  return getRemoteDofusDbIconUrl(finalId);
 }
 
 export function getImportedItems(): DofusItem[] {
@@ -401,7 +412,7 @@ export async function fetchItemDetailsById(
         fr: typeof known.name === "object" ? known.name?.fr || "" : "",
         en: typeof known.name === "object" ? known.name?.en || "" : "",
       },
-      type: (known.type as any) || { id: known.typeId || 0, superCategoryId: 0, name: { es: "", fr: "", en: "" } },
+      type: (known.type as DofusItem["type"]) || { id: known.typeId || 0, superCategoryId: 0, name: { es: "", fr: "", en: "" } },
     };
 
     if (!localItem) {
@@ -439,7 +450,7 @@ export async function fetchItemDetailsById(
         fr: typeof known.name === "object" ? known.name?.fr || "" : "",
         en: typeof known.name === "object" ? known.name?.en || "" : "",
       },
-      type: (known.type as any) || { id: known.typeId || 0, superCategoryId: 0, name: { es: "", fr: "", en: "" } },
+      type: (known.type as DofusItem["type"]) || { id: known.typeId || 0, superCategoryId: 0, name: { es: "", fr: "", en: "" } },
     };
   }
 

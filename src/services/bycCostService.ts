@@ -36,6 +36,8 @@ export interface BycResourceCostAnalysis {
   savingsVsDirect: number;
   sebuscalinesEarned: number;
   sebuscalinesValue: number;
+  netFragmentsCost: number;
+  netMapCost: number;
 }
 
 // Mapa rápido resourceId -> BycHuntData
@@ -137,6 +139,8 @@ export function analyzeBycResourceCost(
     savingsVsDirect,
     sebuscalinesEarned,
     sebuscalinesValue,
+    netFragmentsCost,
+    netMapCost,
   };
 }
 

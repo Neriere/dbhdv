@@ -6,6 +6,7 @@ import {
 } from "../../services/dofusDbService";
 import { SafeImage } from "../SafeImage";
 import { KamaDisplay } from "../common/KamaDisplay";
+import { formatDropMonstersSummary } from "../../services/itemSetsService";
 import { ConsolidatedShoppingIngredientWithChecked } from "./types";
 
 interface ShoppingListIngredientsTableProps {
@@ -40,7 +41,7 @@ export const ShoppingListIngredientsTable: React.FC<ShoppingListIngredientsTable
         </span>
       </div>
 
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg">
+      <div className="bg-slate-900 border border-slate-800 overflow-hidden shadow-lg">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs">
             <thead className="bg-slate-950/80 text-slate-400 font-mono border-b border-slate-800 text-[10px] uppercase tracking-wider">
@@ -87,13 +88,27 @@ export const ShoppingListIngredientsTable: React.FC<ShoppingListIngredientsTable
                             className="w-6 h-6 object-contain"
                           />
                         </div>
-                        <span
-                          className={`font-bold ${
-                            isChecked ? "line-through text-slate-500" : "text-slate-200"
-                          }`}
-                        >
-                          {ing.item?.name?.es || `Objeto #${ing.itemId}`}
-                        </span>
+                        <div className="min-w-0">
+                          <span
+                            className={`font-bold block truncate ${
+                              isChecked ? "line-through text-slate-500" : "text-slate-200"
+                            }`}
+                          >
+                            {ing.item?.name?.es || `Objeto #${ing.itemId}`}
+                          </span>
+                          {(() => {
+                            const dropSummary = formatDropMonstersSummary(ing.item);
+                            if (!dropSummary) return null;
+                            return (
+                              <span
+                                className="text-[10px] text-slate-400 block truncate max-w-[260px]"
+                                title={dropSummary.title}
+                              >
+                                {dropSummary.label}
+                              </span>
+                            );
+                          })()}
+                        </div>
                       </div>
                     </td>
 

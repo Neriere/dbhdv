@@ -12,7 +12,7 @@ import {
   getStoredSebuscalinPrice,
   SEBUSCALIN_STORAGE_KEY,
 } from '../../services/bycCostService';
-import { CalculatedHunt, CalculatedBycEquipment } from './types';
+import { CalculatedHunt, CalculatedBycEquipment, TreasureHuntSortBy } from './types';
 
 export function useTreasureHuntCalculator() {
   const { marketPrices, updatePrice } = useMarketPrices();
@@ -24,8 +24,8 @@ export function useTreasureHuntCalculator() {
   });
 
   useEffect(() => {
-    const handleProfileChange = (e: any) => {
-      const slug = e?.detail?.profile?.slug;
+    const handleProfileChange = (e: Event) => {
+      const slug = (e as CustomEvent<{ profile?: { slug?: string } }>)?.detail?.profile?.slug;
       const newPrice = getStoredSebuscalinPrice(slug);
       setSebuscalinPrice(newPrice);
       setTempSebuscalin(String(newPrice));
@@ -42,15 +42,7 @@ export function useTreasureHuntCalculator() {
   const [levelFilter, setLevelFilter] = useState<string>('all');
   const [zoneFilter, setZoneFilter] = useState<string>('all');
   const [onlyProfitable, setOnlyProfitable] = useState<boolean>(false);
-  const [sortBy, setSortBy] = useState<
-    | 'profit_desc'
-    | 'craft_profit_desc'
-    | 'roi_desc'
-    | 'hunt_vs_buy'
-    | 'sebuscalines_desc'
-    | 'cost_asc'
-    | 'level_desc'
-  >('profit_desc');
+  const [sortBy, setSortBy] = useState<TreasureHuntSortBy>('profit_desc');
 
   // Selected Hunt Modal for deep fragment management
   const [selectedHuntForDetail, setSelectedHuntForDetail] =

@@ -1,14 +1,14 @@
 import React from 'react';
 import { Search } from 'lucide-react';
-import { ZONE_FILTERS } from './types';
+import { ZONE_FILTERS, TreasureHuntSortBy } from './types';
 
 interface TreasureHuntControlBarProps {
   searchQuery: string;
   onSearchChange: (val: string) => void;
   levelFilter: string;
   onLevelFilterChange: (val: string) => void;
-  sortBy: string;
-  onSortByChange: (val: any) => void;
+  sortBy: TreasureHuntSortBy;
+  onSortByChange: (val: TreasureHuntSortBy) => void;
   zoneFilter: string;
   onZoneFilterChange: (val: string) => void;
   onlyProfitable: boolean;
@@ -28,7 +28,7 @@ export const TreasureHuntControlBar: React.FC<TreasureHuntControlBarProps> = ({
   onOnlyProfitableChange,
 }) => {
   return (
-    <div className="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-4 shadow-lg">
+    <div className="bg-slate-900/90 border border-slate-800 p-4 space-y-4 shadow-lg">
       <div className="flex flex-col md:flex-row items-center gap-3">
         {/* Search Input */}
         <div className="relative flex-1 w-full">
@@ -38,12 +38,12 @@ export const TreasureHuntControlBar: React.FC<TreasureHuntControlBarProps> = ({
             placeholder="Buscar por monstruo, zona, recurso o mapa..."
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
-            className="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-amber-500 transition-colors"
+ className="w-full pl-10 pr-4 py-2 bg-slate-950 border border-slate-800 text-slate-100 text-sm focus:outline-none focus:border-amber-500 transition-colors"
           />
         </div>
 
         {/* Level Filter Tabs */}
-        <div className="flex items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800 overflow-x-auto w-full md:w-auto">
+        <div className="flex items-center gap-1 bg-slate-950 p-1 border border-slate-800 overflow-x-auto w-full md:w-auto">
           {[
             { id: 'all', label: 'Todos' },
             { id: '200', label: 'Nv 200' },
@@ -73,8 +73,8 @@ export const TreasureHuntControlBar: React.FC<TreasureHuntControlBarProps> = ({
           </span>
           <select
             value={sortBy}
-            onChange={(e) => onSortByChange(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-slate-200 text-xs font-medium focus:outline-none focus:border-amber-500 cursor-pointer"
+            onChange={(e) => onSortByChange(e.target.value as TreasureHuntSortBy)}
+ className="px-3 py-2 bg-slate-950 border border-slate-800 text-slate-200 text-xs font-medium focus:outline-none focus:border-amber-500 cursor-pointer"
           >
             <option value="profit_desc">Mayor Ganancia Cacería (Kamas)</option>
             <option value="craft_profit_desc">

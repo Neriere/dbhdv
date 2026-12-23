@@ -58,7 +58,7 @@ export const DailyPlannerSummary: React.FC<DailyPlannerSummaryProps> = ({
       {/* KPI Cards de Resumen del Plan */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {/* KPI 1: Mis Kamas Actuales & Asignación */}
-        <div className="bg-slate-900 border border-slate-800 p-3.5 rounded-2xl shadow-md space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 shadow-md space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-400 font-medium">
             <span className="flex items-center gap-1.5">
               <Coins className="w-3.5 h-3.5 text-amber-400" />
@@ -99,7 +99,7 @@ export const DailyPlannerSummary: React.FC<DailyPlannerSummaryProps> = ({
         </div>
 
         {/* KPI 2: Ganancia Neta Estimada */}
-        <div className="bg-slate-900 border border-slate-800 p-3.5 rounded-2xl shadow-md space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 shadow-md space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-400 font-medium">
             <span className="flex items-center gap-1.5">
               <TrendingUp className="w-3.5 h-3.5 text-emerald-400" />
@@ -123,7 +123,7 @@ export const DailyPlannerSummary: React.FC<DailyPlannerSummaryProps> = ({
         </div>
 
         {/* KPI 3: Variedad y Objetos */}
-        <div className="bg-slate-900 border border-slate-800 p-3.5 rounded-2xl shadow-md space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 shadow-md space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-400 font-medium">
             <span className="flex items-center gap-1.5">
               <Package className="w-3.5 h-3.5 text-sky-400" />
@@ -148,7 +148,7 @@ export const DailyPlannerSummary: React.FC<DailyPlannerSummaryProps> = ({
         </div>
 
         {/* KPI 4: Slots de Mercadillo */}
-        <div className="bg-slate-900 border border-slate-800 p-3.5 rounded-2xl shadow-md space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 shadow-md space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-400 font-medium">
             <span className="flex items-center gap-1.5">
               <Store className="w-3.5 h-3.5 text-purple-400" />
@@ -202,7 +202,7 @@ export const DailyPlannerSummary: React.FC<DailyPlannerSummaryProps> = ({
 
       {/* KPI Barra de Liquidez y Retorno de Inversión */}
       {summary.dailyInflow > 0 && (
-        <div className="bg-slate-900/90 border border-slate-800 rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2.5 shadow-sm">
+        <div className="bg-slate-900/90 border border-slate-800 px-4 py-2.5 flex flex-wrap items-center justify-between gap-2.5 shadow-sm">
           <div className="flex items-center gap-2.5">
             <div className="w-7 h-7 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-300 shrink-0">
               <Zap className="w-3.5 h-3.5" />

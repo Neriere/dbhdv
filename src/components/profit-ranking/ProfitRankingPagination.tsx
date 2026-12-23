@@ -34,7 +34,7 @@ export const ProfitRankingPagination: React.FC<ProfitRankingPaginationProps> = (
         <button
           disabled={currentPage <= 1}
           onClick={() => onPageChange(Math.max(1, currentPage - 1))}
-          className="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 text-slate-300 font-bold flex items-center gap-1 transition-all"
+ className="px-3 py-1.5 bg-slate-900 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 text-slate-300 font-bold flex items-center gap-1 transition-all"
         >
           <ChevronLeft className="w-4 h-4" />
           <span>Atrás</span>
@@ -49,7 +49,7 @@ export const ProfitRankingPagination: React.FC<ProfitRankingPaginationProps> = (
         <button
           disabled={currentPage >= totalPages}
           onClick={() => onPageChange(Math.min(totalPages, currentPage + 1))}
-          className="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 text-slate-300 font-bold flex items-center gap-1 transition-all"
+ className="px-3 py-1.5 bg-slate-900 border border-slate-800 hover:border-amber-500/50 disabled:opacity-40 text-slate-300 font-bold flex items-center gap-1 transition-all"
         >
           <span>Siguiente</span>
           <ChevronRight className="w-4 h-4" />

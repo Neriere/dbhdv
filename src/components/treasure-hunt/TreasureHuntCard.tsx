@@ -2,6 +2,8 @@ import React from 'react';
 import { getItemIconUrl } from '../../services/dofusDbService';
 import { CalculatedHunt, CalculatedBycEquipment, formatKamas } from './types';
 import { playP3rSfx } from '../../utils/p3rSfx';
+import { getLocalItemIconUrl } from '../../utils/iconUrl';
+import { SafeImage } from '../SafeImage';
 
 interface TreasureHuntCardProps {
   hunt: CalculatedHunt;
@@ -63,17 +65,14 @@ export const TreasureHuntCard: React.FC<TreasureHuntCardProps> = ({
             }}
           >
             <div className="dofus-slot dofus-slot-main w-11 h-11 p-1">
-              <img
+              <SafeImage
                 src={
                   hunt.resource.iconId
-                    ? `https://api.dofusdb.fr/img/items/${hunt.resource.iconId}.png`
+                    ? getLocalItemIconUrl(hunt.resource.iconId)
                     : getItemIconUrl(hunt.resource.id)
                 }
                 alt={hunt.resource.name}
                 className="w-8 h-8 object-contain"
-                onError={(e) => {
-                  (e.target as HTMLElement).style.display = 'none';
-                }}
               />
               <span className="dofus-slot-qty">{hunt.monsterLevel}</span>
             </div>

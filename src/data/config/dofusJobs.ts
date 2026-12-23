@@ -5,6 +5,75 @@ import {
   DOFUS_DU_TYPE_TO_JOB_MAP,
 } from "../schemas/jobCategoryDatabase.js";
 
+export type LocalizedNameLike =
+  | string
+  | { es?: string; fr?: string; en?: string; [key: string]: string | undefined }
+  | null
+  | undefined;
+
+export interface JobItemTypeLike {
+  id?: number;
+  superCategoryId?: number;
+  superTypeId?: number;
+  superType?: { id?: number };
+  craftXpRatio?: number;
+  craft_xp_ratio?: number;
+  name?: LocalizedNameLike;
+}
+
+export interface JobItemLike {
+  id?: number;
+  level?: number;
+  typeId?: number;
+  superTypeId?: number;
+  superCategoryId?: number;
+  type?: JobItemTypeLike | string | number | null;
+  name?: LocalizedNameLike;
+  description?: LocalizedNameLike;
+  hasRecipe?: boolean;
+  has_recipe?: boolean;
+  recipeData?: unknown;
+  isIngredient?: boolean;
+  craftConditionalCriterion?: string;
+  craft_conditional_criterion?: string;
+  craftXpRatio?: number;
+  craft_xp_ratio?: number;
+  itemSetId?: number;
+  item_set_id?: number;
+  itemSet?: { id?: number };
+  item_set?: number;
+  possibleEffects?: Array<{ id?: number; effectId?: number; characteristic?: number; from?: number; to?: number; formatted?: unknown }>;
+  effects?: Array<{ id?: number; effectId?: number; characteristic?: number; from?: number; to?: number; formatted?: unknown }>;
+  isDofusDu?: boolean;
+  ankama_id?: number;
+}
+
+export interface JobRecipeLike {
+  id?: number;
+  jobId?: number;
+  job?: { id?: number; name?: LocalizedNameLike };
+  resultId?: number;
+  resultTypeId?: number;
+  resultName?: string;
+  craftXpRatio?: number;
+  craftConditionalCriterion?: string;
+  result?: {
+    craftXpRatio?: number;
+    craftConditionalCriterion?: string;
+    type?: { superTypeId?: number; superCategoryId?: number };
+  };
+}
+
+function asTypeObj(type: JobItemLike["type"]): JobItemTypeLike | undefined {
+  return type && typeof type === "object" ? type : undefined;
+}
+
+function getLocalizedTextPart(val: LocalizedNameLike, lang: "es" | "fr" | "en"): string {
+  if (typeof val === "string") return lang === "es" ? val : "";
+  if (val && typeof val === "object") return val[lang] || "";
+  return "";
+}
+
 export const DOFUS_JOBS: DofusJob[] = JOB_CATEGORY_DATABASE.map((job) => {
   // Aggregate all dofusDbTypes and dofusDuTypes for backwards compatibility
   const allTypeIds = job.categories.flatMap((cat) => [
@@ -42,25 +111,21 @@ export function isCrushableJob(jobId: number): boolean {
  * Identifica si un objeto es una Mascota, Mascotura, Montura o Fantasma de mascota
  * (los cuales nunca deben aparecer en la Rompedora / Machacado de runas).
  */
-export function isPetItem(item?: {
-  id?: number;
-  typeId?: number;
-  type?: { id?: number; superCategoryId?: number; name?: any };
-  name?: any;
-} | null): boolean {
+export function isPetItem(item?: JobItemLike | null): boolean {
   if (!item) return false;
-  const typeId = Number(item.typeId || item.type?.id || 0);
-  const superCatId = Number(item.type?.superCategoryId || 0);
+  const typeObj = asTypeObj(item.type);
+  const typeId = Number(item.typeId || typeObj?.id || 0);
+  const superCatId = Number(typeObj?.superCategoryId || 0);
   // Type IDs: 18 (Mascota/Familier), 77 (Certificado), 90 (Fantasma de mascota), 121 (Mascotura/Montilier), 195 (Pócima de mascota), 207 (Mascota legendaria)
   // SuperCategory 12: Mascotas y Monturas en Dofus
   if (superCatId === 12 || [18, 77, 90, 121, 195, 207].includes(typeId)) {
     return true;
   }
-  const nameEs = (typeof item.name === "object" ? item.name?.es || "" : String(item.name || "")).toLowerCase();
-  const nameFr = (typeof item.name === "object" ? item.name?.fr || "" : "").toLowerCase();
-  const nameEn = (typeof item.name === "object" ? item.name?.en || "" : "").toLowerCase();
-  const typeNameEs = (typeof item.type?.name === "object" ? item.type.name?.es || "" : String(item.type?.name || "")).toLowerCase();
-  const typeNameFr = (typeof item.type?.name === "object" ? item.type.name?.fr || "" : "").toLowerCase();
+  const nameEs = getLocalizedTextPart(item.name, "es").toLowerCase();
+  const nameFr = getLocalizedTextPart(item.name, "fr").toLowerCase();
+  const nameEn = getLocalizedTextPart(item.name, "en").toLowerCase();
+  const typeNameEs = (typeof typeObj?.name === "object" ? typeObj.name?.es || "" : String(typeObj?.name || "")).toLowerCase();
+  const typeNameFr = getLocalizedTextPart(typeObj?.name, "fr").toLowerCase();
 
   if (
     typeNameEs === "mascota" ||
@@ -77,20 +142,16 @@ export function isPetItem(item?: {
   return false;
 }
 
-export function isDofusItem(item?: {
-  id?: number;
-  typeId?: number;
-  type?: { id?: number; superCategoryId?: number; name?: any };
-  name?: any;
-} | null): boolean {
+export function isDofusItem(item?: JobItemLike | null): boolean {
   if (!item) return false;
-  const typeId = Number(item.typeId || item.type?.id || 0);
+  const typeObj = asTypeObj(item.type);
+  const typeId = Number(item.typeId || typeObj?.id || 0);
   if (typeId === 23) return true;
-  const typeNameEs = (typeof item.type?.name === "object" ? item.type.name?.es || "" : String(item.type?.name || "")).toLowerCase();
-  const typeNameFr = (typeof item.type?.name === "object" ? item.type.name?.fr || "" : "").toLowerCase();
+  const typeNameEs = (typeof typeObj?.name === "object" ? typeObj.name?.es || "" : String(typeObj?.name || "")).toLowerCase();
+  const typeNameFr = getLocalizedTextPart(typeObj?.name, "fr").toLowerCase();
   if (typeNameEs === "dofus" || typeNameFr === "dofus") return true;
-  const nameEs = (typeof item.name === "object" ? item.name?.es || "" : String(item.name || "")).toLowerCase();
-  const nameFr = (typeof item.name === "object" ? item.name?.fr || "" : "").toLowerCase();
+  const nameEs = getLocalizedTextPart(item.name, "es").toLowerCase();
+  const nameFr = getLocalizedTextPart(item.name, "fr").toLowerCase();
   if (/^dofus\b/i.test(nameEs) || /^dofus\b/i.test(nameFr) || /\bdofus\b/i.test(nameEs)) return true;
   return false;
 }
@@ -98,18 +159,14 @@ export function isDofusItem(item?: {
 /**
  * Identifica si un objeto es una Mascota, Mascotura, Montura (Dragopavo, Mulagua, Vueloceronte)
  */
-export function isMountOrPet(item?: {
-  id?: number;
-  typeId?: number;
-  type?: { id?: number; superCategoryId?: number; name?: any };
-  name?: any;
-} | null): boolean {
+export function isMountOrPet(item?: JobItemLike | null): boolean {
   if (!item) return false;
-  const typeId = Number(item.typeId || item.type?.id || 0);
+  const typeObj = asTypeObj(item.type);
+  const typeId = Number(item.typeId || typeObj?.id || 0);
   // Type IDs: 18 (Mascota), 97 (Dragopavo), 121 (Mascotura), 196 (Mulagua), 207 (Vueloceronte cert), 333 (Vueloceronte)
   if ([18, 97, 121, 196, 207, 333].includes(typeId)) return true;
-  const nameEs = (typeof item.name === "object" ? item.name?.es || "" : String(item.name || "")).toLowerCase();
-  const typeNameEs = (typeof item.type?.name === "object" ? item.type.name?.es || "" : String(item.type?.name || "")).toLowerCase();
+  const nameEs = getLocalizedTextPart(item.name, "es").toLowerCase();
+  const typeNameEs = (typeof typeObj?.name === "object" ? typeObj.name?.es || "" : String(typeObj?.name || "")).toLowerCase();
   if (
     typeNameEs.includes("mascota") ||
     typeNameEs.includes("mascotura") ||
@@ -128,17 +185,13 @@ export function isMountOrPet(item?: {
 /**
  * Identifica si un objeto es una piedra de alma vacía crafteable / comerciable
  */
-export function isSoulStone(item?: {
-  id?: number;
-  typeId?: number;
-  type?: { id?: number; superCategoryId?: number; name?: any };
-  name?: any;
-} | null): boolean {
+export function isSoulStone(item?: JobItemLike | null): boolean {
   if (!item) return false;
   const id = Number(item.id || 0);
   if ([9686, 9687, 9688, 9689, 9690, 21984].includes(id)) return true;
-  const typeId = Number(item.typeId || item.type?.id || 0);
-  const nameEs = (typeof item.name === "object" ? item.name?.es || "" : String(item.name || "")).toLowerCase();
+  const typeObj = asTypeObj(item.type);
+  const typeId = Number(item.typeId || typeObj?.id || 0);
+  const nameEs = getLocalizedTextPart(item.name, "es").toLowerCase();
   if ((typeId === 83 || typeId === 220) && nameEs.includes("piedra de alma")) {
     if (!nameEs.includes(" de ") && !nameEs.includes("llena") && !nameEs.includes("pleine")) {
       return true;
@@ -150,27 +203,17 @@ export function isSoulStone(item?: {
 /**
  * Helper to test if an item is purely cosmetic, appearance, quest item or obsolete dummy item
  */
-export function isOmittedItem(item: {
-  id?: number;
-  name?: { es?: string; fr?: string; en?: string } | string;
-  typeId?: number;
-  type?: {
-    id?: number;
-    superCategoryId?: number;
-    name?: { es?: string; fr?: string; en?: string } | string;
-  } | string;
-}): boolean {
+export function isOmittedItem(item: JobItemLike | null | undefined): boolean {
   if (!item) return true;
 
-  const rawType = (item as any)?.type;
+  const rawType = item.type;
+  const typeObj = asTypeObj(rawType);
   const typeId = Number(
     item.typeId ||
-    (typeof rawType === "object" ? rawType?.id : typeof rawType === "number" ? rawType : 0) ||
+    (typeObj ? typeObj.id : typeof rawType === "number" ? rawType : 0) ||
     0
   );
-  const superCatId = Number(
-    (typeof rawType === "object" ? rawType?.superCategoryId : 0) || 0
-  );
+  const superCatId = Number(typeObj?.superCategoryId || 0);
 
   // Los Dofus auténticos (tipo 23) nunca deben omitirse para la gestión de precios
   if (typeId === 23) {
@@ -178,27 +221,27 @@ export function isOmittedItem(item: {
   }
 
   // Mascotas, monturas y mascoturas deben preservarse para seguimiento de precios y sets
-  if (isMountOrPet(item as any)) {
+  if (isMountOrPet(item)) {
     return false;
   }
 
   // Piedras de alma vacías deben preservarse
-  if (isSoulStone(item as any)) {
+  if (isSoulStone(item)) {
     return false;
   }
 
   // Los objetos de clase (sets de clase) nunca deben aparecer en recetas ni machacado
-  if (isClassItem(item as any)) {
+  if (isClassItem(item)) {
     return true;
   }
 
   // Si tiene receta conocida o ingrediente, no omitir
-  if ((item as any).has_recipe || (item as any).hasRecipe || (item as any).recipeData || (item as any).isIngredient) {
+  if (item.has_recipe || item.hasRecipe || item.recipeData || item.isIngredient) {
     return false;
   }
 
   // 1. Ejecutar filtro de cosméticos / apariencias
-  if (isCosmeticItem(item as any)) {
+  if (isCosmeticItem(item)) {
     return true;
   }
 
@@ -235,9 +278,9 @@ export function isOmittedItem(item: {
 
   // Supertipo de objetos de misión (superTypeId 14)
   const superTypeId = Number(
-    (item as any)?.superTypeId ??
-    (item as any)?.type?.superTypeId ??
-    (item as any)?.type?.superType?.id ??
+    item.superTypeId ??
+    typeObj?.superTypeId ??
+    typeObj?.superType?.id ??
     0
   );
   if (superTypeId === 14) {
@@ -246,8 +289,8 @@ export function isOmittedItem(item: {
 
   // Criterios de crafteo exclusivo de misión (Qa= Quête active, Qo= Quête objectif, Qf= Quête finie)
   const craftCond = String(
-    (item as any)?.craftConditionalCriterion ??
-    (item as any)?.craft_conditional_criterion ??
+    item.craftConditionalCriterion ??
+    item.craft_conditional_criterion ??
     ""
   );
   if (craftCond && (/\bQ[aoef]\s*=/i.test(craftCond) || craftCond.includes("Qa=") || craftCond.includes("Qo="))) {
@@ -295,17 +338,15 @@ export function isOmittedItem(item: {
     return true;
   }
 
-  const typeNameStr = typeof (item.type as any)?.name === "string"
-    ? (item.type as any).name
+  const typeNameStr = typeof typeObj?.name === "string"
+    ? typeObj.name
     : typeof item.type === "string"
       ? item.type
       : "";
   const typeNameEs = (
-    typeof (item.type as any)?.name === "object" ? (item.type as any).name?.es || "" : typeNameStr
+    typeof typeObj?.name === "object" && typeObj.name ? typeObj.name.es || "" : typeNameStr
   ).toLowerCase().trim();
-  const typeNameFr = (
-    typeof (item.type as any)?.name === "object" ? (item.type as any).name?.fr || "" : ""
-  ).toLowerCase().trim();
+  const typeNameFr = getLocalizedTextPart(typeObj?.name, "fr").toLowerCase().trim();
 
   const text = `${nameEs} ${nameFr} ${nameEn} ${typeNameEs} ${typeNameFr}`;
 
@@ -380,7 +421,7 @@ export function isOmittedItem(item: {
   return false;
 }
 
-export function isRuneOrForjamagiaItem(item: any): boolean {
+export function isRuneOrForjamagiaItem(item: JobItemLike | null | undefined): boolean {
   return isOmittedItem(item);
 }
 
@@ -388,23 +429,12 @@ export function isRuneOrForjamagiaItem(item: any): boolean {
  * Determine the exact profession for any item/recipe with absolute consistency
  */
 export function getJobForItem(
-  item?: {
-    id?: number;
-    typeId?: number;
-    type?: { id?: number; name?: any; superCategoryId?: number };
-    name?: any;
-    isDofusDu?: boolean;
-    ankama_id?: number;
-  } | null,
-  recipe?: {
-    jobId?: number;
-    job?: { id?: number; name?: any };
-    resultId?: number;
-  } | null,
+  item?: JobItemLike | null,
+  recipe?: JobRecipeLike | null,
 ): { jobId: number; jobNameEs: string } {
   if (!item && !recipe) return { jobId: 0, jobNameEs: "Sin Oficio" };
 
-  if (item && isOmittedItem(item as any)) {
+  if (item && isOmittedItem(item)) {
     return { jobId: 0, jobNameEs: "Sin Oficio" };
   }
 
@@ -414,7 +444,8 @@ export function getJobForItem(
     return { jobId: 0, jobNameEs: "Sin Oficio" };
   }
 
-  const rawTypeId = Number(item?.typeId || item?.type?.id || 0);
+  const typeObj = asTypeObj(item?.type);
+  const rawTypeId = Number(item?.typeId || typeObj?.id || 0);
   if (rawTypeId === 289 || isQuestOrZeroXpCraft(item, recipe)) {
     return { jobId: 0, jobNameEs: "Sin Oficio" };
   }
@@ -430,7 +461,7 @@ export function getJobForItem(
   }
 
   // 2. Check typeId in lookup maps
-  const typeId = item?.typeId || item?.type?.id || 0;
+  const typeId = item?.typeId || typeObj?.id || 0;
   if (typeId > 0) {
     if (item?.isDofusDu || item?.ankama_id) {
       if (DOFUS_DU_TYPE_TO_JOB_MAP[typeId]) {
@@ -448,11 +479,11 @@ export function getJobForItem(
   const itemTypeName = (
     typeof item?.type === "string"
       ? item.type
-      : typeof item?.type?.name === "string"
-        ? item.type.name
-        : item?.type?.name?.es ||
-          item?.type?.name?.fr ||
-          item?.type?.name?.en ||
+      : typeof typeObj?.name === "string"
+        ? typeObj.name
+        : typeObj?.name?.es ||
+          typeObj?.name?.fr ||
+          typeObj?.name?.en ||
           ""
   )
     .toLowerCase()
@@ -514,33 +545,25 @@ export const COSMETIC_KEYWORDS = [
 /**
  * Helper to test if an item is cosmetic/appearance or an omitted item (such as Hadas de artificio / Fireworks)
  */
-export function isCosmeticItem(item: {
-  id?: number;
-  name?: { es?: string; fr?: string; en?: string } | string;
-  typeId?: number;
-  type?: {
-    id?: number;
-    superCategoryId?: number;
-    name?: { es?: string; fr?: string; en?: string } | string;
-  };
-}): boolean {
+export function isCosmeticItem(item: JobItemLike | null | undefined): boolean {
   if (!item) return false;
 
   // Never treat mounts, pets, or soul stones as cosmetic
-  if (isMountOrPet(item as any) || isSoulStone(item as any)) {
+  if (isMountOrPet(item) || isSoulStone(item)) {
     return false;
   }
 
-  const typeId = item.typeId || item.type?.id;
-  // Never treat Trophies (151, 271), Idols (188), Shields (82), or Prisms (112, 217) as cosmetic!
+  const typeObj = asTypeObj(item.type);
+  const typeId = item.typeId || typeObj?.id;
+  // Never treat Trophies (151), Lances (271), Idols (188), Shields (82), or Prisms (112, 217) as cosmetic!
   if (typeId && [151, 271, 188, 82, 112, 217].includes(typeId)) {
     return false;
   }
 
   // Check superCategoryId
   if (
-    item.type?.superCategoryId &&
-    COSMETIC_SUPER_CATEGORY_IDS.includes(item.type.superCategoryId)
+    typeObj?.superCategoryId &&
+    COSMETIC_SUPER_CATEGORY_IDS.includes(typeObj.superCategoryId)
   ) {
     return true;
   }
@@ -551,24 +574,12 @@ export function isCosmeticItem(item: {
   }
 
   // Check names
-  const nameStr = typeof item.name === "string" ? item.name : "";
-  const nameEs = (
-    typeof item.name === "object" ? item.name?.es || "" : nameStr
-  ).toLowerCase();
-  const nameFr = (
-    typeof item.name === "object" ? item.name?.fr || "" : ""
-  ).toLowerCase();
-  const nameEn = (
-    typeof item.name === "object" ? item.name?.en || "" : ""
-  ).toLowerCase();
+  const nameEs = getLocalizedTextPart(item.name, "es").toLowerCase();
+  const nameFr = getLocalizedTextPart(item.name, "fr").toLowerCase();
+  const nameEn = getLocalizedTextPart(item.name, "en").toLowerCase();
 
-  const typeNameStr = typeof item.type?.name === "string" ? item.type.name : "";
-  const typeNameEs = (
-    typeof item.type?.name === "object" ? item.type.name?.es || "" : typeNameStr
-  ).toLowerCase();
-  const typeNameFr = (
-    typeof item.type?.name === "object" ? item.type.name?.fr || "" : ""
-  ).toLowerCase();
+  const typeNameEs = getLocalizedTextPart(typeObj?.name, "es").toLowerCase();
+  const typeNameFr = getLocalizedTextPart(typeObj?.name, "fr").toLowerCase();
 
   // Omit Hadas de artificio / Fireworks as explicitly requested
   if (
@@ -667,36 +678,7 @@ export const CLASS_ITEM_NAMES_LOWER: string[] = [
  * Helper to test if an item is a Class Item (Objetos de clase / Panoplias de clase)
  * These items modify spells and generate 0 runes, and must be completely omitted from recipes, ranking, and crafting.
  */
-export function isClassItem(item: {
-  id?: number;
-  name?: { es?: string; fr?: string; en?: string } | string;
-  description?: { es?: string; fr?: string; en?: string } | string;
-  typeId?: number;
-  itemSetId?: number;
-  item_set_id?: number;
-  itemSet?: { id?: number };
-  type?: {
-    id?: number;
-    superCategoryId?: number;
-    name?: { es?: string; fr?: string; en?: string } | string;
-  };
-  possibleEffects?: Array<{
-    id?: number;
-    effectId?: number;
-    characteristic?: number;
-    from?: number;
-    to?: number;
-    formatted?: string;
-  }>;
-  effects?: Array<{
-    id?: number;
-    effectId?: number;
-    characteristic?: number;
-    from?: number;
-    to?: number;
-    formatted?: string;
-  }>;
-}): boolean {
+export function isClassItem(item: JobItemLike | null | undefined): boolean {
   if (!item) return false;
 
   // 1. Comprobación directa por ID del ítem
@@ -706,19 +688,17 @@ export function isClassItem(item: {
   }
 
   // 2. Comprobación por ID de set de clase
-  const setId = Number(item.itemSetId || item.item_set_id || item.itemSet?.id || (item as any).item_set || 0);
+  const setId = Number(item.itemSetId || item.item_set_id || item.itemSet?.id || item.item_set || 0);
   if (setId > 0 && CLASS_ITEM_SET_IDS.has(setId)) {
     return true;
   }
 
   // 3. Comprobación por nombre
-  const nameStr = typeof item.name === "string" ? item.name : "";
-  const nameEs = (typeof item.name === "object" ? item.name?.es || "" : nameStr).toLowerCase().trim();
-  const nameFr = (typeof item.name === "object" ? item.name?.fr || "" : "").toLowerCase().trim();
-  const nameEn = (typeof item.name === "object" ? item.name?.en || "" : "").toLowerCase().trim();
+  const nameEs = getLocalizedTextPart(item.name, "es").toLowerCase().trim();
+  const nameFr = getLocalizedTextPart(item.name, "fr").toLowerCase().trim();
+  const nameEn = getLocalizedTextPart(item.name, "en").toLowerCase().trim();
 
-  const descStr = typeof item.description === "string" ? item.description : "";
-  const descEs = (typeof item.description === "object" ? item.description?.es || "" : descStr).toLowerCase();
+  const descEs = getLocalizedTextPart(item.description, "es").toLowerCase();
 
   const fullText = `${nameEs} ${nameFr} ${nameEn} ${descEs}`;
 
@@ -737,9 +717,9 @@ export function isClassItem(item: {
   if (allEffects.length > 0) {
     let spellModifierCount = 0;
     for (const eff of allEffects) {
-      const effId = Number(eff.effectId || (eff as any).id || 0);
+      const effId = Number(eff.effectId || eff.id || 0);
       const isSpellMod = effId >= 281 && effId <= 294;
-      const formatted = ((eff.formatted as any) || "").toLowerCase();
+      const formatted = (typeof eff.formatted === "string" ? eff.formatted : "").toLowerCase();
       const mentionsSpell =
         formatted.includes("hechizo") ||
         formatted.includes("sort ") ||
@@ -846,11 +826,12 @@ export const KNOWN_ZERO_XP_OR_QUEST_ITEM_IDS = new Set<number>([
  * Validador estricto para descartar cualquier crafteo de misión, sin XP o no apto para oficios.
  */
 export function isQuestOrZeroXpCraft(
-  item?: any,
-  recipe?: any
+  item?: JobItemLike | null,
+  recipe?: JobRecipeLike | null
 ): boolean {
   if (!item && !recipe) return false;
 
+  const typeObj = asTypeObj(item?.type);
   const itemId = Number(item?.id || recipe?.resultId || 0);
 
   // 1. Ítems conocidos sin XP o de misión
@@ -889,8 +870,8 @@ export function isQuestOrZeroXpCraft(
   // 5. Supertipo de objetos de misión (superTypeId 14 en DofusDB = Objet de quête)
   const superTypeId =
     item?.superTypeId ??
-    item?.type?.superTypeId ??
-    item?.type?.superType?.id ??
+    typeObj?.superTypeId ??
+    typeObj?.superType?.id ??
     recipe?.result?.type?.superTypeId;
   if (superTypeId === 14) {
     return true;
@@ -898,7 +879,7 @@ export function isQuestOrZeroXpCraft(
 
   // 6. Supercategoría de misión (superCategoryId 4 en DofusDB = Objets de quête)
   const superCategoryId =
-    item?.type?.superCategoryId ??
+    typeObj?.superCategoryId ??
     item?.superCategoryId ??
     recipe?.result?.type?.superCategoryId;
   if (superCategoryId === 4) {
@@ -906,13 +887,13 @@ export function isQuestOrZeroXpCraft(
   }
 
   // 7. Tipos específicos de misión conocidos en Dofus (incluido 289: Ídolos de misiones)
-  const typeId = Number(item?.typeId || item?.type?.id || recipe?.resultTypeId || 0);
+  const typeId = Number(item?.typeId || typeObj?.id || recipe?.resultTypeId || 0);
   if (typeId > 0 && [24, 80, 126, 127, 131, 132, 133, 136, 137, 141, 142, 143, 146, 147, 148, 155, 156, 168, 171, 178, 186, 198, 289, 312].includes(typeId)) {
     return true;
   }
 
   // 8. Objetos ligados de un solo uso o con nombre/tipo que mencione explícitamente misión o ídolo
-  const nameStr = typeof item?.name === "string" ? item.name : item?.name?.es || recipe?.resultName || "";
+  const nameStr = getLocalizedTextPart(item?.name, "es") || recipe?.resultName || "";
   const nameLower = String(nameStr).toLowerCase();
   if (
     nameLower.includes("objeto de misión") ||
@@ -924,9 +905,9 @@ export function isQuestOrZeroXpCraft(
     return true;
   }
 
-  const typeNameStr = typeof item?.type?.name === "string"
-    ? item.type.name
-    : item?.type?.name?.es || item?.type?.name?.fr || item?.type?.name?.en || "";
+  const typeNameStr = typeof typeObj?.name === "string"
+    ? typeObj.name
+    : typeObj?.name?.es || typeObj?.name?.fr || typeObj?.name?.en || "";
   const typeNameLower = String(typeNameStr).toLowerCase();
   if (
     typeNameLower.includes("misión") ||
@@ -980,31 +961,32 @@ export const ITEM_TYPE_CRAFT_XP_RATIOS: Record<number, number> = {
  * Obtiene el multiplicador oficial de XP para una receta u objeto.
  * Considera exclusión de misiones (0 XP), ratios a nivel de receta/ítem/tipo y la tabla oficial.
  */
-export function getItemCraftXpRatio(item?: any, recipe?: any): number {
+export function getItemCraftXpRatio(item?: JobItemLike | null, recipe?: JobRecipeLike | null): number {
   if (isQuestOrZeroXpCraft(item, recipe)) {
     return 0;
   }
 
   // 1. Ratio explícito en la receta
-  const recipeRatio = recipe?.craftXpRatio ?? (recipe?.result as any)?.craftXpRatio;
+  const recipeRatio = recipe?.craftXpRatio ?? recipe?.result?.craftXpRatio;
   if (typeof recipeRatio === "number" && recipeRatio >= 0) {
     return recipeRatio > 10 ? recipeRatio / 100 : recipeRatio;
   }
 
   // 2. Ratio explícito en el objeto
-  const itemRatio = item?.craftXpRatio ?? (item as any)?.craft_xp_ratio;
+  const itemRatio = item?.craftXpRatio ?? item?.craft_xp_ratio;
   if (typeof itemRatio === "number" && itemRatio >= 0) {
     return itemRatio > 10 ? itemRatio / 100 : itemRatio;
   }
 
   // 3. Ratio en item.type?.craftXpRatio
-  const typeCraftRatio = item?.type?.craftXpRatio ?? (item?.type as any)?.craft_xp_ratio;
+  const typeObj = asTypeObj(item?.type);
+  const typeCraftRatio = typeObj?.craftXpRatio ?? typeObj?.craft_xp_ratio;
   if (typeof typeCraftRatio === "number" && typeCraftRatio >= 0) {
     return typeCraftRatio > 10 ? typeCraftRatio / 100 : typeCraftRatio;
   }
 
   // 4. Por typeId oficial en tabla de ratios
-  const typeId = Number(item?.typeId || item?.type?.id || recipe?.resultTypeId || 0);
+  const typeId = Number(item?.typeId || typeObj?.id || recipe?.resultTypeId || 0);
   if (typeId > 0 && ITEM_TYPE_CRAFT_XP_RATIOS[typeId] !== undefined) {
     return ITEM_TYPE_CRAFT_XP_RATIOS[typeId];
   }

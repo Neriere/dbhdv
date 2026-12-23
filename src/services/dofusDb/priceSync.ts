@@ -19,7 +19,7 @@ import {
   updateMemoryCache,
 } from "./store";
 
-let livePriceSyncTimeout: any = null;
+let livePriceSyncTimeout: ReturnType<typeof setTimeout> | null = null;
 let lastPriceSyncTimestamp = 0;
 let lastPriceUpdateTime = Date.now();
 let isPollingPrices = false;

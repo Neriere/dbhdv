@@ -38,11 +38,11 @@ export const BycDetailHeader: React.FC<BycDetailHeaderProps> = ({
   filteredSwitchHunts,
 }) => {
   return (
-    <div className="relative z-30 flex flex-col md:flex-row md:items-center justify-between gap-4 bg-slate-900/90 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-xl backdrop-blur-md">
+    <div className="relative z-30 flex flex-col md:flex-row md:items-center justify-between gap-4 bg-slate-900/90 border border-slate-800 p-4 sm:p-5 shadow-xl backdrop-blur-md">
       <div className="flex items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap">
         <button
           onClick={onBack}
-          className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-750 text-slate-200 border border-slate-700 transition font-medium text-xs sm:text-sm shadow-sm shrink-0"
+ className="flex items-center gap-2 px-3 py-1.5 bg-slate-800 hover:bg-slate-750 text-slate-200 border border-slate-700 transition font-medium text-xs sm:text-sm shadow-sm shrink-0"
         >
           <ArrowLeft className="w-4 h-4 text-emerald-400" />
           <span>Volver a la lista</span>
@@ -76,7 +76,7 @@ export const BycDetailHeader: React.FC<BycDetailHeaderProps> = ({
       {/* Right Controls: Sebuscalin Quote + Quick Hunt Switcher */}
       <div className="flex items-center gap-2.5 flex-wrap sm:flex-nowrap shrink-0">
         {/* Inline Sebuscalin Quote Input */}
-        <div className="bg-slate-950/90 border border-amber-500/40 rounded-xl px-3 py-1.5 flex items-center gap-2 shadow-sm">
+        <div className="bg-slate-950/90 border border-amber-500/40 px-3 py-1.5 flex items-center gap-2 shadow-sm">
           <Coins className="w-4 h-4 text-amber-400 shrink-0" />
           <div className="flex flex-col">
             <span className="text-[10px] uppercase font-bold text-amber-300 tracking-wider">
@@ -104,7 +104,7 @@ export const BycDetailHeader: React.FC<BycDetailHeaderProps> = ({
         <button
           type="button"
           onClick={onOpenExcelModal}
-          className="flex items-center gap-1.5 px-3 py-2 bg-emerald-600/90 hover:bg-emerald-500 text-white rounded-xl border border-emerald-400/40 text-xs sm:text-sm font-semibold transition shadow-md shadow-emerald-950/40 shrink-0"
+ className="flex items-center gap-1.5 px-3 py-2 bg-emerald-600/90 hover:bg-emerald-500 text-white border border-emerald-400/40 text-xs sm:text-sm font-semibold transition shadow-md shadow-emerald-950/40 shrink-0"
           title="Exportar Plan de Inversión Grupal (.xlsx)"
         >
           <FileSpreadsheet className="w-4 h-4" />
@@ -115,7 +115,7 @@ export const BycDetailHeader: React.FC<BycDetailHeaderProps> = ({
         <div className="relative">
           <button
             onClick={onToggleSwitchDropdown}
-            className="flex items-center justify-between gap-2.5 px-3 py-2 bg-slate-800 hover:bg-slate-750 text-slate-200 rounded-xl border border-slate-700 text-xs sm:text-sm font-medium transition w-full sm:w-56"
+ className="flex items-center justify-between gap-2.5 px-3 py-2 bg-slate-800 hover:bg-slate-750 text-slate-200 border border-slate-700 text-xs sm:text-sm font-medium transition w-full sm:w-56"
           >
             <span className="truncate flex items-center gap-1.5">
               <Search className="w-3.5 h-3.5 text-slate-400 shrink-0" />
@@ -130,7 +130,7 @@ export const BycDetailHeader: React.FC<BycDetailHeaderProps> = ({
                 className="fixed inset-0 z-40"
                 onClick={onCloseSwitchDropdown}
               />
-              <div className="absolute right-0 mt-2 w-72 max-h-80 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl z-50 overflow-hidden flex flex-col">
+              <div className="absolute right-0 mt-2 w-72 max-h-80 bg-slate-900 border border-slate-700 shadow-2xl z-50 overflow-hidden flex flex-col">
                 <div className="p-2 border-b border-slate-800">
                   <input
                     type="text"

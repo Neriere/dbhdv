@@ -123,7 +123,7 @@ export const PriceManagerTableView: React.FC<PriceManagerTableViewProps> = ({
                   {/* 1. Recurso / Objeto */}
                   <td className="py-3 px-4">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-slate-950 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative shadow-inner group-hover:border-amber-500/40 transition-colors">
+                      <div className="w-10 h-10 bg-slate-950 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative shadow-inner group-hover:border-amber-500/40 transition-colors">
                         {BASE_RUNES_BY_ID[item.id] ? (
                           <RuneIcon rune={BASE_RUNES_BY_ID[item.id]} size="md" />
                         ) : (
@@ -228,7 +228,7 @@ export const PriceManagerTableView: React.FC<PriceManagerTableViewProps> = ({
                           }}
                           placeholder="0"
                           title={formatUpdatedAtLabel(item.id)}
-                          className="w-full pl-3 pr-7 py-1.5 bg-slate-950 border border-slate-700/80 focus:border-amber-400 rounded-xl text-xs font-mono font-black text-amber-300 placeholder-slate-600 focus:outline-none transition-colors shadow-inner"
+ className="w-full pl-3 pr-7 py-1.5 bg-slate-950 border border-slate-700/80 focus:border-amber-400 text-xs font-mono font-black text-amber-300 placeholder-slate-600 focus:outline-none transition-colors shadow-inner"
                         />
                         <span className="absolute right-2.5 top-2 text-xs text-slate-500 font-bold font-mono pointer-events-none">
                           K
@@ -313,7 +313,7 @@ export const PriceManagerTableView: React.FC<PriceManagerTableViewProps> = ({
                     <button
                       type="button"
                       onClick={() => onAddToShoppingList(item, 1)}
-                      className={`px-3 py-1.5 rounded-xl border text-xs font-bold transition-all inline-flex items-center gap-1.5 cursor-pointer shadow-sm ${
+ className={`px-3 py-1.5 border text-xs font-bold transition-all inline-flex items-center gap-1.5 cursor-pointer shadow-sm ${
                         isAddedCart
                           ? 'bg-emerald-500/25 border-emerald-500/50 text-emerald-300 ring-1 ring-emerald-400/40 font-black'
                           : 'bg-slate-950 hover:bg-emerald-500/20 border-slate-800 hover:border-emerald-500/40 text-slate-300 hover:text-emerald-300'
@@ -339,7 +339,7 @@ export const PriceManagerTableView: React.FC<PriceManagerTableViewProps> = ({
                     <div className="inline-flex items-center justify-center gap-1.5">
                       <button
                         onClick={() => onOpenItemHistory(item)}
-                        className="px-2.5 py-1.5 rounded-xl bg-slate-950 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-300 hover:text-amber-300 transition-all font-bold text-xs flex items-center gap-1.5 cursor-pointer shadow-sm"
+ className="px-2.5 py-1.5 bg-slate-950 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-300 hover:text-amber-300 transition-all font-bold text-xs flex items-center gap-1.5 cursor-pointer shadow-sm"
                         title="Ver historial detallado de precios"
                       >
                         <History className="w-3.5 h-3.5 text-amber-400" />
@@ -349,7 +349,7 @@ export const PriceManagerTableView: React.FC<PriceManagerTableViewProps> = ({
                       {onSelectItemForRecipe && (
                         <button
                           onClick={() => onSelectItemForRecipe(item)}
-                          className="p-1.5 rounded-xl bg-slate-950 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-amber-300 transition-all cursor-pointer shadow-sm"
+ className="p-1.5 bg-slate-950 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-amber-300 transition-all cursor-pointer shadow-sm"
                           title="Ver o calcular recetas con este objeto"
                         >
                           <ExternalLink className="w-3.5 h-3.5" />

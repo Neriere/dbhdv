@@ -21,7 +21,7 @@ export const JobOptimizerMaterialsSummary: React.FC<JobOptimizerMaterialsSummary
   onExportToShoppingList,
 }) => {
   return (
-    <div className="p-4 bg-slate-950/80 border border-slate-800 rounded-2xl space-y-3">
+    <div className="p-4 bg-slate-950/80 border border-slate-800 space-y-3">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div className="text-xs font-bold text-slate-300 uppercase tracking-wider">
           List of all necessary objects ({materialsNeeded.length} ingredientes requeridos):
@@ -74,7 +74,7 @@ export const JobOptimizerMaterialsSummary: React.FC<JobOptimizerMaterialsSummary
 
       {/* Info box de Botín ByC en materiales si aplica */}
       {planSummary.totalSebuscalines !== undefined && planSummary.totalSebuscalines > 0 && (
-        <div className="flex items-center gap-2 p-2.5 bg-amber-950/30 border border-amber-500/30 rounded-xl text-xs text-amber-300">
+        <div className="flex items-center gap-2 p-2.5 bg-amber-950/30 border border-amber-500/30 text-xs text-amber-300">
           <Coins className="w-4 h-4 text-amber-400 shrink-0" />
           <span>
             <strong>Botín por Cacerías ByC:</strong> Al realizar las búsquedas y capturas para

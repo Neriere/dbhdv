@@ -50,8 +50,6 @@ interface DailyPlannerConfigProps {
   setFilterOutliers: (val: boolean) => void;
   useBankResources: boolean;
   setUseBankResources: (val: boolean) => void;
-  avoidAlreadyListed: boolean;
-  setAvoidAlreadyListed: (val: boolean) => void;
   selectedJobFilter: number | 'all';
   setSelectedJobFilter: (job: number | 'all') => void;
   minRoiFilter: number;
@@ -139,8 +137,6 @@ export const DailyPlannerConfig: React.FC<DailyPlannerConfigProps> = ({
   setFilterOutliers,
   useBankResources,
   setUseBankResources,
-  avoidAlreadyListed,
-  setAvoidAlreadyListed,
   selectedJobFilter,
   setSelectedJobFilter,
   minRoiFilter,
@@ -460,8 +456,6 @@ export const DailyPlannerConfig: React.FC<DailyPlannerConfigProps> = ({
           setFilterOutliers={setFilterOutliers}
           useBankResources={useBankResources}
           setUseBankResources={setUseBankResources}
-          avoidAlreadyListed={avoidAlreadyListed}
-          setAvoidAlreadyListed={setAvoidAlreadyListed}
           selectedJobFilter={selectedJobFilter}
           setSelectedJobFilter={setSelectedJobFilter}
           minRoiFilter={minRoiFilter}

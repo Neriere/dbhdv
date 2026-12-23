@@ -21,7 +21,7 @@ export const ScrollsTabKpiBar: React.FC<ScrollsTabKpiBarProps> = ({
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
       {/* Top Profit Scroll */}
-      <div className="bg-slate-900/80 border border-slate-800/80 hover:border-amber-500/40 rounded-xl p-4 transition-all shadow-sm">
+      <div className="bg-slate-900/80 border border-slate-800/80 hover:border-amber-500/40 p-4 transition-all shadow-sm">
         <div className="flex items-center justify-between text-xs text-slate-400 font-semibold mb-1">
           <span className="flex items-center gap-1.5 text-amber-400">
             <Award className="w-4 h-4" /> Top Rentabilidad Hoy
@@ -49,7 +49,7 @@ export const ScrollsTabKpiBar: React.FC<ScrollsTabKpiBarProps> = ({
       </div>
 
       {/* Turmalina Referencia */}
-      <div className="bg-slate-900/80 border border-slate-800/80 hover:border-teal-500/40 rounded-xl p-4 transition-all shadow-sm">
+      <div className="bg-slate-900/80 border border-slate-800/80 hover:border-teal-500/40 p-4 transition-all shadow-sm">
         <div className="flex items-center justify-between text-xs text-slate-400 font-semibold mb-1">
           <span className="flex items-center gap-1.5 text-teal-400">
             <Gem className="w-4 h-4" /> Turmalina (Activo Seguro)
@@ -77,7 +77,7 @@ export const ScrollsTabKpiBar: React.FC<ScrollsTabKpiBarProps> = ({
       </div>
 
       {/* Mayor Salida / Rotación */}
-      <div className="bg-slate-900/80 border border-slate-800/80 hover:border-sky-500/40 rounded-xl p-4 transition-all shadow-sm">
+      <div className="bg-slate-900/80 border border-slate-800/80 hover:border-sky-500/40 p-4 transition-all shadow-sm">
         <div className="flex items-center justify-between text-xs text-slate-400 font-semibold mb-1">
           <span className="flex items-center gap-1.5 text-sky-400">
             <Flame className="w-4 h-4" /> Mayor Salida / Rotación
@@ -111,7 +111,7 @@ export const ScrollsTabKpiBar: React.FC<ScrollsTabKpiBarProps> = ({
       </div>
 
       {/* Promedio de Mercado */}
-      <div className="bg-slate-900/80 border border-slate-800/80 rounded-xl p-4 transition-all shadow-sm">
+      <div className="bg-slate-900/80 border border-slate-800/80 p-4 transition-all shadow-sm">
         <div className="flex items-center justify-between text-xs text-slate-400 font-semibold mb-1">
           <span className="flex items-center gap-1.5 text-purple-400">
             <BarChart2 className="w-4 h-4" /> Promedio Mercado

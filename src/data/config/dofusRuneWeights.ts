@@ -5,6 +5,7 @@
 // Focus Runes = ((LinePower_K + SUM_other(LinePower_j / 2)) * (Coeff / 100)) / UnitWeight_K
 
 import { DofusEffect, DofusItem } from "../../types.js";
+import { getLocalItemIconUrl } from "../../utils/iconUrl.js";
 
 export interface BaseRuneDefinition {
   id: number; // Authentic Item ID for the rune in Dofus
@@ -1068,36 +1069,58 @@ export const WEAPON_ATTACK_EFFECT_IDS = new Set([
   91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 108, 121, 127, 131, 132, 133, 134, 135, 136, 137, 141, 142, 143, 144, 145
 ]);
 
+interface RawRuneEffectLike {
+  effectId?: number;
+  effect_id?: number;
+  id?: number;
+  characteristic?: number;
+  characteristicId?: number;
+  characteristic_id?: number;
+  category?: number;
+  formatted?: string;
+  description?: string | { es?: string; fr?: string; en?: string };
+  text?: string;
+  from?: number;
+  to?: number;
+  min?: number;
+  max?: number;
+  value?: number;
+  diceNum?: number;
+  diceSide?: number;
+}
+
 /**
  * Match a DofusEffect or raw effect definition to its corresponding BaseRuneDefinition
  */
 export function findRuneForEffect(
-  effect: any,
+  effect: RawRuneEffectLike | string | null | undefined,
 ): BaseRuneDefinition | null {
   if (!effect) return null;
 
+  const effObj: RawRuneEffectLike = typeof effect === "string" ? { text: effect } : effect;
+
   const effId = Number(
-    effect.effectId ??
-      effect.effect_id ??
-      effect.id ??
+    effObj.effectId ??
+      effObj.effect_id ??
+      effObj.id ??
       0,
   );
   const charId = Number(
-    effect.characteristic ??
-      effect.characteristicId ??
-      effect.characteristic_id ??
+    effObj.characteristic ??
+      effObj.characteristicId ??
+      effObj.characteristic_id ??
       0,
   );
+
+  const descText =
+    typeof effObj.description === "string"
+      ? effObj.description
+      : effObj.description?.es || effObj.description?.fr || effObj.description?.en || "";
 
   const rawText = (
     typeof effect === "string"
       ? effect
-      : effect.formatted ||
-        effect.description?.es ||
-        effect.description?.fr ||
-        effect.description?.en ||
-        effect.text ||
-        ""
+      : effObj.formatted || descText || effObj.text || ""
   ).toLowerCase().trim();
 
   // Fast-track hunting weapon line before weapon attack damage filters
@@ -1118,17 +1141,17 @@ export function findRuneForEffect(
 
   // 1. Filter out weapon attack damage (category 2, category 3, weapon attack effect IDs, or invalid characteristics)
   if (
-    effect.category === 2 ||
-    effect.category === 3 ||
-    effect.characteristic === -1 ||
-    (effect.category !== undefined && effect.category !== 0 && effect.category !== 1) ||
+    effObj.category === 2 ||
+    effObj.category === 3 ||
+    effObj.characteristic === -1 ||
+    (effObj.category !== undefined && effObj.category !== 0 && effObj.category !== 1) ||
     WEAPON_ATTACK_EFFECT_IDS.has(effId)
   ) {
     return null; // Weapon hit lines (daño de ataque del arma / efectos de golpe) never yield runes
   }
 
-  const fromVal = Number(effect.from ?? effect.diceNum ?? 0);
-  const toVal = Number(effect.to ?? effect.diceSide ?? 0);
+  const fromVal = Number(effObj.from ?? effObj.diceNum ?? 0);
+  const toVal = Number(effObj.to ?? effObj.diceSide ?? 0);
   if (fromVal < 0 || toVal < 0) {
     return null; // Negative stats / malus never yield runes
   }
@@ -1209,11 +1232,11 @@ export function extractItemStats(item: DofusItem): ExtractedItemStat[] {
 
   // Prefer item.effects (contains authoritative characteristic and roll values).
   // If item.effects is empty, fallback to item.possibleEffects.
-  const rawEffectsList: any[] = [];
+  const rawEffectsList: RawRuneEffectLike[] = [];
   if (Array.isArray(item.effects) && item.effects.length > 0) {
-    rawEffectsList.push(...item.effects);
+    rawEffectsList.push(...(item.effects as RawRuneEffectLike[]));
   } else if (Array.isArray(item.possibleEffects) && item.possibleEffects.length > 0) {
-    rawEffectsList.push(...item.possibleEffects);
+    rawEffectsList.push(...(item.possibleEffects as RawRuneEffectLike[]));
   }
 
   const results: ExtractedItemStat[] = [];
@@ -1222,7 +1245,8 @@ export function extractItemStats(item: DofusItem): ExtractedItemStat[] {
   for (const rawEff of rawEffectsList) {
     if (!rawEff) continue;
 
-    const formatted = String(rawEff.formatted || rawEff.description?.es || rawEff.description || "").trim();
+    const descEs = typeof rawEff.description === "string" ? rawEff.description : rawEff.description?.es || "";
+    const formatted = String(rawEff.formatted || descEs || "").trim();
     const effId = Number(rawEff.effectId ?? rawEff.effect_id ?? rawEff.id ?? 0);
     const charId = Number(rawEff.characteristic ?? rawEff.characteristicId ?? 0);
 
@@ -1338,9 +1362,9 @@ export function getRuneIconUrl(rune: BaseRuneDefinition | number): string {
   const runeId = typeof rune === "number" ? rune : rune.id;
   const def = typeof rune === "object" ? rune : BASE_RUNES_BY_ID[runeId];
   if (def) {
-    return `https://api.dofusdb.fr/img/items/${def.iconId}.png`;
+    return getLocalItemIconUrl(def.iconId);
   }
-  return `https://api.dofusdb.fr/img/items/1519.png`;
+  return getLocalItemIconUrl(1519);
 }
 
 export type JetMode = "avg" | "min" | "max" | "custom";
@@ -2053,11 +2077,11 @@ export function restoreLastCoefficientSyncBackup(serverSlug?: string): {
       restoredCount: count,
       message: `Se restauraron exitosamente ${count.toLocaleString()} coeficientes al estado previo a la sincronización`,
     };
-  } catch (err: any) {
+  } catch (err: unknown) {
     return {
       success: false,
       restoredCount: 0,
-      message: err.message || "Error al restaurar copia previa de coeficientes",
+      message: err instanceof Error ? err.message : "Error al restaurar copia previa de coeficientes",
     };
   }
 }

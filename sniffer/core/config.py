@@ -68,8 +68,6 @@ KEYMAP_FILE = os.path.join(CONFIG_DIR, "keymap.json")
 DIAGNOSTIC_LOG = os.path.join(LOGS_DIR, "calibracion_diagnostico.log")
 SNIFFER_LOG = os.path.join(LOGS_DIR, "sniffer.log")
 INVENTORY_OUTPUT = os.path.join(DATA_DIR, "banco_inventario_capturado.json")
-SALES_OUTPUT = os.path.join(DATA_DIR, "historial_ventas_capturado.json")
-ACTIVE_LISTINGS_OUTPUT = os.path.join(DATA_DIR, "listings_en_venta_capturado.json")
 QUOTATIONS_OUTPUT = os.path.join(DATA_DIR, "cotizaciones_capturadas.json")
 
 ITEMS_DB_FILE = (
@@ -81,8 +79,6 @@ STATIC_DICT_FILE = os.path.join(PROJECT_ROOT, "src", "data", "staticItemsDiction
 
 VIEWER_HTML = os.path.join(VIEWER_DIR, "visor_almacen.html")
 GENERATOR_SCRIPT = os.path.join(VIEWER_DIR, "generar_visor_almacen.py")
-SALES_VIEWER_HTML = os.path.join(VIEWER_DIR, "visor_historial.html")
-SALES_GENERATOR_SCRIPT = os.path.join(VIEWER_DIR, "generar_visor_historial.py")
 
 DEFAULT_API_URL = os.environ.get("DBHDV_API_URL", "https://dbhdv.vercel.app")
 

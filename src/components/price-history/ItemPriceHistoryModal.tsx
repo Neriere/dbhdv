@@ -44,7 +44,7 @@ export const ItemPriceHistoryModal: React.FC<ItemPriceHistoryModalProps> = ({
           {/* Header */}
           <div className="px-5 py-4 border-b border-slate-800 bg-slate-950/80 flex items-center justify-between gap-3 shrink-0">
             <div className="flex items-center gap-3 min-w-0">
-              <div className="w-12 h-12 rounded-2xl bg-slate-900 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative">
+              <div className="w-12 h-12 bg-slate-900 border border-slate-800 p-1 shrink-0 flex items-center justify-center relative">
                 <img
                   src={getItemIconUrl(item)}
                   alt={getItemName(item)}
@@ -80,7 +80,7 @@ export const ItemPriceHistoryModal: React.FC<ItemPriceHistoryModalProps> = ({
 
             <button
               onClick={onClose}
-              className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-colors"
+ className="p-2 bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white transition-colors"
             >
               <X className="w-5 h-5" />
             </button>
@@ -129,7 +129,7 @@ export const ItemPriceHistoryModal: React.FC<ItemPriceHistoryModalProps> = ({
             <span>Los cambios de precios se sincronizan automáticamente con tu perfil activo.</span>
             <button
               onClick={onClose}
-              className="px-4 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold transition-colors"
+ className="px-4 py-1.5 bg-slate-800 hover:bg-slate-700 text-white font-bold transition-colors"
             >
               Cerrar
             </button>

@@ -61,7 +61,7 @@ export const CrushingRunesTable: React.FC<CrushingRunesTableProps> = ({
   const normalTopRank = top3FocusOptions.find((s) => s.isNormal)?.rank;
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-lg space-y-3.5">
+    <div className="bg-slate-900 border border-slate-800 p-4 sm:p-5 shadow-lg space-y-3.5">
       {/* Table Title Bar */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-b border-slate-800 pb-3">
         <div className="flex items-center gap-2">

@@ -34,7 +34,7 @@ export const PriceHistoryTimeline: React.FC<PriceHistoryTimelineProps> = ({
       </div>
 
       {historyEntries.length === 0 ? (
-        <div className="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-6 text-center text-slate-500 text-xs">
+        <div className="bg-slate-950/50 border border-slate-800/80 p-6 text-center text-slate-500 text-xs">
           Solo existe el precio actual ({currentPrice.toLocaleString("es-ES")} K). Cada modificación que hagas quedará registrada aquí automáticamente.
         </div>
       ) : (
@@ -47,7 +47,7 @@ export const PriceHistoryTimeline: React.FC<PriceHistoryTimelineProps> = ({
             return (
               <div
                 key={entry.id}
-                className="bg-slate-950 border border-slate-800/80 hover:border-slate-700 rounded-xl p-3 flex items-center justify-between gap-3 transition-colors"
+ className="bg-slate-950 border border-slate-800/80 hover:border-slate-700 p-3 flex items-center justify-between gap-3 transition-colors"
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <div
@@ -119,7 +119,7 @@ export const PriceHistoryTimeline: React.FC<PriceHistoryTimelineProps> = ({
                   <button
                     disabled={isReverting}
                     onClick={() => onRevert(entry)}
-                    className="px-2.5 py-1.5 rounded-xl bg-slate-900 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1.5 transition-all shrink-0 disabled:opacity-50"
+ className="px-2.5 py-1.5 bg-slate-900 hover:bg-amber-500/20 border border-slate-800 hover:border-amber-500/40 text-slate-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1.5 transition-all shrink-0 disabled:opacity-50"
                     title={`Revertir precio a ${entry.oldPrice.toLocaleString("es-ES")} K`}
                   >
                     {isReverting ? (

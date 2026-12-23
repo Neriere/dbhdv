@@ -149,15 +149,17 @@ export const MIGRATIONS: Migration[] = [
     up: async (db: Client) => {
       try {
         await db.execute("ALTER TABLE profile_coefficients ADD COLUMN is_manual INTEGER NOT NULL DEFAULT 0");
-      } catch (err: any) {
-        if (!err?.message?.includes("duplicate column")) {
+      } catch (err: unknown) {
+        const msg = err instanceof Error ? err.message : String(err);
+        if (!msg.includes("duplicate column")) {
           // Ya existe la columna en el esquema
         }
       }
       try {
         await db.execute("ALTER TABLE profile_coefficients ADD COLUMN manual_updated_at INTEGER NOT NULL DEFAULT 0");
-      } catch (err: any) {
-        if (!err?.message?.includes("duplicate column")) {
+      } catch (err: unknown) {
+        const msg = err instanceof Error ? err.message : String(err);
+        if (!msg.includes("duplicate column")) {
           // Ya existe la columna en el esquema
         }
       }
@@ -196,6 +198,37 @@ export const MIGRATIONS: Migration[] = [
         WHERE price <= 10 AND item_id IN (
           SELECT id FROM items WHERE level >= 10
         );
+      `);
+    },
+  },
+  {
+    id: "0005_quotation_windows_and_coefficient_source_date",
+    description: "Agregar columnas de ventanas de cotizacion (24h/30d/360d) y fecha real de origen en coeficientes",
+    up: async (db: Client) => {
+      const alterStatements = [
+        "ALTER TABLE profile_sales_volume ADD COLUMN price_24h INTEGER",
+        "ALTER TABLE profile_sales_volume ADD COLUMN price_30d INTEGER",
+        "ALTER TABLE profile_sales_volume ADD COLUMN price_360d INTEGER",
+        "ALTER TABLE profile_sales_volume ADD COLUMN sales_360d INTEGER",
+        "ALTER TABLE profile_sales_volume ADD COLUMN quotation_360d_days_observed INTEGER",
+        "ALTER TABLE profile_coefficients ADD COLUMN source_updated_at INTEGER NOT NULL DEFAULT 0",
+      ];
+
+      for (const sql of alterStatements) {
+        try {
+          await db.execute(sql);
+        } catch (err: unknown) {
+          const msg = err instanceof Error ? err.message : String(err);
+          if (!msg.includes("duplicate column")) {
+            throw err;
+          }
+        }
+      }
+
+      await db.execute(`
+        UPDATE profile_coefficients
+        SET source_updated_at = updated_at
+        WHERE source_updated_at = 0 AND updated_at > 0
       `);
     },
   },

@@ -32,13 +32,13 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
 }) => {
   return (
     <div className="space-y-4">
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-lg space-y-3">
+      <div className="bg-slate-900 border border-slate-800 p-4 sm:p-5 shadow-lg space-y-3">
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
           {/* Category Filter Pills */}
           <div className="flex items-center gap-1.5 flex-wrap">
             <button
               onClick={() => setRuneCategoryFilter('all')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 text-xs font-bold transition-all ${
                 runeCategoryFilter === 'all'
                   ? 'bg-amber-500 text-slate-950 font-black'
                   : 'bg-slate-950 text-slate-400 hover:text-white border border-slate-800'
@@ -48,7 +48,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
             </button>
             <button
               onClick={() => setRuneCategoryFilter('especial')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 text-xs font-bold transition-all ${
                 runeCategoryFilter === 'especial'
                   ? 'bg-amber-500 text-slate-950 font-black'
                   : 'bg-slate-950 text-slate-400 hover:text-white border border-slate-800'
@@ -58,7 +58,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
             </button>
             <button
               onClick={() => setRuneCategoryFilter('primaria')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 text-xs font-bold transition-all ${
                 runeCategoryFilter === 'primaria'
                   ? 'bg-amber-500 text-slate-950 font-black'
                   : 'bg-slate-950 text-slate-400 hover:text-white border border-slate-800'
@@ -68,7 +68,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
             </button>
             <button
               onClick={() => setRuneCategoryFilter('resistencia')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 text-xs font-bold transition-all ${
                 runeCategoryFilter === 'resistencia'
                   ? 'bg-amber-500 text-slate-950 font-black'
                   : 'bg-slate-950 text-slate-400 hover:text-white border border-slate-800'
@@ -78,7 +78,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
             </button>
             <button
               onClick={() => setRuneCategoryFilter('dano')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 text-xs font-bold transition-all ${
                 runeCategoryFilter === 'dano'
                   ? 'bg-amber-500 text-slate-950 font-black'
                   : 'bg-slate-950 text-slate-400 hover:text-white border border-slate-800'
@@ -88,7 +88,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
             </button>
             <button
               onClick={() => setRuneCategoryFilter('secundaria')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+ className={`px-3 py-1.5 text-xs font-bold transition-all ${
                 runeCategoryFilter === 'secundaria'
                   ? 'bg-amber-500 text-slate-950 font-black'
                 : 'bg-slate-950 text-slate-400 hover:text-white border border-slate-800'
@@ -106,7 +106,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
               placeholder="Buscar runa (PA, PM, Fo, Cri...)"
               value={runeSearchTerm}
               onChange={(e) => setRuneSearchTerm(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 rounded-xl pl-9 pr-4 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500"
+ className="w-full bg-slate-950 border border-slate-800 pl-9 pr-4 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500"
             />
           </div>
         </div>
@@ -122,7 +122,7 @@ export const CrushingRunePricesView: React.FC<CrushingRunePricesViewProps> = ({
           return (
             <div
               key={rune.id}
-              className="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-xl p-3 shadow-md flex items-center justify-between gap-3 transition-colors"
+ className="bg-slate-900 border border-slate-800 hover:border-slate-700 p-3 shadow-md flex items-center justify-between gap-3 transition-colors"
             >
               <div className="flex items-center gap-2.5 min-w-0 flex-1">
                 <RuneIcon rune={rune} size="md" />

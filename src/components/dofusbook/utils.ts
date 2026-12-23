@@ -57,7 +57,7 @@ export function buildSummaryClipboardText(
       return;
     }
     if (it.isOwned) {
-      lines.push(`* [✓ YA OBTENIDO] ${it.slotName}: ${name} (En posesión - 0 K pendientes)`);
+      lines.push(`* [OBTENIDO] ${it.slotName}: ${name} (En posesión - 0 K pendientes)`);
       return;
     }
     const craft = it.craftCost > 0 ? `${formatKamas(it.craftCost)}` : 'Sin precio';

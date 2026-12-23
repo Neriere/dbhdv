@@ -436,7 +436,12 @@ export async function saveProfileCoefficient(
 }
 
 export async function bulkSaveProfileCoefficients(
-  entries: Array<{ itemId: number; coefficient: number; dateUpdated?: string | number }>,
+  entries: Array<{
+    itemId: number;
+    coefficient: number;
+    dateUpdated?: string | number;
+    exactDate?: string | number;
+  }>,
   profileId?: number
 ): Promise<{ updatedCount: number; server: string }> {
   const pid = profileId || getActivePriceProfileIdCache();
@@ -450,12 +455,24 @@ export async function bulkSaveProfileCoefficients(
     await requestJson(`${LOCAL_DB_API_BASE}/coefficients/bulk`, {
       method: "POST",
       body: JSON.stringify({
-        entries: entries.map((e) => ({
-          itemId: e.itemId,
-          coefficient: e.coefficient,
-          updatedAt: e.dateUpdated ? new Date(e.dateUpdated).getTime() : Date.now(),
-        })),
+        entries: entries.map((e) => {
+          const rawDate = e.exactDate ?? e.dateUpdated;
+          const numericDate =
+            typeof rawDate === "number" && !Number.isNaN(rawDate) && rawDate > 0
+              ? rawDate
+              : typeof rawDate === "string" && /^\d{10,13}$/.test(rawDate.trim())
+                ? Number(rawDate.trim())
+                : undefined;
+          return {
+            itemId: e.itemId,
+            coefficient: e.coefficient,
+            exactDate: e.exactDate,
+            dateUpdated: e.dateUpdated,
+            ...(numericDate ? { updatedAt: numericDate } : {}),
+          };
+        }),
         profileId: pid,
+        protectManual: true,
       }),
     });
   } catch (err) {

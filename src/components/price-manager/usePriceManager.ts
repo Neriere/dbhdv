@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
+import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import {
   DofusItem,
   MarketPriceMap,
@@ -14,33 +14,21 @@ import {
   getStoredPriceUpdatedAt,
   getStoredRecipes,
   saveMarketPrice,
-  saveAllMarketPrices,
-  importFullDatabaseJSON,
   setActiveLocalPriceProfile,
   getItemName,
-  getItemTypeName,
   initializeDatabase,
-  formatRelativeTime,
   addToShoppingList,
   fetchLatestPriceChanges,
 } from '../../services/dofusDbService';
 import { getStoredSalesVolumeMap } from '../../services/salesVolumeService';
-import {
-  DOFUS_DB_TYPE_TO_JOB_MAP,
-  DOFUS_DU_TYPE_TO_JOB_MAP,
-} from '../../data/jobCategoryDatabase';
 import { ALL_DOFUS_RUNES } from '../../data/dofusAllRunesDict';
-import { isOmittedItem, isDofusItem } from '../../data/dofusJobs';
-import { matchesSearchQuery } from '../../utils/searchUtils';
+import { isOmittedItem } from '../../data/dofusJobs';
+import { PriceFilterCategory, ItemScopeFilter, SortByField } from './types';
 import {
-  PriceFilterCategory,
-  ItemScopeFilter,
-  SortByField,
-  GATHERING_CATEGORIES,
-  MONSTER_DROP_TYPE_IDS,
-  ALL_RESOURCE_TYPES_SET,
-  EQUIPMENT_TYPE_IDS_SET,
-} from './types';
+  filterAndSortPriceItems,
+  computeCategoryCounts,
+  computeScopeCounts,
+} from './priceFilterHelpers';
 
 export const ITEMS_PER_PAGE = 50;
 
@@ -51,7 +39,7 @@ export function usePriceManager() {
   const [databaseVersion, setDatabaseVersion] = useState<number>(0);
   const [priceProfiles, setPriceProfiles] = useState(() => getPriceProfiles());
   const [activePriceProfileId, setActivePriceProfileId] = useState<number>(() =>
-    getActivePriceProfileId()
+    getActivePriceProfileId(),
   );
   const [searchTerm, setSearchTerm] = useState<string>('');
   const [activeCategory, setActiveCategory] = useState<PriceFilterCategory>('all');
@@ -73,12 +61,10 @@ export function usePriceManager() {
   const [priceDrafts, setPriceDrafts] = useState<Record<number, string>>({});
   const debounceTimersRef = useRef<Record<number, ReturnType<typeof setTimeout>>>({});
 
-  // Reset page whenever search, category, or scope changes
   useEffect(() => {
     setCurrentPage(1);
   }, [searchTerm, activeCategory, activeScope, sortByField]);
 
-  // Cleanup timers on unmount
   useEffect(() => {
     return () => {
       Object.values(debounceTimersRef.current).forEach((timer) => clearTimeout(timer));
@@ -107,7 +93,6 @@ export function usePriceManager() {
         combined.push(item);
       }
     }
-
     for (const runeItem of baseRuneItems) {
       if (!existingIds.has(runeItem.id)) {
         existingIds.add(runeItem.id);
@@ -125,9 +110,7 @@ export function usePriceManager() {
 
     const initialDrafts: Record<number, string> = {};
     for (const [id, price] of Object.entries(storedPrices)) {
-      if (Number(price) > 0) {
-        initialDrafts[Number(id)] = String(price);
-      }
+      if (Number(price) > 0) initialDrafts[Number(id)] = String(price);
     }
     setPriceDrafts(initialDrafts);
 
@@ -140,12 +123,8 @@ export function usePriceManager() {
 
   useEffect(() => {
     initializeDatabase()
-      .then(() => {
-        hydrateState();
-      })
-      .catch((error) => {
-        console.error('No se pudo inicializar la base local:', error);
-      });
+      .then(() => hydrateState())
+      .catch((error) => console.error('No se pudo inicializar la base local:', error));
 
     const handlePricesUpdated = (event?: Event) => {
       fetchLatestPriceChanges()
@@ -186,10 +165,7 @@ export function usePriceManager() {
       }
     };
 
-    const handleDbUpdate = () => {
-      hydrateState();
-    };
-
+    const handleDbUpdate = () => hydrateState();
     const handleSalesVolumeUpdate = () => setSalesVolumes(getStoredSalesVolumeMap());
     const handleProfileChange = () => hydrateState();
 
@@ -215,7 +191,7 @@ export function usePriceManager() {
       }
       if (recipe.ingredients) {
         for (const ing of recipe.ingredients) {
-          const id = Number(ing.id ?? ing.itemId ?? (ing as any).item_id);
+          const id = Number(ing.id ?? ing.itemId ?? (ing as { item_id?: number }).item_id);
           if (id) set.add(id);
         }
       }
@@ -223,7 +199,6 @@ export function usePriceManager() {
     return set;
   }, [databaseVersion]);
 
-  // Set of item IDs that have their own crafting recipe
   const craftableItemIds = useMemo(() => {
     const recipes = getStoredRecipes();
     return new Set<number>(Object.keys(recipes).map(Number));
@@ -241,8 +216,7 @@ export function usePriceManager() {
 
       if (numericPrice !== oldPrice && (numericPrice > 0 || oldPrice > 0)) {
         const diff = numericPrice - oldPrice;
-        const pct =
-          oldPrice > 0 ? (diff / oldPrice) * 100 : numericPrice > 0 ? 100 : 0;
+        const pct = oldPrice > 0 ? (diff / oldPrice) * 100 : numericPrice > 0 ? 100 : 0;
         setPriceChanges((prev) => ({
           ...prev,
           [itemId]: {
@@ -266,39 +240,33 @@ export function usePriceManager() {
           setSavedFeedbackItemId(itemId);
           setTimeout(
             () => setSavedFeedbackItemId((curr) => (curr === itemId ? null : curr)),
-            1200
+            1200,
           );
         })
         .catch((error) => {
           console.error(`No se pudo guardar el precio del item ${itemId}:`, error);
         });
     },
-    [marketPrices]
+    [marketPrices],
   );
 
   const handlePriceDraftChange = useCallback(
     (itemId: number, value: string) => {
       setPriceDrafts((prev) => ({ ...prev, [itemId]: value }));
-
-      if (debounceTimersRef.current[itemId]) {
-        clearTimeout(debounceTimersRef.current[itemId]);
-      }
-
-      // Auto-save after 450ms of inactivity
+      if (debounceTimersRef.current[itemId]) clearTimeout(debounceTimersRef.current[itemId]);
       debounceTimersRef.current[itemId] = setTimeout(() => {
         handlePriceUpdate(itemId, value);
       }, 450);
     },
-    [handlePriceUpdate]
+    [handlePriceUpdate],
   );
 
   const handleQuickAddPrice = (itemId: number, addAmount: number) => {
-    const currentPrice = Number(marketPrices[itemId]) || 0;
-    const newPrice = currentPrice + addAmount;
+    const newPrice = (Number(marketPrices[itemId]) || 0) + addAmount;
     handlePriceUpdate(itemId, String(newPrice));
   };
 
-  const handleAddToShoppingList = useCallback((item: DofusItem, quantity: number = 1) => {
+  const handleAddToShoppingList = useCallback((item: DofusItem, quantity = 1) => {
     addToShoppingList(item, quantity);
     setAddedCartItemIds((prev) => ({ ...prev, [item.id]: true }));
     setTimeout(() => {
@@ -311,12 +279,9 @@ export function usePriceManager() {
   }, []);
 
   const handleCopyItemName = useCallback((item: DofusItem) => {
-    const name = getItemName(item);
-    navigator.clipboard.writeText(name);
+    navigator.clipboard.writeText(getItemName(item));
     setCopiedItemId(item.id);
-    setTimeout(() => {
-      setCopiedItemId((curr) => (curr === item.id ? null : curr));
-    }, 1200);
+    setTimeout(() => setCopiedItemId((curr) => (curr === item.id ? null : curr)), 1200);
   }, []);
 
   const handleChangeProfile = async (profileId: number) => {
@@ -330,135 +295,21 @@ export function usePriceManager() {
     }
   };
 
-  const matchCategory = useCallback(
-    (item: DofusItem, cat: PriceFilterCategory): boolean => {
-      const typeId = Number(item.typeId || item.type?.id || 0);
-
-      if (cat === 'all') return true;
-      if (cat === 'dofus') {
-        return typeId === 23 || isDofusItem(item);
-      }
-      if (cat === 'runes') {
-        return (
-          typeId === 78 ||
-          typeId === 18 ||
-          ALL_DOFUS_RUNES.some((r) => r.id === item.id)
-        );
-      }
-      if (cat === 'has_price') return (Number(marketPrices[item.id]) || 0) > 0;
-      if (cat === 'without_price')
-        return !marketPrices[item.id] || Number(marketPrices[item.id]) === 0;
-
-      if (cat === 'craft_ingredients') {
-        return (
-          recipeIngredientIds.has(item.id) || ALL_RESOURCE_TYPES_SET.has(typeId)
-        );
-      }
-
-      if (cat === 'monsters') {
-        return MONSTER_DROP_TYPE_IDS.has(typeId);
-      }
-
-      if (cat === 'equipment') {
-        return EQUIPMENT_TYPE_IDS_SET.has(typeId);
-      }
-
-      const targetCat = GATHERING_CATEGORIES.find((c) => c.id === cat);
-      if (targetCat) {
-        const jobInfo =
-          DOFUS_DB_TYPE_TO_JOB_MAP[typeId] || DOFUS_DU_TYPE_TO_JOB_MAP[typeId];
-        if (jobInfo && jobInfo.jobId === targetCat.jobId) return true;
-
-        if (targetCat.jobId === 28)
-          return [34, 33, 37, 58, 60, 68, 46, 28, 128, 129].includes(typeId);
-        if (targetCat.jobId === 2)
-          return [38, 95, 96, 98, 183, 185, 242, 12, 170].includes(typeId);
-        if (targetCat.jobId === 26)
-          return [
-            12, 26, 35, 36, 70, 71, 79, 179, 183, 206, 228, 167, 62,
-          ].includes(typeId);
-        if (targetCat.jobId === 24)
-          return [
-            39, 40, 50, 51, 83, 85, 307, 308, 167, 153, 66, 91,
-          ].includes(typeId);
-        if (targetCat.jobId === 36)
-          return [41, 49, 134, 135, 64].includes(typeId);
-        if (targetCat.jobId === 41)
-          return [63, 69, 187, 56, 59, 150].includes(typeId);
-        if (targetCat.jobId === 101) return [99, 323, 326, 327].includes(typeId);
-      }
-
-      return false;
-    },
-    [marketPrices, recipeIngredientIds]
+  const filteredItems = useMemo(
+    () =>
+      filterAndSortPriceItems({
+        items,
+        activeScope,
+        searchTerm,
+        activeCategory,
+        sortByField,
+        marketPrices,
+        recipeIngredientIds,
+        craftableItemIds,
+        salesVolumes,
+      }),
+    [items, activeScope, searchTerm, activeCategory, sortByField, marketPrices, recipeIngredientIds, craftableItemIds, salesVolumes],
   );
-
-  const filteredItems = useMemo(() => {
-    let result = items;
-
-    // 0. Scope Pre-Filter
-    if (activeScope === 'resources_only') {
-      const runeIdsSet = new Set(ALL_DOFUS_RUNES.map((r) => r.id));
-      result = result.filter((item) => {
-        const typeId = Number(item.typeId || item.type?.id || 0);
-        const isRune =
-          typeId === 78 || typeId === 18 || runeIdsSet.has(item.id);
-        return !craftableItemIds.has(item.id) && !isRune;
-      });
-    } else if (activeScope === 'craftable_only') {
-      result = result.filter((item) => craftableItemIds.has(item.id));
-    }
-
-    // 1. Search Query Filter
-    if (searchTerm.trim()) {
-      result = result.filter((item) => {
-        return matchesSearchQuery(
-          [getItemName(item), getItemTypeName(item), item.id],
-          searchTerm
-        );
-      });
-    }
-
-    // 2. Active Category Filter
-    if (activeCategory !== 'all') {
-      result = result.filter((item) => matchCategory(item, activeCategory));
-    }
-
-    // 3. Sort by sales volume
-    if (sortByField !== 'default') {
-      result = [...result].sort((a, b) => {
-        const volA = salesVolumes[a.id];
-        const volB = salesVolumes[b.id];
-        let valA = 0;
-        let valB = 0;
-        if (sortByField === 'sales24h') {
-          valA = volA?.sales24h ?? 0;
-          valB = volB?.sales24h ?? 0;
-        } else if (sortByField === 'sales7d') {
-          valA = volA?.sales7d ?? 0;
-          valB = volB?.sales7d ?? 0;
-        } else if (sortByField === 'sales30d') {
-          valA = volA?.sales30d ?? 0;
-          valB = volB?.sales30d ?? 0;
-        } else if (sortByField === 'avgDaily') {
-          valA = volA?.avgDailySales ?? 0;
-          valB = volB?.avgDailySales ?? 0;
-        }
-        return valB - valA;
-      });
-    }
-
-    return result;
-  }, [
-    items,
-    searchTerm,
-    activeCategory,
-    activeScope,
-    sortByField,
-    matchCategory,
-    craftableItemIds,
-    salesVolumes,
-  ]);
 
   const totalPages = Math.ceil(filteredItems.length / ITEMS_PER_PAGE) || 1;
   const safeCurrentPage = Math.min(Math.max(1, currentPage), totalPages);
@@ -468,98 +319,22 @@ export function usePriceManager() {
     return filteredItems.slice(startIndex, startIndex + ITEMS_PER_PAGE);
   }, [filteredItems, safeCurrentPage]);
 
-  // Compute live category item counts
-  const categoryCounts = useMemo(() => {
-    const counts: Record<string, number> = {
-      all: 0,
-      dofus: 0,
-      runes: 0,
-      craft_ingredients: 0,
-      campesino: 0,
-      lenador: 0,
-      alquimista: 0,
-      minero: 0,
-      pescador: 0,
-      cazador: 0,
-      ganadero: 0,
-      monsters: 0,
-      equipment: 0,
-      has_price: 0,
-      without_price: 0,
-    };
+  const categoryCounts = useMemo(
+    () =>
+      computeCategoryCounts({
+        items,
+        marketPrices,
+        recipeIngredientIds,
+        activeScope,
+        craftableItemIds,
+      }),
+    [items, marketPrices, recipeIngredientIds, activeScope, craftableItemIds],
+  );
 
-    const runeIdsSet = new Set(ALL_DOFUS_RUNES.map((r) => r.id));
-    const campesinoTypes = new Set([34, 33, 37, 58, 60, 68, 46, 28, 128, 129]);
-    const lenadorTypes = new Set([38, 95, 96, 98, 183, 185, 242, 12, 170]);
-    const alquimistaTypes = new Set([
-      12, 26, 35, 36, 70, 71, 79, 179, 183, 206, 228, 167, 62,
-    ]);
-    const mineroTypes = new Set([
-      39, 40, 50, 51, 83, 85, 307, 308, 167, 153, 66, 91,
-    ]);
-    const pescadorTypes = new Set([41, 49, 134, 135, 64]);
-    const cazadorTypes = new Set([63, 69, 187, 56, 59, 150]);
-    const ganaderoTypes = new Set([99, 323, 326, 327]);
-
-    let scopedItems = items;
-    if (activeScope === 'resources_only') {
-      scopedItems = items.filter((item) => {
-        const typeId = Number(item.typeId || item.type?.id || 0);
-        const isRune =
-          typeId === 78 || typeId === 18 || runeIdsSet.has(item.id);
-        return !craftableItemIds.has(item.id) && !isRune;
-      });
-    } else if (activeScope === 'craftable_only') {
-      scopedItems = items.filter((item) => craftableItemIds.has(item.id));
-    }
-
-    counts.all = scopedItems.length;
-
-    for (const item of scopedItems) {
-      const typeId = Number(item.typeId || item.type?.id || 0);
-      const isDof = typeId === 23 || isDofusItem(item);
-      const isRune = typeId === 78 || typeId === 18 || runeIdsSet.has(item.id);
-
-      if (isDof) counts.dofus++;
-      if (isRune) counts.runes++;
-
-      if (
-        recipeIngredientIds.has(item.id) ||
-        ALL_RESOURCE_TYPES_SET.has(typeId)
-      ) {
-        counts.craft_ingredients++;
-      }
-
-      if (campesinoTypes.has(typeId)) counts.campesino++;
-      if (lenadorTypes.has(typeId)) counts.lenador++;
-      if (alquimistaTypes.has(typeId)) counts.alquimista++;
-      if (mineroTypes.has(typeId)) counts.minero++;
-      if (pescadorTypes.has(typeId)) counts.pescador++;
-      if (cazadorTypes.has(typeId)) counts.cazador++;
-      if (ganaderoTypes.has(typeId)) counts.ganadero++;
-      if (MONSTER_DROP_TYPE_IDS.has(typeId)) counts.monsters++;
-      if (EQUIPMENT_TYPE_IDS_SET.has(typeId)) counts.equipment++;
-
-      if (Number(marketPrices[item.id]) > 0) counts.has_price++;
-      else counts.without_price++;
-    }
-
-    return counts;
-  }, [items, marketPrices, recipeIngredientIds, activeScope, craftableItemIds]);
-
-  const scopeCounts = useMemo(() => {
-    const runeIdsSet = new Set(ALL_DOFUS_RUNES.map((r) => r.id));
-    let resources = 0;
-    let craftable = 0;
-    for (const item of items) {
-      const typeId = Number(item.typeId || item.type?.id || 0);
-      const isRune =
-        typeId === 78 || typeId === 18 || runeIdsSet.has(item.id);
-      if (craftableItemIds.has(item.id)) craftable++;
-      else if (!isRune) resources++;
-    }
-    return { all: items.length, resources, craftable };
-  }, [items, craftableItemIds]);
+  const scopeCounts = useMemo(
+    () => computeScopeCounts(items, craftableItemIds),
+    [items, craftableItemIds],
+  );
 
   const refreshPrices = useCallback(() => {
     const updatedPrices = getStoredMarketPrices();

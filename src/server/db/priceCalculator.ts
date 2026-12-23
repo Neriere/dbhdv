@@ -30,7 +30,7 @@ export interface IngestMarketPriceResult {
 
 export const DOFUS_EQUIPMENT_TYPE_IDS = new Set<number>([
   1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 17, 18, 19, 20, 21, 22, 23,
-  81, 82, 90, 97, 120, 121, 151, 169, 170, 187, 188, 189, 190, 196, 207, 220, 333
+  81, 82, 90, 97, 120, 121, 151, 169, 170, 187, 188, 189, 190, 196, 207, 217, 220, 271, 333
 ]);
 
 export function isEquipmentTypeId(typeId: number): boolean {
@@ -48,14 +48,16 @@ export interface CalculatedMarketPriceResult {
   antiTrollTriggered: boolean;
 }
 
+type MarketPriceItemLike = Partial<DofusItem> & { superCategoryId?: number; name_es?: string };
+
 export function calculateItemMarketPrice(
-  item: DofusItem | null | undefined,
-  precios: any,
+  item: MarketPriceItemLike | null | undefined,
+  precios: IngestMarketPricePayload["precios"] | null | undefined,
   fallbackType?: string,
   suggestedPrice?: number
 ): CalculatedMarketPriceResult {
   const typeId = Number(item?.typeId || item?.type?.id || 0);
-  const superCategoryId = Number((item as any)?.superCategoryId || item?.type?.superCategoryId || 0);
+  const superCategoryId = Number(item?.superCategoryId || item?.type?.superCategoryId || 0);
   let resolvedType: 'equipable' | 'recurso' = 'recurso';
 
   // Consumibles (superCategoryId 2) y Recursos (superCategoryId 3) siempre se comercializan por lotes (x1, x10, x100, x1000)
@@ -82,7 +84,7 @@ export function calculateItemMarketPrice(
   let filteredOutliers = 0;
   let antiTrollTriggered = false;
 
-  const rawItemName = item?.name?.es || (typeof item?.name === 'string' ? (item.name as string) : '') || (item as any)?.name_es || '';
+  const rawItemName = item?.name?.es || (typeof item?.name === 'string' ? (item.name as string) : '') || item?.name_es || '';
 
   if (resolvedType === 'recurso') {
     let p1 = 0, p10 = 0, p100 = 0, p1000 = 0;
@@ -131,13 +133,23 @@ export function calculateItemMarketPrice(
       }
 
       // Si solo viene un único precio en p1 pero es astronómico (>= 1,000,000k),
-      // corresponde al lote de x1000 que se asignó a p1 (ej: Corteza de Brus a 29,999,990k por 1000 unidades)
+      // puede corresponder al lote de x1000 asignado a p1 (ej: Corteza de Brus a 29,999,990k).
+      // Si existe cotización de referencia, solo reinterpretar como x1000/x100 si el unitario
+      // resultante es coherente (>= 40% de la cotización); de lo contrario conservar como x1 inflado.
       if (p1 >= 1_000_000 && p10 === 0 && p100 === 0 && p1000 === 0) {
-        p1000 = p1;
-        p1 = 0;
+        const unitAs1000 = Math.round(p1 / 1000);
+        const matches1000 = !suggestedPrice || unitAs1000 >= suggestedPrice * 0.4;
+        if (matches1000) {
+          p1000 = p1;
+          p1 = 0;
+        }
       } else if (p1 >= 200_000 && p10 === 0 && p100 === 0 && p1000 === 0 && (item?.level || 0) < 200) {
-        p100 = p1;
-        p1 = 0;
+        const unitAs100 = Math.round(p1 / 100);
+        const matches100 = !suggestedPrice || unitAs100 >= suggestedPrice * 0.4;
+        if (matches100) {
+          p100 = p1;
+          p1 = 0;
+        }
       }
     }
 
@@ -184,13 +196,19 @@ export function calculateItemMarketPrice(
       if (rawLots.length === 1) {
         finalPrice = rawLots[0].unit;
       } else {
-        // Depuración de outliers (troleos en x1 o errores tipográficos 1k) cuando hay 3 o 4 lotes
+        // Filtro anti-outlier estrictamente hacia arriba: conserva lotes baratos validos
         let validLots = rawLots;
-        if (rawLots.length >= 3) {
+        if (rawLots.length === 2) {
+          const baseUnit = Math.min(rawLots[0].unit, rawLots[1].unit);
+          const cleaned = rawLots.filter((l) => l.unit <= baseUnit * 3.5);
+          if (cleaned.length > 0) {
+            filteredOutliers = rawLots.length - cleaned.length;
+            validLots = cleaned;
+          }
+        } else if (rawLots.length >= 3) {
           const sortedUnits = [...allUnits].sort((a, b) => a - b);
-          // Usar la mediana inferior para preservar el suelo real accesible del mercado
           const medianUnit = sortedUnits[Math.floor((sortedUnits.length - 1) / 2)];
-          const cleaned = rawLots.filter(l => l.unit >= medianUnit * 0.25 && l.unit <= medianUnit * 3.5);
+          const cleaned = rawLots.filter((l) => l.unit <= medianUnit * 3.5);
           if (cleaned.length > 0) {
             filteredOutliers = rawLots.length - cleaned.length;
             validLots = cleaned;
@@ -239,25 +257,18 @@ export function calculateItemMarketPrice(
     }
   }
 
-  // Salvaguarda de Precios Inflados / Ausencia de Stock contra Cotización Histórica:
-  // 1. Si no hay ofertas en mercadillo (0 stock), se usa la cotización sugerida disponible.
-  // 2. Si el precio en mercadillo está inflado (>= 3.0x de cotización), se protege contra troll inflado.
-  // 3. Falso dump: si hay 2 o más ofertas en mercadillo o es equipable, el precio de mercadillo es real.
-  //    Solo se considera dump anómalo si hay exactamente 1 oferta solitaria de recurso por debajo del 25%.
+  // Salvaguarda anti-outlier estrictamente hacia arriba contra cotizacion historica:
+  // 1. Si no hay ofertas en mercadillo (0 stock), se usa la cotizacion sugerida disponible.
+  // 2. Si el precio en mercadillo esta inflado (>= 3.0x de cotizacion), se corrige a la cotizacion.
+  // 3. No se descartan lotes baratos validos hacia abajo (sin filtro isExtremeDump).
   if (suggestedPrice && suggestedPrice >= 1) {
     if (finalPrice > 0) {
       const isExaggerated = finalPrice >= suggestedPrice * 3.0;
-      const isExtremeDump =
-        offersCount === 1 &&
-        resolvedType === "recurso" &&
-        finalPrice <= suggestedPrice * 0.25;
-
-      if (isExaggerated || isExtremeDump) {
+      if (isExaggerated) {
         antiTrollTriggered = true;
         finalPrice = Math.round(suggestedPrice);
       }
     } else {
-      // Sin ofertas disponibles en mercadillo: asignar temporalmente cotización sugerida
       finalPrice = Math.round(suggestedPrice);
     }
   }

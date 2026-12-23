@@ -65,11 +65,11 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
 }) => {
   return (
     <div className="space-y-4 w-full">
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 shadow-lg">
+      <div className="bg-slate-900 border border-slate-800 p-4 flex flex-wrap items-center justify-between gap-3 shadow-lg">
         <button
           type="button"
           onClick={onBackToCatalog}
-          className="px-3.5 py-1.5 rounded-xl bg-slate-950 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-amber-400 font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-md group cursor-pointer"
+ className="px-3.5 py-1.5 bg-slate-950 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-amber-400 font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-md group cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
           <span>Volver al Catálogo</span>
@@ -87,7 +87,7 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
             type="button"
             onClick={onManualSync}
             disabled={isSyncingLive}
-            className="px-3 py-1.5 rounded-xl bg-slate-950 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 hover:text-amber-300 text-xs font-bold flex items-center gap-2 transition-all cursor-pointer shadow-sm disabled:opacity-50"
+ className="px-3 py-1.5 bg-slate-950 hover:bg-slate-800 border border-slate-700 hover:border-amber-500/50 text-slate-200 hover:text-amber-300 text-xs font-bold flex items-center gap-2 transition-all cursor-pointer shadow-sm disabled:opacity-50"
             title="Comprobar y sincronizar precios más recientes enviados por el sniffer o mercadillo"
           >
             <RefreshCw
@@ -117,7 +117,7 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
       />
 
       {/* Horizontal Ingredients Section */}
-      <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4 shadow-lg">
+      <div className="bg-slate-900 border border-slate-800 p-5 space-y-4 shadow-lg">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div className="flex items-center gap-2 flex-wrap">
             <h2 className="text-sm font-black text-white uppercase tracking-wider flex items-center gap-2">
@@ -155,7 +155,7 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
                       expand: true,
                     })
                   }
-                  className="px-2.5 py-1 rounded-xl bg-slate-950 hover:bg-amber-500/20 text-slate-300 hover:text-amber-300 border border-slate-800 hover:border-amber-500/40 text-xs font-bold flex items-center gap-1.5 transition-all shadow-sm cursor-pointer"
+ className="px-2.5 py-1 bg-slate-950 hover:bg-amber-500/20 text-slate-300 hover:text-amber-300 border border-slate-800 hover:border-amber-500/40 text-xs font-bold flex items-center gap-1.5 transition-all shadow-sm cursor-pointer"
                   title="Desplegar todos los sub-árboles de crafteo de la receta"
                 >
                   <FolderOpen className="w-3.5 h-3.5 text-amber-400" />
@@ -169,7 +169,7 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
                       expand: false,
                     })
                   }
-                  className="px-2.5 py-1 rounded-xl bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-slate-200 border border-slate-800 text-xs font-bold flex items-center gap-1.5 transition-all shadow-sm cursor-pointer"
+ className="px-2.5 py-1 bg-slate-950 hover:bg-slate-800 text-slate-400 hover:text-slate-200 border border-slate-800 text-xs font-bold flex items-center gap-1.5 transition-all shadow-sm cursor-pointer"
                   title="Plegar todos los sub-árboles"
                 >
                   <FolderClosed className="w-3.5 h-3.5" />
@@ -180,7 +180,7 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
         </div>
 
         {loadingTree ? (
-          <div className="py-16 text-center space-y-3 bg-slate-950 border border-slate-800 rounded-2xl">
+          <div className="py-16 text-center space-y-3 bg-slate-950 border border-slate-800">
             <RefreshCw className="w-8 h-8 animate-spin text-amber-400 mx-auto" />
             <p className="text-xs text-slate-400">
               Cargando receta e ingredientes...
@@ -206,7 +206,7 @@ export const RecipeDetailView: React.FC<RecipeDetailViewProps> = ({
             ))}
           </div>
         ) : (
-          <div className="py-12 text-center text-xs text-slate-500 bg-slate-950 border border-slate-800 rounded-2xl">
+          <div className="py-12 text-center text-xs text-slate-500 bg-slate-950 border border-slate-800">
             Este objeto no posee receta de fabricación registrada o es un
             recurso base.
           </div>

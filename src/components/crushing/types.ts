@@ -78,13 +78,13 @@ export interface ProcessedCatalogItem {
   bestFocusProfit: number;
   bestFocusValue: number;
   bestFocusRoi: number;
-  bestFocusRune: any;
+  bestFocusRune: TopFocusOption['rune'] | null;
   bestStratIsNormal: boolean;
   maxProfit: number;
   maxKamasValue: number;
   maxRoi: number;
   breakEvenCoeff: number;
-  targetRuneYield: any;
+  targetRuneYield: CrushingResult['statYields'][number] | null;
   runeSpecificRunes: number;
   runeSpecificKamas: number;
 }

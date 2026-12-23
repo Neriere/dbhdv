@@ -110,7 +110,7 @@ export const PriceManager: React.FC<PriceManagerProps> = ({ onSelectItemForRecip
 
       {/* 3. Contenido (Tabla o Cuadrícula) */}
       {filteredItems.length === 0 ? (
-        <div className="bg-slate-900 border border-slate-800 rounded-2xl p-12 text-center text-slate-400 space-y-3">
+        <div className="bg-slate-900 border border-slate-800 p-12 text-center text-slate-400 space-y-3">
           <Package className="w-10 h-10 text-slate-600 mx-auto" />
           <h3 className="text-base font-bold text-white">Sin resultados</h3>
           <p className="text-xs text-slate-500 max-w-md mx-auto">

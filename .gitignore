@@ -46,6 +46,8 @@ sniffer/__pycache__/
 scripts/__pycache__/
 .cache/
 sniffer/.cache/
+local_assets/
+local_imports/
 venv/
 .venv/
 env/
@@ -102,6 +104,10 @@ docs/
 scripts/*
 !scripts/syncSuiteContent.js
 !scripts/migrate.ts
+!scripts/extract_dofus_local.py
+!scripts/extract_icons_local.py
+!scripts/sync_patch.ts
+!scripts/sync_patch_db.ts
 
 # Sniffer Local Launchers, Viewers & Debuggers (Local only)
 iniciar_dbhdv_suite.bat

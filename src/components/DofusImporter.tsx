@@ -1,141 +1,90 @@
-import React, { useState, useEffect } from "react";
-import { P3rSectionHeader } from "./layout/P3rSectionHeader";
-import { playP3rSfx } from "../utils/p3rSfx";
+import React, { useState, useEffect, useCallback } from "react";
 import {
-  Download,
   RefreshCw,
   Database,
-  CheckCircle2,
   Layers,
   Filter,
   Sparkles,
-  AlertCircle,
   Wrench,
   Server,
-  Upload,
   FileJson,
-  Zap,
+  Clock,
+  ShieldCheck,
 } from "lucide-react";
-import { SyncStatus, DofusItem, SyncSettings } from "../types";
+import { P3rSectionHeader } from "./layout/P3rSectionHeader";
+import { playP3rSfx } from "../utils/p3rSfx";
+import { SyncStatus } from "../types";
 import {
-  getSyncSettings,
   getSyncStatus,
   initializeDatabase,
-  performFullItemImport,
   getImportedItems,
   getStoredRecipes,
-  saveAutomaticSyncSettings,
   fetchLiveSyncStatus,
-  resetLocalSyncStatus,
-  importFullDatabaseJSON,
-  triggerFastSeedDatabase,
 } from "../services/dofusDbService";
 
-export const DofusImporter: React.FC<{
-  onSyncComplete?: (items: DofusItem[]) => void;
-}> = ({ onSyncComplete }) => {
+function formatRelativeTime(timestamp: number): string {
+  const diffSec = Math.max(0, Math.floor((Date.now() - timestamp) / 1000));
+  if (diffSec < 60) return "hace menos de 1 min";
+  const diffMin = Math.floor(diffSec / 60);
+  if (diffMin < 60) return `hace ${diffMin} min`;
+  const diffHours = Math.floor(diffMin / 60);
+  if (diffHours < 24) return `hace ${diffHours} h`;
+  const diffDays = Math.floor(diffHours / 24);
+  return `hace ${diffDays} ${diffDays === 1 ? "día" : "días"}`;
+}
+
+function formatPatchSource(source?: string): string {
+  if (source === "local_unity_client") return "Cliente local Unity";
+  if (source === "dofusdb_api_fallback") return "Respaldo CLI DofusDB";
+  return source || "No registrado";
+}
+
+export const DofusImporter: React.FC = () => {
   const [syncStatus, setSyncStatus] = useState<SyncStatus>(getSyncStatus());
-  const [syncSettings, setSyncSettings] =
-    useState<SyncSettings>(getSyncSettings());
   const [itemsCount, setItemsCount] = useState<number>(0);
   const [recipesCount, setRecipesCount] = useState<number>(0);
-  const [justCompleted, setJustCompleted] = useState<boolean>(false);
-  const [isFastSeeding, setIsFastSeeding] = useState<boolean>(false);
+  const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
+
+  const syncLocalCounters = useCallback(() => {
+    setSyncStatus(getSyncStatus());
+    setItemsCount(getImportedItems().length);
+    setRecipesCount(Object.keys(getStoredRecipes()).length);
+  }, []);
+
+  const handleRefreshStatus = useCallback(async () => {
+    setIsRefreshing(true);
+    try {
+      const live = await fetchLiveSyncStatus();
+      if (live) {
+        setSyncStatus((prev) => ({ ...prev, ...live }));
+      }
+      setItemsCount(getImportedItems().length);
+      setRecipesCount(Object.keys(getStoredRecipes()).length);
+    } catch (error) {
+      console.error("No se pudo consultar el estado de Turso:", error);
+    } finally {
+      setIsRefreshing(false);
+    }
+  }, []);
 
   useEffect(() => {
-    fetchLiveSyncStatus().then((status) => {
-      if (status) {
-        setSyncStatus((prev) => ({ ...prev, ...status }));
-      }
-    });
+    void handleRefreshStatus();
 
     initializeDatabase()
       .then(() => {
-        setSyncStatus(getSyncStatus());
-        setSyncSettings(getSyncSettings());
-        const items = getImportedItems();
-        setItemsCount(items.length);
-        const recipes = getStoredRecipes();
-        setRecipesCount(Object.keys(recipes).length);
+        syncLocalCounters();
       })
       .catch((error) => {
-        console.error("No se pudo inicializar la base local:", error);
+        console.error("No se pudo inicializar la lectura local:", error);
       });
-  }, []);
+  }, [handleRefreshStatus, syncLocalCounters]);
 
   useEffect(() => {
-    const handleDbUpdated = () => {
-      setSyncStatus(getSyncStatus());
-      const items = getImportedItems();
-      setItemsCount(items.length);
-      const recipes = getStoredRecipes();
-      setRecipesCount(Object.keys(recipes).length);
-    };
-
-    window.addEventListener("dofus_database_updated", handleDbUpdated);
+    window.addEventListener("dofus_database_updated", syncLocalCounters);
     return () => {
-      window.removeEventListener("dofus_database_updated", handleDbUpdated);
+      window.removeEventListener("dofus_database_updated", syncLocalCounters);
     };
-  }, []);
-
-  useEffect(() => {
-    const items = getImportedItems();
-    setItemsCount(items.length);
-    const recipes = getStoredRecipes();
-    setRecipesCount(Object.keys(recipes).length);
-  }, [syncStatus]);
-
-  const handleFastSeed = async () => {
-    setIsFastSeeding(true);
-    setJustCompleted(false);
-    try {
-      const result = await triggerFastSeedDatabase(true, (status) => {
-        setSyncStatus({ ...status });
-      });
-      setItemsCount(result.items.length);
-      const recipes = getStoredRecipes();
-      setRecipesCount(Object.keys(recipes).length);
-      setJustCompleted(true);
-      if (onSyncComplete) onSyncComplete(result.items);
-    } catch (e) {
-      console.error("Fast seed failed:", e);
-      alert(`Error al sincronizar la base de datos: ${e instanceof Error ? e.message : String(e)}`);
-    } finally {
-      setIsFastSeeding(false);
-    }
-  };
-
-  const handleStartImport = async () => {
-    setJustCompleted(false);
-    try {
-      const result = await performFullItemImport((status) => {
-        setSyncStatus({ ...status });
-      });
-      setItemsCount(result.items.length);
-      const recipes = getStoredRecipes();
-      setRecipesCount(Object.keys(recipes).length);
-      setJustCompleted(true);
-      if (onSyncComplete) onSyncComplete(result.items);
-    } catch (e) {
-      console.error("Import failed", e);
-      alert(
-        `No se pudo completar el rastreo en vivo de DofusDB (${e instanceof Error ? e.message : String(e)}). Puedes usar "Sincronización Rápida" para cargar la base completa instantáneamente.`
-      );
-    }
-  };
-
-  const handleToggleAutoSync = async (enabled: boolean) => {
-    try {
-      const updated = await saveAutomaticSyncSettings({
-        ...syncSettings,
-        enabled,
-      });
-      setSyncSettings(updated);
-      setSyncStatus(getSyncStatus());
-    } catch (error) {
-      console.error("No se pudo actualizar la sincronización automática:", error);
-    }
-  };
+  }, [syncLocalCounters]);
 
   const handleExportDatabase = () => {
     window.location.href = "/api/local-db/export-database";
@@ -145,47 +94,11 @@ export const DofusImporter: React.FC<{
     window.location.href = "/api/local-db/export-json";
   };
 
-  const handleImportJson = (event: React.ChangeEvent<HTMLInputElement>) => {
-    const file = event.target.files?.[0];
-    if (!file) return;
-
-    const reader = new FileReader();
-    reader.onload = async (e) => {
-      try {
-        const parsed = JSON.parse(e.target?.result as string);
-        await importFullDatabaseJSON(parsed);
-        alert("Base de datos JSON importada con éxito.");
-      } catch (err) {
-        console.error("Error al importar backup JSON:", err);
-        alert("No se pudo importar el archivo JSON.");
-      } finally {
-        event.target.value = "";
-      }
-    };
-    reader.readAsText(file);
-  };
-
-  const handleResetStatus = async () => {
-    try {
-      const reset = await resetLocalSyncStatus();
-      setSyncStatus({ ...reset });
-      setJustCompleted(false);
-    } catch (e) {
-      console.error("Failed to reset sync status", e);
-    }
-  };
-
-  const progress = Math.min(
-    100,
-    Math.max(
-      0,
-      typeof syncStatus.progressPercent === "number"
-        ? syncStatus.progressPercent
-        : syncStatus.isLoading
-        ? 5
-        : 100
-    )
-  );
+  const displayItems = syncStatus.totalImported > 0 ? syncStatus.totalImported : itemsCount;
+  const displayRecipes = (syncStatus.recipesCount ?? 0) > 0 ? (syncStatus.recipesCount ?? 0) : recipesCount;
+  const displayVersion = syncStatus.gameVersion
+    ? `Dofus ${syncStatus.gameVersion}`
+    : "Sin versión registrada";
 
   return (
     <div className="space-y-4">
@@ -193,48 +106,40 @@ export const DofusImporter: React.FC<{
         index="05"
         category="DATOS"
         title="BASE DE DATOS"
-        subtitle="Sincronización de objetos, recetas y respaldos SQLite/JSON"
+        subtitle="Estado de solo lectura del catálogo sincronizado en Turso"
         rightSlot={
           <>
-            {syncStatus.isLoading && (
-              <button
-                type="button"
-                onClick={handleResetStatus}
-                title="Desbloquear si la conexión se interrumpió"
-                className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2 text-rose-300"
-              >
-                <span>Desbloquear</span>
-              </button>
-            )}
             <button
               type="button"
               onClick={() => {
-                playP3rSfx('open');
+                playP3rSfx("open");
+                void handleRefreshStatus();
+              }}
+              disabled={isRefreshing}
+              title="Consultar nuevamente la fecha y conteos desde Turso"
+              className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2 disabled:opacity-50"
+            >
+              <RefreshCw
+                className={`w-3.5 h-3.5 text-sky-400 ${isRefreshing ? "animate-spin" : ""}`}
+              />
+              <span>Actualizar estado</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                playP3rSfx("open");
                 handleExportJson();
               }}
-              title="Descargar copia de seguridad completa en formato JSON"
+              title="Descargar respaldo de lectura en formato JSON"
               className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2"
             >
               <FileJson className="w-3.5 h-3.5 text-emerald-400" />
               <span>Exportar JSON</span>
             </button>
-            <label
-              title="Restaurar base de datos u objetos desde un archivo JSON"
-              className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2 cursor-pointer"
-            >
-              <Upload className="w-3.5 h-3.5 text-sky-400" />
-              <span>Importar JSON</span>
-              <input
-                type="file"
-                accept=".json"
-                onChange={handleImportJson}
-                className="hidden"
-              />
-            </label>
             <button
               type="button"
               onClick={() => {
-                playP3rSfx('open');
+                playP3rSfx("open");
                 handleExportDatabase();
               }}
               title="Descargar archivo binario SQLite (.db)"
@@ -243,223 +148,130 @@ export const DofusImporter: React.FC<{
               <Database className="w-3.5 h-3.5 text-amber-400" />
               <span>.db</span>
             </button>
-            <button
-              type="button"
-              onClick={() => {
-                playP3rSfx('open');
-                handleFastSeed();
-              }}
-              disabled={syncStatus.isLoading || isFastSeeding}
-              title="Carga instantánea del catálogo oficial de objetos y recetas"
-              className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2 disabled:opacity-50"
-            >
-              {isFastSeeding ? (
-                <>
-                  <RefreshCw className="w-3.5 h-3.5 animate-spin text-emerald-400" />
-                  <span>Sincronizando...</span>
-                </>
-              ) : (
-                <>
-                  <Zap className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Sincronización Rápida</span>
-                </>
-              )}
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                playP3rSfx('open');
-                handleStartImport();
-              }}
-              disabled={syncStatus.isLoading || isFastSeeding}
-              title="Rastreo completo en vivo página a página desde api.dofusdb.fr"
-              className="p3r-cmd-btn gap-1.5 px-3.5 py-2 disabled:opacity-50"
-            >
-              {syncStatus.isLoading ? (
-                <>
-                  <RefreshCw className="w-3.5 h-3.5 animate-spin" />
-                  <span>Sincronizando ({progress}%)...</span>
-                </>
-              ) : (
-                <>
-                  <Download className="w-3.5 h-3.5" />
-                  <span>Rastreo DofusDB</span>
-                </>
-              )}
-            </button>
           </>
         }
       />
 
-      {syncStatus.isLoading && (
-        <div className="p-4 rounded-lg bg-slate-900 border border-amber-500/40 space-y-3">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-            <div className="flex items-center gap-2.5">
-              <div className="w-7 h-7 rounded bg-amber-500/20 border border-amber-500/30 flex items-center justify-center shrink-0">
-                <RefreshCw className="w-3.5 h-3.5 text-amber-400 animate-spin" />
-              </div>
-              <div>
-                <span className="text-xs font-bold text-white flex items-center gap-1.5">
-                  {syncStatus.currentStep || "Sincronizando con DofusDB"}
-                </span>
-                <p className="text-[11px] text-slate-400 font-mono mt-0.5">
-                  {syncStatus.progressMessage || "Procesando datos..."}
-                </p>
-              </div>
+      <div className="bg-slate-900 border-2 border-slate-800 p-4 space-y-3">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-slate-800">
+          <div className="flex items-start gap-3">
+            <div className="w-9 h-9 bg-slate-950 border border-slate-700 flex items-center justify-center shrink-0">
+              <Clock className="w-4 h-4 text-sky-400" />
             </div>
-
-            <div className="flex items-center gap-3 shrink-0 self-end sm:self-center font-mono">
-              <span className="text-xs text-slate-400 font-bold">
-                {(syncStatus.totalImported ?? 0).toLocaleString()} objetos
-              </span>
-              <span className="px-2 py-0.5 rounded bg-amber-500/20 border border-amber-500/40 text-amber-300 font-bold text-xs">
-                {progress}%
-              </span>
+            <div className="space-y-0.5">
+              <div className="text-[11px] uppercase tracking-wider font-bold text-slate-400">
+                Última sincronización con Turso
+              </div>
+              <div className="text-base sm:text-lg font-mono tabular-nums font-bold text-white">
+                {syncStatus.lastSyncTimestamp
+                  ? new Date(syncStatus.lastSyncTimestamp).toLocaleString("es-ES")
+                  : "Sin sincronizaciones registradas"}
+              </div>
+              {syncStatus.lastSyncTimestamp && (
+                <div className="text-xs font-mono text-slate-400">
+                  {formatRelativeTime(syncStatus.lastSyncTimestamp)}
+                </div>
+              )}
             </div>
           </div>
 
-          <div className="space-y-1.5">
-            <div className="w-full h-2 bg-slate-950 rounded overflow-hidden border border-slate-800">
-              <div
-                className="h-full bg-amber-500 transition-all duration-500 ease-out"
-                style={{ width: `${Math.max(5, progress)}%` }}
-              />
-            </div>
-
-            <div className="flex items-center justify-between text-[10px] text-slate-500 font-semibold px-1">
-              <span className={progress >= 20 ? "text-amber-400" : ""}>1. Objetos</span>
-              <span className={progress >= 60 ? "text-amber-400" : ""}>2. Recetas</span>
-              <span className={progress >= 90 ? "text-emerald-400" : ""}>3. Indexado SQLite</span>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {!syncStatus.isLoading && justCompleted && (
-        <div className="p-3.5 rounded-lg bg-emerald-950/40 border border-emerald-500/40 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 text-xs text-emerald-300 font-semibold">
-            <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span>
-              Sincronización completada: {(itemsCount ?? 0).toLocaleString()} objetos y {(recipesCount ?? 0).toLocaleString()} recetas guardados en la base local.
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="px-2.5 py-1 bg-slate-950 border border-slate-700 text-xs font-mono font-bold text-white">
+              {displayVersion}
+            </span>
+            <span className="px-2.5 py-1 bg-slate-950 border border-slate-700 text-xs font-mono text-slate-300">
+              {formatPatchSource(syncStatus.patchSource)}
             </span>
           </div>
-          <button
-            onClick={() => setJustCompleted(false)}
-            className="text-xs text-emerald-400 hover:text-emerald-300 font-bold px-2 py-1 cursor-pointer"
-          >
-            Cerrar
-          </button>
         </div>
-      )}
 
-      <div className="p-3.5 rounded-lg bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-        <div className="space-y-0.5">
-          <div className="text-xs font-bold text-white">
-            Sincronización periódica automática
-          </div>
-          <p className="text-xs text-slate-400">
-            Revisión en segundo plano cada {syncSettings.intervalDays} días.
-          </p>
-        </div>
-        <label className="inline-flex items-center gap-2 text-xs font-bold text-slate-300 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={syncSettings.enabled}
-            onChange={(event) => {
-              void handleToggleAutoSync(event.target.checked);
-            }}
-            className="rounded border-slate-700 text-amber-500 focus:ring-0 bg-slate-950"
-          />
-          <span className={syncSettings.enabled ? "text-emerald-400 font-bold" : "text-slate-500 font-medium"}>
-            {syncSettings.enabled ? "Activa" : "Pausada"}
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-400">
+          <span className="font-mono">
+            {syncStatus.progressMessage || "Catálogo disponible en modo lectura."}
           </span>
-        </label>
+          {syncStatus.patchBuildDate && (
+            <span className="font-mono text-slate-400 shrink-0">
+              Build cliente: {new Date(syncStatus.patchBuildDate).toLocaleDateString("es-ES")}
+            </span>
+          )}
+        </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-        <div className="bg-slate-900 border border-slate-800 rounded-lg p-3.5 space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 space-y-1">
           <div className="flex items-center justify-between">
             <span className="text-[11px] text-slate-400 uppercase font-bold tracking-wider">
-              Objetos Guardados
+              Objetos en Turso
             </span>
             <Layers className="w-4 h-4 text-amber-400" />
           </div>
-          <div className="text-xl font-bold font-mono text-white">
-            {(itemsCount > 0 ? itemsCount : (syncStatus.totalImported ?? 0)).toLocaleString()}
+          <div className="text-xl font-bold font-mono tabular-nums text-white">
+            {displayItems.toLocaleString("es-ES")}
           </div>
-          <p className="text-[11px] text-slate-500">En base local</p>
+          <p className="text-[11px] text-slate-500">Catálogo indexado</p>
         </div>
 
-        <div className="bg-slate-900 border border-slate-800 rounded-lg p-3.5 space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 space-y-1">
           <div className="flex items-center justify-between">
             <span className="text-[11px] text-slate-400 uppercase font-bold tracking-wider">
               Recetas
             </span>
             <Wrench className="w-4 h-4 text-amber-400" />
           </div>
-          <div className="text-xl font-bold font-mono text-amber-400">
-            {(recipesCount > 0 ? recipesCount : (syncStatus.recipesCount ?? 0)).toLocaleString()}
+          <div className="text-xl font-bold font-mono tabular-nums text-amber-400">
+            {displayRecipes.toLocaleString("es-ES")}
           </div>
-          <p className="text-[11px] text-slate-500">Recetas indexadas</p>
+          <p className="text-[11px] text-slate-500">Recetas activas</p>
         </div>
 
-        <div className="bg-slate-900 border border-slate-800 rounded-lg p-3.5 space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 space-y-1">
           <div className="flex items-center justify-between">
             <span className="text-[11px] text-slate-400 uppercase font-bold tracking-wider">
               Equipamiento
             </span>
             <Filter className="w-4 h-4 text-emerald-400" />
           </div>
-          <div className="text-xl font-bold font-mono text-emerald-400">
-            {(syncStatus.equipablesCount ?? 0).toLocaleString()}
+          <div className="text-xl font-bold font-mono tabular-nums text-emerald-400">
+            {(syncStatus.equipablesCount ?? 0).toLocaleString("es-ES")}
           </div>
           <p className="text-[11px] text-slate-500">Armas y equipamiento</p>
         </div>
 
-        <div className="bg-slate-900 border border-slate-800 rounded-lg p-3.5 space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 space-y-1">
           <div className="flex items-center justify-between">
             <span className="text-[11px] text-slate-400 uppercase font-bold tracking-wider">
-              Recursos
+              Recursos y Consumibles
             </span>
             <Sparkles className="w-4 h-4 text-sky-400" />
           </div>
-          <div className="text-xl font-bold font-mono text-sky-400">
-            {((syncStatus.consumablesCount ?? 0) + (syncStatus.resourcesCount ?? 0)).toLocaleString()}
+          <div className="text-xl font-bold font-mono tabular-nums text-sky-400">
+            {((syncStatus.consumablesCount ?? 0) + (syncStatus.resourcesCount ?? 0)).toLocaleString("es-ES")}
           </div>
-          <p className="text-[11px] text-slate-500">
-            Ingredientes y consumibles
-          </p>
+          <p className="text-[11px] text-slate-500">Ingredientes y consumibles</p>
         </div>
 
-        <div className="bg-slate-900 border border-slate-800 rounded-lg p-3.5 space-y-1">
+        <div className="bg-slate-900 border border-slate-800 p-3.5 space-y-1">
           <div className="flex items-center justify-between">
             <span className="text-[11px] text-slate-400 uppercase font-bold tracking-wider">
-              Filtrados
+              Omitidos
             </span>
-            <CheckCircle2 className="w-4 h-4 text-slate-500" />
+            <ShieldCheck className="w-4 h-4 text-slate-500" />
           </div>
-          <div className="text-xl font-bold font-mono text-slate-400">
-            {(syncStatus.cosmeticsOmittedCount ?? 0).toLocaleString()}
+          <div className="text-xl font-bold font-mono tabular-nums text-slate-400">
+            {(syncStatus.cosmeticsOmittedCount ?? 0).toLocaleString("es-ES")}
           </div>
-          <p className="text-[11px] text-slate-500">Cosméticos omitidos</p>
+          <p className="text-[11px] text-slate-500">Cosméticos y misión</p>
         </div>
       </div>
 
-      <div className="p-3.5 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <AlertCircle className="w-4 h-4 text-amber-400" />
-          <span>
-            Última sincronización:{" "}
-            <strong className="text-slate-200 font-mono">
-              {syncStatus.lastSyncTimestamp
-                ? new Date(syncStatus.lastSyncTimestamp).toLocaleString()
-                : "Sin datos importados"}
-            </strong>
-          </span>
-        </div>
-        <span className="text-[11px] font-mono font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded border border-emerald-500/20 flex items-center gap-1.5">
+      <div className="p-3.5 bg-slate-950 border border-slate-800 text-xs text-slate-400 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <span>
+          El catálogo en Turso es de solo lectura desde el navegador. Toda actualización de parche se aplica manualmente desde terminal local con{" "}
+          <code className="font-mono text-slate-200">npm run sync:patch</code>.
+        </span>
+        <span className="text-[11px] font-mono font-bold text-emerald-400 bg-slate-900 px-2.5 py-1 border border-emerald-500/40 flex items-center gap-1.5 shrink-0">
           <Server className="w-3.5 h-3.5" />
-          Base de Datos Relacional SQL
+          Solo lectura web · Turso SQL
         </span>
       </div>
     </div>

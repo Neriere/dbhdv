@@ -11,7 +11,6 @@ import {
   ShieldCheck,
   AlertTriangle,
   Vault,
-  Tag,
   Clock,
   Zap,
   Wrench,
@@ -25,7 +24,6 @@ import {
   getItemName,
 } from '../../services/dofusDbService';
 import { PresetCraftableItem } from '../../data/presetCraftableItems';
-import { ItemSoldStats } from '../../services/salesHistoryService';
 import { PlannedCraftItem } from './types';
 
 interface DailyPlannerItemCardProps {
@@ -39,8 +37,6 @@ interface DailyPlannerItemCardProps {
   useBankResources: boolean;
   bankQtyMap: Record<number, number>;
   marketPrices: Record<number, number>;
-  activeItemInfo?: { count: number; totalQty: number; timeLabel: string };
-  soldItemInfo?: ItemSoldStats;
   onSelectRecipeForCalculator: (item: PresetCraftableItem) => void;
   onSelectForCrushing?: (item: PresetCraftableItem) => void;
   onAddToCart: (item: PresetCraftableItem, units: number) => void;
@@ -57,8 +53,6 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
   useBankResources,
   bankQtyMap,
   marketPrices,
-  activeItemInfo,
-  soldItemInfo,
   onSelectRecipeForCalculator,
   onSelectForCrushing,
   onAddToCart,
@@ -66,7 +60,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
   const itemName = getItemName(craft.item);
 
   return (
-    <div className="bg-slate-900 border border-slate-800 hover:border-slate-700 rounded-2xl p-3.5 shadow-md flex flex-col justify-between gap-2.5 transition-all relative overflow-hidden group">
+    <div className="bg-slate-900 border border-slate-800 hover:border-slate-700 p-3.5 shadow-md flex flex-col justify-between gap-2.5 transition-all relative overflow-hidden group">
       {/* Decorative badge */}
       <div className="absolute top-0 right-0 w-24 h-24 bg-amber-500/5 rounded-bl-full pointer-events-none" />
 
@@ -74,7 +68,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
       <div className="space-y-2.5">
         <div className="flex items-start justify-between gap-2.5">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-12 h-12 bg-slate-950 border border-slate-800 rounded-xl p-1.5 shrink-0 flex items-center justify-center shadow-inner">
+            <div className="w-12 h-12 bg-slate-950 border border-slate-800 p-1.5 shrink-0 flex items-center justify-center shadow-inner">
               <SafeImage
                 src={getItemIconUrl(craft.item)}
                 fallbackSrc={getItemFallbackIconUrl(craft.item)}
@@ -109,23 +103,6 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
                 <span className="px-1.5 py-0.2 rounded bg-slate-950 border border-slate-800 text-[10px] text-slate-400">
                   Nv. {craft.userJobLevel}
                 </span>
-                {craft.activeInHdv && craft.activeInHdv.totalQty > 0 && (
-                  <span
-                    className="inline-flex items-center gap-1 px-1.5 py-0.2 rounded bg-sky-500/15 border border-sky-500/35 text-[10px] font-bold text-sky-400"
-                    title={`${craft.activeInHdv.totalQty} unidades activas (${craft.activeInHdv.lots} lote(s)) en HDV. Tiempo restante: ${craft.activeInHdv.timeLabel}`}
-                  >
-                    <Tag className="w-2.5 h-2.5 text-sky-400" />
-                    <span>En HDV: {craft.activeInHdv.totalQty} u. ({craft.activeInHdv.timeLabel})</span>
-                  </span>
-                )}
-                {soldItemInfo && soldItemInfo.totalUnitsSold > 0 && (
-                  <span
-                    className="inline-flex items-center gap-1 px-1.5 py-0.2 rounded bg-emerald-500/15 border border-emerald-500/35 text-[10px] font-bold text-emerald-400"
-                    title={`Has vendido personalmente ${soldItemInfo.totalUnitsSold} unidades de este ítem`}
-                  >
-                    <span>Tus ventas: {soldItemInfo.totalUnitsSold} u.</span>
-                  </span>
-                )}
               </div>
             </div>
           </div>
@@ -154,7 +131,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
         </div>
 
         {/* Quantity Stepper & Badges */}
-        <div className="bg-slate-950/80 border border-slate-800/80 rounded-xl p-2 flex items-center justify-between gap-2">
+        <div className="bg-slate-950/80 border border-slate-800/80 p-2 flex items-center justify-between gap-2">
           <div className="flex items-center gap-1.5">
             <span className="text-xs text-slate-400 font-medium">Fabricar:</span>
             <div className="flex items-center gap-1 bg-slate-900 border border-slate-800 rounded-lg p-0.5">
@@ -242,7 +219,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
 
         {/* Breakdown Numbers */}
         <div className="grid grid-cols-2 gap-2 text-xs font-mono pt-1">
-          <div className="bg-slate-950/50 p-2 rounded-xl border border-slate-800/50 space-y-0.5">
+          <div className="bg-slate-950/50 p-2 border border-slate-800/50 space-y-0.5">
             <div className="flex items-center justify-between text-[10px] text-slate-500 font-sans">
               <span>Inversión Crafteo</span>
               <span className="text-amber-400 font-mono font-semibold">
@@ -257,7 +234,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
             </span>
           </div>
 
-          <div className="bg-slate-950/50 p-2 rounded-xl border border-slate-800/50 space-y-0.5 text-right">
+          <div className="bg-slate-950/50 p-2 border border-slate-800/50 space-y-0.5 text-right">
             <span className="text-[10px] text-emerald-400/90 font-sans block font-semibold">
               Beneficio Neto (+{craft.roiPercent.toFixed(0)}%)
             </span>
@@ -291,7 +268,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
           if (inBankCount === 0) return null;
 
           return (
-            <div className="flex items-center justify-between text-[11px] bg-amber-500/10 border border-amber-500/25 rounded-xl px-2.5 py-1 text-amber-300">
+            <div className="flex items-center justify-between text-[11px] bg-amber-500/10 border border-amber-500/25 px-2.5 py-1 text-amber-300">
               <span className="flex items-center gap-1 font-semibold">
                 <Vault className="w-3.5 h-3.5 text-amber-400" />
                 {inBankCount}/{totalIngredients} ingredientes en banco
@@ -303,44 +280,9 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
           );
         })()}
 
-        {/* Personal Sales & Active HDV Listings Badges */}
-        {(activeItemInfo || (soldItemInfo && soldItemInfo.totalUnitsSold > 0)) && (
-          <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-            {activeItemInfo && (
-              <span
-                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-blue-500/15 border border-blue-500/30 text-blue-300 text-[10px] font-semibold"
-                title={`Tienes ${activeItemInfo.totalQty} unidades de este objeto puestas en HDV actualmente. Expira en: ${activeItemInfo.timeLabel}`}
-              >
-                <Clock className="w-3 h-3 text-blue-400" />
-                <span>{activeItemInfo.totalQty}x en HDV ({activeItemInfo.timeLabel})</span>
-              </span>
-            )}
-
-            {soldItemInfo && soldItemInfo.totalUnitsSold > 0 && (
-              <span
-                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-[10px] font-semibold"
-                title={`Has vendido ${soldItemInfo.totalUnitsSold} unidades en tu historial de ventas (~${soldItemInfo.totalKamas.toLocaleString('es-ES')} K totales)`}
-              >
-                <Sparkles className="w-3 h-3 text-emerald-400" />
-                <span>Vendido: {soldItemInfo.totalUnitsSold}x</span>
-              </span>
-            )}
-
-            {soldItemInfo && soldItemInfo.expiredCount > 0 && (
-              <span
-                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-amber-500/15 border border-amber-500/30 text-amber-300 text-[10px] font-semibold"
-                title={`Este ítem caducó ${soldItemInfo.expiredCount} vez(es) tras 28 días sin actualizar y regresó a tu banco`}
-              >
-                <AlertTriangle className="w-3 h-3 text-amber-400" />
-                <span>{soldItemInfo.expiredCount}x caducado</span>
-              </span>
-            )}
-          </div>
-        )}
-
         {/* Market Velocity & Cashflow Indicators */}
         <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-[11px] bg-slate-950/40 px-2.5 py-1.5 rounded-xl border border-slate-800/40">
+          <div className="flex items-center justify-between text-[11px] bg-slate-950/40 px-2.5 py-1.5 border border-slate-800/40">
             <span className="text-slate-400 flex items-center gap-1">
               <Clock className="w-3 h-3 text-amber-400" />
               Ventas diarias HDV:
@@ -377,7 +319,7 @@ export const DailyPlannerItemCard: React.FC<DailyPlannerItemCardProps> = ({
           </div>
 
           {craft.paybackHours !== null && (
-            <div className="flex items-center justify-between text-[11px] bg-slate-950/40 px-2.5 py-1 rounded-xl border border-slate-800/40 font-mono">
+            <div className="flex items-center justify-between text-[11px] bg-slate-950/40 px-2.5 py-1 border border-slate-800/40 font-mono">
               <span className="text-slate-400 flex items-center gap-1 font-sans">
                 <Zap className="w-3 h-3 text-amber-400" />
                 Retorno capital:
