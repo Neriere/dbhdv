@@ -6,9 +6,9 @@ import {
   correctPricesAgainstSalesVolume,
   processAndIngestMarketPrice,
   processAndIngestMarketPricesBatch,
-} from "../../src/server/localDataStore";
-import { verifySnifferAuth } from "../../src/server/middleware/auth";
-import type { ItemSalesVolume } from "../../src/types";
+} from "../../src/server/localDataStore.js";
+import { verifySnifferAuth } from "../../src/server/middleware/auth.js";
+import type { ItemSalesVolume } from "../../src/types.js";
 
 export default async function handler(req: Request, res: Response) {
   res.setHeader("Access-Control-Allow-Origin", "*");

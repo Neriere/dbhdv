@@ -1,4 +1,4 @@
-import type { DofusItem, DofusRecipe } from "../../types";
+import type { DofusItem, DofusRecipe } from "../../types.js";
 
 
 

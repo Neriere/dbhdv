@@ -1,4 +1,5 @@
-import { database, initDB } from "../localDataStore";
+import { database } from "./connection.js";
+import { initDB } from "./migrations.js";
 
 export const DEFAULT_COMMUNITY_TOKENS: Record<string, string> = {
   price_list: "kjo",

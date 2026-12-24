@@ -4,13 +4,13 @@
  * and modular query modules to preserve complete backwards compatibility across the codebase.
  */
 
-export * from "./db/connection";
-export * from "./db/migrations";
-export * from "./db/serverProfiles";
-export * from "./db/priceCalculator";
-export * from "./db/tokenRepository";
-export * from "./db/dofusbookAnalyzer";
-export * from "./db/types";
-export * from "./db/queries/items";
-export * from "./db/queries/market";
-export * from "./db/queries/sync";
+export * from "./db/connection.js";
+export * from "./db/migrations.js";
+export * from "./db/serverProfiles.js";
+export * from "./db/priceCalculator.js";
+export * from "./db/tokenRepository.js";
+export * from "./db/dofusbookAnalyzer.js";
+export * from "./db/types.js";
+export * from "./db/queries/items.js";
+export * from "./db/queries/market.js";
+export * from "./db/queries/sync.js";

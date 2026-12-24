@@ -1,1 +1,1 @@
-export * from "./generated/dofusDbSeedData";
+export * from "./generated/dofusDbSeedData.js";

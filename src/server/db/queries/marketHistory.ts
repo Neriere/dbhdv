@@ -1,15 +1,15 @@
 import type { InValue } from "@libsql/client";
-import { database } from "../connection";
-import { getActivePriceProfileId } from "../serverProfiles";
-import { STATIC_ITEMS_DICT } from "../../../data/staticItemsDict";
-import bycGeneratedDb from "../../../data/bycGeneratedDbData";
+import { database } from "../connection.js";
+import { getActivePriceProfileId } from "../serverProfiles.js";
+import { STATIC_ITEMS_DICT } from "../../../data/staticItemsDict.js";
+import bycGeneratedDb from "../../../data/bycGeneratedDbData.js";
 import type {
   PriceChangeInfo,
   PriceHistoryEntry,
   ItemPriceHistorySummary,
-} from "../../../types";
-import { upsertPrice, getPricesMap, getPriceUpdatedAtMap } from "./marketPrices";
-import { invalidateServerBootstrapCache } from "./sync";
+} from "../../../types.js";
+import { upsertPrice, getPricesMap, getPriceUpdatedAtMap } from "./marketPrices.js";
+import { invalidateServerBootstrapCache } from "./sync.js";
 
 export async function getPriceHistory(options: {
   profileId?: number;

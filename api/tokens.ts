@@ -5,7 +5,7 @@ import {
   DEFAULT_COMMUNITY_TOKENS,
   getCommunityTokensFromDb,
   saveCommunityTokenInDb,
-} from "../src/server/db/tokenRepository";
+} from "../src/server/db/tokenRepository.js";
 
 export { DEFAULT_COMMUNITY_TOKENS };
 

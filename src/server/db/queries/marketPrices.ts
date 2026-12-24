@@ -1,13 +1,13 @@
 import type { InValue } from "@libsql/client";
-import { database } from "../connection";
+import { database } from "../connection.js";
 import {
   getPriceProfiles,
   getActivePriceProfileId,
   setActivePriceProfileId,
-} from "../serverProfiles";
-import type { MarketPriceMap, PriceUpdatedAtMap } from "../../../types";
-import { getProfileCoefficients } from "./marketCoefficients";
-import { invalidateServerBootstrapCache } from "./sync";
+} from "../serverProfiles.js";
+import type { MarketPriceMap, PriceUpdatedAtMap } from "../../../types.js";
+import { getProfileCoefficients } from "./marketCoefficients.js";
+import { invalidateServerBootstrapCache } from "./sync.js";
 
 export async function getPrice(profileId: number, itemId: number): Promise<number> {
   try {

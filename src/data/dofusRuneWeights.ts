@@ -1,1 +1,1 @@
-export * from "./config/dofusRuneWeights";
+export * from "./config/dofusRuneWeights.js";

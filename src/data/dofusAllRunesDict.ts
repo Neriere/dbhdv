@@ -1,1 +1,1 @@
-export * from "./config/dofusAllRunesDict";
+export * from "./config/dofusAllRunesDict.js";

@@ -1,4 +1,4 @@
-import type { DofusItem } from "../../types";
+import type { DofusItem } from "../../types.js";
 
 export interface IngestMarketPricePayload {
   item_id: number;

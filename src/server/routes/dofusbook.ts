@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { analyzeDofusbookBuild } from "../localDataStore";
+import { analyzeDofusbookBuild } from "../localDataStore.js";
 
 const router = Router();
 

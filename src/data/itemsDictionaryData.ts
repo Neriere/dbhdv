@@ -1,1 +1,1 @@
-export * from "./schemas/itemsDictionaryData";
+export * from "./schemas/itemsDictionaryData.js";

@@ -3,7 +3,7 @@ import {
   initDB,
   getProfileIdByServerNameOrSlug,
   getLatestMarketPricesDelta,
-} from "../../src/server/localDataStore";
+} from "../../src/server/localDataStore.js";
 
 const recentPollCache = new Map<string, { time: number; response: Record<string, unknown> }>();
 

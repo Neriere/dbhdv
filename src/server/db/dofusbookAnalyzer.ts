@@ -3,18 +3,18 @@ import type {
   DofusbookEquipmentItem,
   DofusbookIngredientBreakdown,
   ConsolidatedIngredient,
-} from "../../types";
+} from "../../types.js";
 import {
   database,
   getOrFetchItemById,
   getOrFetchRecipeByResultId,
   getActivePriceProfileId,
-} from "../localDataStore";
+} from "../localDataStore.js";
 import {
   fetchDofusbookPageAndExtractItems,
   findItemByNameOrId,
   getSlotNameByTypeId,
-} from "./dofusbookScraper";
+} from "./dofusbookScraper.js";
 
 export async function analyzeDofusbookBuild(
   rawInput: string,

@@ -1,10 +1,10 @@
-import { database } from "./connection";
-import { runPendingMigrations } from "./migrations/runner";
-import { ensureDefaultSeeds } from "./seeds";
+import { database } from "./connection.js";
+import { runPendingMigrations } from "./migrations/runner.js";
+import { ensureDefaultSeeds } from "./seeds.js";
 
-export * from "./migrations/types";
-export * from "./migrations/runner";
-export * from "./seeds";
+export * from "./migrations/types.js";
+export * from "./migrations/runner.js";
+export * from "./seeds.js";
 
 let initDbPromise: Promise<void> | null = null;
 

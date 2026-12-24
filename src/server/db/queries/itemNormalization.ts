@@ -1,8 +1,8 @@
-import { getLocalizedText, cleanEffects } from "../helpers";
-import { DOFUS_BASE_RUNES } from "../../../data/dofusRuneWeights";
-import { CRAFTABLE_RUNES } from "../../../data/craftableRunesData";
-import { PRESET_CRAFTABLE_ITEMS } from "../../../data/presetCraftableItems";
-import type { DofusItem, DofusRecipe } from "../../../types";
+import { getLocalizedText, cleanEffects } from "../helpers.js";
+import { DOFUS_BASE_RUNES } from "../../../data/dofusRuneWeights.js";
+import { CRAFTABLE_RUNES } from "../../../data/craftableRunesData.js";
+import { PRESET_CRAFTABLE_ITEMS } from "../../../data/presetCraftableItems.js";
+import type { DofusItem, DofusRecipe } from "../../../types.js";
 
 export const SERVER_KNOWN_ITEMS: Record<number, Partial<DofusItem>> = {
   17994: {

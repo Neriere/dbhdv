@@ -1,1 +1,1 @@
-export * from "./generated/presetCraftableItems";
+export * from "./generated/presetCraftableItems.js";

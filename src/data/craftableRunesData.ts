@@ -1,1 +1,1 @@
-export * from "./config/craftableRunesData";
+export * from "./config/craftableRunesData.js";

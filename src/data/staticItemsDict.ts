@@ -1,2 +1,2 @@
-export * from "./generated/staticItemsDict";
-export { default } from "./generated/staticItemsDict";
+export * from "./generated/staticItemsDict.js";
+export { default } from "./generated/staticItemsDict.js";

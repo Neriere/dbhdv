@@ -1,11 +1,11 @@
-import { database } from "../connection";
-import { parseJsonValue } from "../helpers";
-import { isOmittedItem } from "../../../data/dofusJobs";
+import { database } from "../connection.js";
+import { parseJsonValue } from "../helpers.js";
+import { isOmittedItem } from "../../../data/dofusJobs.js";
 import {
   UNITY_SERVER_PROFILES,
   ensureDefaultPriceProfile,
   getActivePriceProfileId,
-} from "../serverProfiles";
+} from "../serverProfiles.js";
 import type {
   DofusItem,
   DofusRecipe,
@@ -17,18 +17,18 @@ import type {
   SyncSettings,
   SyncStatus,
   ItemSalesVolume,
-} from "../../../types";
-import type { BootstrapData } from "../types";
+} from "../../../types.js";
+import type { BootstrapData } from "../types.js";
 import {
   upsertItems,
   upsertRecipes,
   normalizeSpanishItem,
   normalizeRecipe,
   seedDatabaseFromBundle,
-} from "./items";
+} from "./items.js";
 import {
   overwritePrices,
-} from "./market";
+} from "./market.js";
 
 const DEFAULT_SYNC_SETTINGS: SyncSettings = {
   enabled: true,

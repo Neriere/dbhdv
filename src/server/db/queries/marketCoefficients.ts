@@ -1,6 +1,6 @@
-import { database } from "../connection";
-import { getActivePriceProfileId } from "../serverProfiles";
-import { invalidateServerBootstrapCache } from "./sync";
+import { database } from "../connection.js";
+import { getActivePriceProfileId } from "../serverProfiles.js";
+import { invalidateServerBootstrapCache } from "./sync.js";
 
 export async function getProfileCoefficients(profileId?: number): Promise<{
   coefficients: Record<number, number>;

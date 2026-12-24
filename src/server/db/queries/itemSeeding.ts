@@ -1,22 +1,22 @@
-import { database } from "../connection";
-import { isOmittedItem } from "../../../data/dofusJobs";
-import { getDofusDbSeedData } from "../../../data/dofusDbSeedData";
-import { ensureDefaultPriceProfile } from "../serverProfiles";
-import type { DofusItem, DofusRecipe, SyncStatus } from "../../../types";
-import type { BootstrapData } from "../types";
+import { database } from "../connection.js";
+import { isOmittedItem } from "../../../data/dofusJobs.js";
+import { getDofusDbSeedData } from "../../../data/dofusDbSeedData.js";
+import { ensureDefaultPriceProfile } from "../serverProfiles.js";
+import type { DofusItem, DofusRecipe, SyncStatus } from "../../../types.js";
+import type { BootstrapData } from "../types.js";
 import {
   invalidateServerBootstrapCache,
   buildBootstrapData,
   setSyncStatus,
   getDefaultSyncStatus,
-} from "./sync";
-import { normalizeSpanishItem, normalizeRecipe } from "./itemNormalization";
+} from "./sync.js";
+import { normalizeSpanishItem, normalizeRecipe } from "./itemNormalization.js";
 import {
   upsertItems,
   upsertRecipes,
   replaceAllItems,
   replaceAllRecipes,
-} from "./items";
+} from "./items.js";
 
 function countCategories(items: DofusItem[]) {
   let equipablesCount = 0;

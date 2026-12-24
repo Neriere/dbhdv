@@ -1,2 +1,2 @@
-export * from "./generated/bycGeneratedDbData";
-export { default } from "./generated/bycGeneratedDbData";
+export * from "./generated/bycGeneratedDbData.js";
+export { default } from "./generated/bycGeneratedDbData.js";

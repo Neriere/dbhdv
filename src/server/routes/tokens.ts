@@ -1,5 +1,5 @@
 import { Router } from "express";
-import tokensHandler from "../../../api/tokens";
+import tokensHandler from "../../../api/tokens.js";
 
 const router = Router();
 

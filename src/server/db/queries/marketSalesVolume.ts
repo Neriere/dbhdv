@@ -1,10 +1,10 @@
 import type { InValue } from "@libsql/client";
-import { database, marketEvents } from "../connection";
-import { getActivePriceProfileId } from "../serverProfiles";
-import type { ItemSalesVolume, SalesVolumeMap } from "../../../types";
-import { getOrFetchItemById } from "./items";
-import { getPrice, upsertPrice } from "./marketPrices";
-import { invalidateServerBootstrapCache } from "./sync";
+import { database, marketEvents } from "../connection.js";
+import { getActivePriceProfileId } from "../serverProfiles.js";
+import type { ItemSalesVolume, SalesVolumeMap } from "../../../types.js";
+import { getOrFetchItemById } from "./items.js";
+import { getPrice, upsertPrice } from "./marketPrices.js";
+import { invalidateServerBootstrapCache } from "./sync.js";
 
 function mapSalesVolumeRow(row: Record<string, unknown>, fallbackUpdatedAt: number): ItemSalesVolume {
   const sales360d = row.sales_360d != null ? Number(row.sales_360d) : undefined;

@@ -9,6 +9,7 @@ import {
   SyncStatus,
 } from "../../types";
 import { isClassItem, isOmittedItem } from "../../data/dofusJobs";
+import { resolveServerSlug } from "../../data/dofusRuneWeights";
 import {
   ALL_PRESET_ITEMS,
   DEFAULT_PRICE_PROFILES,
@@ -202,31 +203,36 @@ export function updateMemoryCache(payload: {
   }
 
   if (typeof window !== "undefined") {
-    const activeProfile =
-      priceProfilesMemoryCache.find((p) => p.id === activePriceProfileIdMemoryCache) ||
-      priceProfilesMemoryCache[0];
-    if (activeProfile?.slug) {
-      localStorage.setItem("selected_dofus_price_profile_slug", activeProfile.slug);
-      localStorage.setItem("selected_dofus_price_profile_id", String(activeProfile.id));
+    try {
+      const activeProfile =
+        priceProfilesMemoryCache.find((p) => p.id === activePriceProfileIdMemoryCache) ||
+        priceProfilesMemoryCache[0];
+      if (activeProfile?.slug) {
+        const resolvedSlug = resolveServerSlug(activeProfile.slug);
+        localStorage.setItem("selected_dofus_price_profile_slug", resolvedSlug);
+        localStorage.setItem("selected_dofus_price_profile_id", String(activeProfile.id));
 
-      if (payload.coefficients && Object.keys(payload.coefficients).length > 0) {
-        localStorage.setItem(
-          `dofus_user_item_coefficients_${activeProfile.slug}`,
-          JSON.stringify(payload.coefficients)
-        );
+        if (payload.coefficients && Object.keys(payload.coefficients).length > 0) {
+          localStorage.setItem(
+            `dofus_user_item_coefficients_${resolvedSlug}`,
+            JSON.stringify(payload.coefficients)
+          );
+        }
+        if (payload.coefficientUpdatedAt && Object.keys(payload.coefficientUpdatedAt).length > 0) {
+          localStorage.setItem(
+            `dofus_user_item_coeff_timestamps_${resolvedSlug}`,
+            JSON.stringify(payload.coefficientUpdatedAt)
+          );
+        }
+        if (payload.manualEdits && Object.keys(payload.manualEdits).length > 0) {
+          localStorage.setItem(
+            `dofus_user_item_coeff_manual_edits_${resolvedSlug}`,
+            JSON.stringify(payload.manualEdits)
+          );
+        }
       }
-      if (payload.coefficientUpdatedAt && Object.keys(payload.coefficientUpdatedAt).length > 0) {
-        localStorage.setItem(
-          `dofus_user_item_coeff_timestamps_${activeProfile.slug}`,
-          JSON.stringify(payload.coefficientUpdatedAt)
-        );
-      }
-      if (payload.manualEdits && Object.keys(payload.manualEdits).length > 0) {
-        localStorage.setItem(
-          `dofus_user_item_coeff_manual_edits_${activeProfile.slug}`,
-          JSON.stringify(payload.manualEdits)
-        );
-      }
+    } catch {
+      // Ignore storage quota or access errors
     }
   }
 

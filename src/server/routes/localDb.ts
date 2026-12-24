@@ -16,8 +16,8 @@ import {
   resetSyncStatus,
   exportFullDatabaseJSON,
   importFullDatabaseJSON,
-} from "../localDataStore";
-import localDbMarketRouter from "./localDbMarket";
+} from "../localDataStore.js";
+import localDbMarketRouter from "./localDbMarket.js";
 
 const router = Router();
 

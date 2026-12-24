@@ -1,6 +1,6 @@
 import { Router } from "express";
-import suiteScriptHandler from "../../../api/market/suite-script";
-import downloadBatHandler from "../../../api/market/download-bat";
+import suiteScriptHandler from "../../../api/market/suite-script.js";
+import downloadBatHandler from "../../../api/market/download-bat.js";
 
 const router = Router();
 

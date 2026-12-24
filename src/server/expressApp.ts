@@ -1,16 +1,16 @@
 import express, { type Request, type Response } from "express";
 import compression from "compression";
 import path from "path";
-import { initDB } from "./localDataStore";
-import { requestLogger } from "./middleware/requestLogger";
-import { errorHandler } from "./middleware/errorHandler";
+import { initDB } from "./localDataStore.js";
+import { requestLogger } from "./middleware/requestLogger.js";
+import { errorHandler } from "./middleware/errorHandler.js";
 
-import healthRouter from "./routes/health";
-import tokensRouter from "./routes/tokens";
-import snifferRouter from "./routes/sniffer";
-import marketRouter from "./routes/market";
-import localDbRouter from "./routes/localDb";
-import dofusbookRouter from "./routes/dofusbook";
+import healthRouter from "./routes/health.js";
+import tokensRouter from "./routes/tokens.js";
+import snifferRouter from "./routes/sniffer.js";
+import marketRouter from "./routes/market.js";
+import localDbRouter from "./routes/localDb.js";
+import dofusbookRouter from "./routes/dofusbook.js";
 
 const app = express();
 

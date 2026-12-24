@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
-import { app } from "../src/server/expressApp";
-import { initDB } from "../src/server/localDataStore";
+import { app } from "../src/server/expressApp.js";
+import { initDB } from "../src/server/localDataStore.js";
 
 export interface RouteQueryRequest {
   url?: string;

@@ -1,5 +1,5 @@
 import type { Request, Response } from "express";
-import { initDB, analyzeDofusbookBuild } from "../../src/server/localDataStore";
+import { initDB, analyzeDofusbookBuild } from "../../src/server/localDataStore.js";
 
 export const config = {
   maxDuration: 60,

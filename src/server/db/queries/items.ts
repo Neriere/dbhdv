@@ -1,20 +1,20 @@
 import type { InValue } from "@libsql/client";
-import { database } from "../connection";
-import { parseJsonValue, fetchJson } from "../helpers";
-import { isOmittedItem } from "../../../data/dofusJobs";
-import { DOFUS_BASE_RUNES, extractItemStats } from "../../../data/dofusRuneWeights";
-import { CRAFTABLE_RUNES } from "../../../data/craftableRunesData";
-import { ALL_DOFUS_RUNES } from "../../../data/dofusAllRunesDict";
-import { buildItemsDictionary } from "../../../data/itemsDictionaryData";
-import { DOFUS_EQUIPMENT_TYPE_IDS } from "../priceCalculator";
-import type { DofusItem, DofusRecipe } from "../../../types";
-import { invalidateServerBootstrapCache } from "./sync";
+import { database } from "../connection.js";
+import { parseJsonValue, fetchJson } from "../helpers.js";
+import { isOmittedItem } from "../../../data/dofusJobs.js";
+import { DOFUS_BASE_RUNES, extractItemStats } from "../../../data/dofusRuneWeights.js";
+import { CRAFTABLE_RUNES } from "../../../data/craftableRunesData.js";
+import { ALL_DOFUS_RUNES } from "../../../data/dofusAllRunesDict.js";
+import { buildItemsDictionary } from "../../../data/itemsDictionaryData.js";
+import { DOFUS_EQUIPMENT_TYPE_IDS } from "../priceCalculator.js";
+import type { DofusItem, DofusRecipe } from "../../../types.js";
+import { invalidateServerBootstrapCache } from "./sync.js";
 import {
   SERVER_KNOWN_ITEMS,
   normalizeSpanishItem,
   normalizeRecipe,
   getStaticItemById,
-} from "./itemNormalization";
+} from "./itemNormalization.js";
 
 const DOFUS_API_BASE = "https://api.dofusdb.fr";
 
@@ -22,7 +22,7 @@ export {
   normalizeSpanishItem,
   normalizeRecipe,
   getStaticItemById,
-} from "./itemNormalization";
+} from "./itemNormalization.js";
 
 export {
   seedStepInit,
@@ -34,7 +34,7 @@ export {
   importChunkRecipes,
   importChunkFinalize,
   seedDatabaseFromBundle,
-} from "./itemSeeding";
+} from "./itemSeeding.js";
 
 export async function ensureRunesInDatabase(): Promise<void> {
   try {

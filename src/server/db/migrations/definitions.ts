@@ -1,5 +1,5 @@
 import type { Client } from "@libsql/client";
-import type { Migration } from "./types";
+import type { Migration } from "./types.js";
 
 export const MIGRATIONS: Migration[] = [
   {

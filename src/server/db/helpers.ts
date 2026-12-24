@@ -1,4 +1,4 @@
-import type { DofusEffect } from "../../types";
+import type { DofusEffect } from "../../types.js";
 
 export function parseJsonValue<T>(rawValue: string): T {
   return JSON.parse(rawValue) as T;

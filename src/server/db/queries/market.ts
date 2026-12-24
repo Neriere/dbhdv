@@ -4,7 +4,7 @@ import {
   isEquipmentTypeId,
   type IngestMarketPricePayload,
   type IngestMarketPriceResult,
-} from "../priceCalculator";
+} from "../priceCalculator.js";
 
 export type {
   IngestMarketPricePayload,
@@ -17,8 +17,8 @@ export {
   calculateItemMarketPrice,
 };
 
-export * from "./marketPrices";
-export * from "./marketHistory";
-export * from "./marketCoefficients";
-export * from "./marketSalesVolume";
-export * from "./marketIngest";
+export * from "./marketPrices.js";
+export * from "./marketHistory.js";
+export * from "./marketCoefficients.js";
+export * from "./marketSalesVolume.js";
+export * from "./marketIngest.js";

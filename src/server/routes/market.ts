@@ -1,6 +1,6 @@
 import { Router, type Response } from "express";
-import { verifySnifferAuth } from "../middleware/auth";
-import type { SalesVolumeInput } from "../db/queries/marketSalesVolume";
+import { verifySnifferAuth } from "../middleware/auth.js";
+import type { SalesVolumeInput } from "../db/queries/marketSalesVolume.js";
 import {
   getProfileIdByServerNameOrSlug,
   bulkSetItemSalesVolume,
@@ -11,7 +11,7 @@ import {
   getItemsDictionary,
   getLatestMarketPricesDelta,
   marketEvents,
-} from "../localDataStore";
+} from "../localDataStore.js";
 
 const router = Router();
 

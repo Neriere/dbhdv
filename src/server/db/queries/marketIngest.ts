@@ -1,25 +1,25 @@
 import type { InValue } from "@libsql/client";
-import { database, marketEvents } from "../connection";
-import { getPriceProfiles, getActivePriceProfileId } from "../serverProfiles";
+import { database, marketEvents } from "../connection.js";
+import { getPriceProfiles, getActivePriceProfileId } from "../serverProfiles.js";
 import {
   calculateItemMarketPrice,
   type IngestMarketPricePayload,
   type IngestMarketPriceResult,
-} from "../priceCalculator";
-import { ALL_DOFUS_RUNES_DICT } from "../../../data/dofusAllRunesDict";
-import { SUPPLEMENTARY_ITEMS_DICT } from "../../../data/supplementaryItemsDict";
-import { STATIC_ITEMS_DICT } from "../../../data/staticItemsDict";
+} from "../priceCalculator.js";
+import { ALL_DOFUS_RUNES_DICT } from "../../../data/dofusAllRunesDict.js";
+import { SUPPLEMENTARY_ITEMS_DICT } from "../../../data/supplementaryItemsDict.js";
+import { STATIC_ITEMS_DICT } from "../../../data/staticItemsDict.js";
 import type {
   DofusItem,
   ItemSalesVolume,
   MarketPriceMap,
   PriceUpdatedAtMap,
   SalesVolumeMap,
-} from "../../../types";
-import { getOrFetchItemById } from "./items";
-import { upsertPrice } from "./marketPrices";
-import { getProfileSalesVolumeForItem } from "./marketSalesVolume";
-import { invalidateServerBootstrapCache } from "./sync";
+} from "../../../types.js";
+import { getOrFetchItemById } from "./items.js";
+import { upsertPrice } from "./marketPrices.js";
+import { getProfileSalesVolumeForItem } from "./marketSalesVolume.js";
+import { invalidateServerBootstrapCache } from "./sync.js";
 
 export async function getProfileIdByServerNameOrSlug(
   serverNameOrSlug?: string,

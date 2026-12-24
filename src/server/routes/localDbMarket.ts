@@ -19,7 +19,7 @@ import {
   getProfileIdByServerNameOrSlug,
   getActivePriceProfileId,
   marketEvents,
-} from "../localDataStore";
+} from "../localDataStore.js";
 
 const router = Router();
 

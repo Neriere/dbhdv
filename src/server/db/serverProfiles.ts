@@ -1,5 +1,6 @@
-import { PriceProfile, ServerCategory } from "../../types";
-import { database, getMetaValue, setMetaValue } from "../localDataStore";
+import { PriceProfile, ServerCategory } from "../../types.js";
+import { database } from "./connection.js";
+import { getMetaValue, setMetaValue } from "./queries/sync.js";
 
 export const UNITY_SERVER_PROFILES: Array<{
   slug: string;

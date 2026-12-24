@@ -7,7 +7,7 @@ import type {
   SyncStatus,
   SyncSettings,
   PriceProfile,
-} from "../../types";
+} from "../../types.js";
 
 export type BootstrapData = {
   items: DofusItem[];

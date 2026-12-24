@@ -142,6 +142,17 @@ export async function executeBootstrapFetch(): Promise<BootstrapResponse> {
         },
       })
     );
+    if (hydratedBootstrap.coefficients && Object.keys(hydratedBootstrap.coefficients).length > 0) {
+      window.dispatchEvent(
+        new CustomEvent("dofus_coefficients_updated", {
+          detail: {
+            profileId: hydratedBootstrap.activePriceProfileId,
+            synced: true,
+            count: Object.keys(hydratedBootstrap.coefficients).length,
+          },
+        }),
+      );
+    }
     emitDatabaseUpdated();
   }
 
@@ -198,6 +209,9 @@ export async function initializeDatabase(): Promise<{
           recipes: cachedBootstrap.recipes,
           prices: cachedBootstrap.prices,
           priceUpdatedAt: cachedBootstrap.priceUpdatedAt,
+          coefficients: cachedBootstrap.coefficients,
+          coefficientUpdatedAt: cachedBootstrap.coefficientUpdatedAt,
+          manualEdits: cachedBootstrap.manualEdits,
           syncStatus: cachedBootstrap.syncStatus,
           syncSettings: cachedBootstrap.syncSettings,
           priceProfiles: cachedBootstrap.priceProfiles,

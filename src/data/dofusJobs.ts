@@ -1,1 +1,1 @@
-export * from "./config/dofusJobs";
+export * from "./config/dofusJobs.js";

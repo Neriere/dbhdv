@@ -1,5 +1,6 @@
-import { DofusItem } from "../../types";
-import { database, getOrFetchItemById, upsertItems } from "../localDataStore";
+import { DofusItem } from "../../types.js";
+import { database } from "./connection.js";
+import { getOrFetchItemById, upsertItems } from "./queries/items.js";
 
 const DOFUS_API_BASE = "https://api.dofusdb.fr";
 

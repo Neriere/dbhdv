@@ -1,1 +1,1 @@
-export * from "./config/supplementaryItemsDict";
+export * from "./config/supplementaryItemsDict.js";

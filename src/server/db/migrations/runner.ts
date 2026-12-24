@@ -1,5 +1,5 @@
 import type { Client } from "@libsql/client";
-import { MIGRATIONS } from "./definitions";
+import { MIGRATIONS } from "./definitions.js";
 
 export async function applyPragmas(db: Client): Promise<void> {
   try {
