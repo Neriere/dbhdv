@@ -85,6 +85,7 @@ export const EQUIPMENT_SLOTS = [
   { id: 'arma_escultor', label: 'Arma (Escultor)', jobId: 13, typeIds: [2, 3, 4], icon: Wand2 },
   { id: 'escudo', label: 'Escudo', typeIds: [82], icon: Shield },
   { id: 'trofeo', label: 'Trofeo', typeIds: [151], icon: Trophy },
+  { id: 'prismaradita', label: 'Prismaradita', typeIds: [217], icon: Gem },
 ];
 
 export const STAT_FILTERS_DAMAGES: StatFilterDef[] = [

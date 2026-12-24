@@ -54,9 +54,13 @@ export async function syncDatabase(
     }
   }
 
+  const activeItemIds = new Set<number>(validItems.map((item) => item.id));
+  const removedItemIds = [...existingItems.keys()].filter((id) => !activeItemIds.has(id));
+
   const removedRecipeIds = [...existingRecipes.keys()].filter((id) => !activeRecipeIds.has(id));
   console.log(
-    `[DB] Delta: ${itemsToUpsert.length} items a escribir, ${recipesToUpsert.length} recetas a escribir, ${removedRecipeIds.length} recetas obsoletas.`,
+    `[DB] Delta: ${itemsToUpsert.length} items a escribir, ${removedItemIds.length} items obsoletos, ` +
+    `${recipesToUpsert.length} recetas a escribir, ${removedRecipeIds.length} recetas obsoletas.`,
   );
 
   const CHUNK = 150;
@@ -170,7 +174,14 @@ export async function syncDatabase(
     await db.execute({ sql: `DELETE FROM recipes WHERE result_id IN (${ph})`, args: ids });
   }
 
-  if (recipesToUpsert.length > 0 || removedRecipeIds.length > 0 || itemsToUpsert.length > 0) {
+  for (let i = 0; i < removedItemIds.length; i += CHUNK) {
+    const ids = removedItemIds.slice(i, i + CHUNK);
+    const ph = ids.map(() => '?').join(',');
+    await db.execute({ sql: `DELETE FROM item_stats WHERE item_id IN (${ph})`, args: ids });
+    await db.execute({ sql: `DELETE FROM items WHERE id IN (${ph})`, args: ids });
+  }
+
+  if (recipesToUpsert.length > 0 || removedRecipeIds.length > 0 || itemsToUpsert.length > 0 || removedItemIds.length > 0) {
     await db.execute('UPDATE items SET has_recipe = 1 WHERE id IN (SELECT result_id FROM recipes)');
     await db.execute('UPDATE items SET has_recipe = 0 WHERE id NOT IN (SELECT result_id FROM recipes)');
   }

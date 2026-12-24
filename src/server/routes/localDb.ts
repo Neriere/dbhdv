@@ -1,3 +1,4 @@
+import fs from "fs";
 import { Router, type Response } from "express";
 import {
   changeActivePriceProfile,
@@ -232,7 +233,13 @@ router.put("/local-db/price-profiles/active", async (req, res) => {
 });
 
 router.get("/local-db/export-database", (_req, res) => {
-  res.download(getDatabaseFilePath(), "dofus-local.db");
+  const dbPath = getDatabaseFilePath();
+  if (!dbPath || dbPath.startsWith("libsql:") || dbPath.startsWith("http") || !fs.existsSync(dbPath)) {
+    return res.status(400).json({
+      error: "Descarga directa .db disponible únicamente en modo SQLite local. Usa /api/local-db/export-json para respaldar Turso.",
+    });
+  }
+  res.download(dbPath, "dofus-local.db");
 });
 
 router.get("/local-db/export-json", async (_req, res) => {

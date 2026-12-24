@@ -92,7 +92,7 @@ def parse_dofus_item_submessage(sub):
         else:
             break
 
-    # Dofus Unity 3.8.2.5: Field 6 es GID, Field 5 es Qty, Field 4 es UID
+    # Dofus Unity 3.8.4.9: Field 6 es GID, Field 5 es Qty, Field 4 es UID
     if 6 in sub_fields and 10 <= sub_fields[6] <= 70000 and 4 in sub_fields:
         gid = sub_fields[6]
         qty = sub_fields.get(5, 1)

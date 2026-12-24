@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { P3rSectionHeader } from "./layout/P3rSectionHeader";
 import { playP3rSfx } from "../utils/p3rSfx";
+import { isLocalRuntime } from "../utils/iconUrl";
 import { SyncStatus } from "../types";
 import {
   getSyncStatus,
@@ -94,6 +95,7 @@ export const DofusImporter: React.FC = () => {
     window.location.href = "/api/local-db/export-json";
   };
 
+  const showLocalDbDownload = isLocalRuntime();
   const displayItems = syncStatus.totalImported > 0 ? syncStatus.totalImported : itemsCount;
   const displayRecipes = (syncStatus.recipesCount ?? 0) > 0 ? (syncStatus.recipesCount ?? 0) : recipesCount;
   const displayVersion = syncStatus.gameVersion
@@ -136,18 +138,20 @@ export const DofusImporter: React.FC = () => {
               <FileJson className="w-3.5 h-3.5 text-emerald-400" />
               <span>Exportar JSON</span>
             </button>
-            <button
-              type="button"
-              onClick={() => {
-                playP3rSfx("open");
-                handleExportDatabase();
-              }}
-              title="Descargar archivo binario SQLite (.db)"
-              className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2"
-            >
-              <Database className="w-3.5 h-3.5 text-amber-400" />
-              <span>.db</span>
-            </button>
+            {showLocalDbDownload && (
+              <button
+                type="button"
+                onClick={() => {
+                  playP3rSfx("open");
+                  handleExportDatabase();
+                }}
+                title="Descargar archivo binario SQLite (.db)"
+                className="dofus-btn-subtle flex items-center gap-1.5 px-3 py-2"
+              >
+                <Database className="w-3.5 h-3.5 text-amber-400" />
+                <span>.db</span>
+              </button>
+            )}
           </>
         }
       />

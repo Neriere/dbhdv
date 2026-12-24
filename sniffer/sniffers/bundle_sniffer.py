@@ -80,7 +80,7 @@ def run_sniffer_session_bundle():
     print(f"    * Cotizaciones (sales_volume): '{quotation_token}' (Peticion: 'iqp') -> Envio directo a DBHDV y cotizaciones_capturadas.json")
     print(f"    * Almacen (inventory/storage): '{inv_token}' / '{storage_token}' -> banco_inventario_capturado.json")
     print("-" * 70)
-    print("  Instrucciones para captura en vivo en Dofus Unity 3.8.2.5:")
+    print("  Instrucciones para captura en vivo en Dofus Unity 3.8.4.9:")
     print("  1. Mercadillo  : En pestana 'COMPRAR', escribe y busca objetos en el buscador")
     print("                   (o cierra y vuelve a abrir el mercadillo para forzar la red).")
     print("  2. Cotizaciones: Haz clic en el icono de grafico de cotizacion de un objeto.")
